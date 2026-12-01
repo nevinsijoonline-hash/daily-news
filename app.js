@@ -107,7 +107,10 @@ function setupTheme() {
 
 async function load() {
   const refreshBtn = $('#refresh-btn');
-  if (refreshBtn) refreshBtn.disabled = true;
+  if (refreshBtn) {
+    refreshBtn.disabled = true;
+    refreshBtn.classList.add('spinning');
+  }
   try {
     const res = await fetch(`data/news.json?t=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -121,7 +124,10 @@ async function load() {
     console.error(err);
     $('#date-line').textContent = "Couldn't load today's briefing. Please refresh in a moment.";
   } finally {
-    if (refreshBtn) refreshBtn.disabled = false;
+    if (refreshBtn) {
+      refreshBtn.disabled = false;
+      refreshBtn.classList.remove('spinning');
+    }
   }
   buildFilters();
   render();
@@ -188,34 +194,30 @@ function setupChat() {
     let apiKey = '';
     try { apiKey = localStorage.getItem('gemini_api_key') || ''; } catch {}
 
-    if (!apiKey) {
-      const terms = q.toLowerCase().split(/\s+/).filter((w) => w.length > 2);
-      const matches = state.stories
-        .filter((s) => terms.some((t) => `${s.title} ${s.summary} ${s.category}`.toLowerCase().includes(t)))
-        .slice(0, 3);
-      if (matches.length) {
-        addMsg(matches.map((m) => `• ${m.title} (${m.source_name})\n  ${m.summary}`).join('\n\n'), 'bot');
-      } else {
-        addMsg("No matching stories found in today's briefing. Tap 🔑 to add a Gemini API key for full AI explanations.", 'bot');
-      }
-      return;
-    }
-
     const pending = addMsg('Thinking…', 'bot');
+    const context = state.stories.slice(0, 25).map((s, i) => `${i + 1}. [${s.category}] ${s.title} (${s.source_name}): ${s.summary}`).join('\n');
+    const prompt = `You are a concise tech & frontier news assistant. Use today's stories below as context when relevant, and explain clearly.\n\nStories:\n${context}\n\nUser question: ${q}`;
+
     try {
-      const context = state.stories.slice(0, 25).map((s, i) => `${i + 1}. [${s.category}] ${s.title} (${s.source_name}): ${s.summary}`).join('\n');
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: `You are a concise tech & frontier news assistant. Use today's stories below as context when relevant, and explain clearly.\n\nStories:\n${context}\n\nUser question: ${q}` }] }]
-        })
-      });
-      const data = await res.json();
-      const reply = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-      pending.textContent = reply || data?.error?.message || 'No response from Gemini.';
-    } catch (err) {
-      pending.textContent = 'Failed to reach Gemini API.';
+      if (apiKey) {
+        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
+        });
+        const data = await res.json();
+        pending.textContent = data?.candidates?.[0]?.content?.parts?.[0]?.text || data?.error?.message || 'No response from Gemini.';
+      } else {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ prompt })
+        });
+        const data = await res.json();
+        pending.textContent = data?.reply || data?.error || 'No response from AI assistant.';
+      }
+    } catch {
+      pending.textContent = 'Failed to reach AI assistant.';
     }
   });
 }
