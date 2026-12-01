@@ -106,8 +106,10 @@ function setupTheme() {
 }
 
 async function load() {
+  const refreshBtn = $('#refresh-btn');
+  if (refreshBtn) refreshBtn.disabled = true;
   try {
-    const res = await fetch('data/news.json', { cache: 'no-cache' });
+    const res = await fetch(`data/news.json?t=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     if (!Array.isArray(data.stories)) throw new Error('Unexpected news.json schema');
@@ -118,10 +120,14 @@ async function load() {
   } catch (err) {
     console.error(err);
     $('#date-line').textContent = "Couldn't load today's briefing. Please refresh in a moment.";
+  } finally {
+    if (refreshBtn) refreshBtn.disabled = false;
   }
   buildFilters();
   render();
 }
+
+$('#refresh-btn')?.addEventListener('click', () => load());
 
 $('#search').addEventListener('input', (e) => {
   state.query = e.target.value;

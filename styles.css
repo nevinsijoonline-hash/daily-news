@@ -174,3 +174,9 @@ a:focus-visible {
   .grid { grid-template-columns: 1fr; }
   .title-row { align-items: flex-start; }
 }
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
