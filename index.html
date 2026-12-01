@@ -67,6 +67,28 @@
     <p>Curated automatically each morning. Summaries may be machine-generated, so check the original source before relying on them.</p>
   </footer>
 
+  <div id="ai-chat" class="ai-chat">
+    <button id="ai-chat-toggle" class="ai-fab" type="button" aria-label="Open AI News Assistant" aria-expanded="false">💬</button>
+    <section id="ai-chat-panel" class="ai-panel" aria-label="AI News Assistant" hidden>
+      <header class="ai-panel-head">
+        <strong>AI News Assistant</strong>
+        <div class="actions">
+          <button id="ai-key-btn" class="icon-btn" type="button" title="Set Gemini API Key" aria-label="Set Gemini API Key">🔑</button>
+          <button id="ai-chat-close" class="icon-btn" type="button" title="Close" aria-label="Close chat">✕</button>
+        </div>
+      </header>
+      <div id="ai-key-bar" class="ai-key-bar" hidden>
+        <input id="ai-key-input" type="password" placeholder="Paste Gemini API key (stored locally)…" autocomplete="off">
+        <button id="ai-key-save" type="button">Save</button>
+      </div>
+      <div id="ai-messages" class="ai-messages" aria-live="polite"></div>
+      <form id="ai-form" class="ai-form">
+        <input id="ai-input" type="text" placeholder="Ask about today's news or a topic…" autocomplete="off" required>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </div>
+
   <script src="app.js" defer></script>
 </body>
 </html>

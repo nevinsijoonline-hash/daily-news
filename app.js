@@ -136,3 +136,88 @@ $('#search').addEventListener('input', (e) => {
 
 setupTheme();
 load();
+
+function setupChat() {
+  const toggle = $('#ai-chat-toggle');
+  const panel = $('#ai-chat-panel');
+  const closeBtn = $('#ai-chat-close');
+  const keyBtn = $('#ai-key-btn');
+  const keyBar = $('#ai-key-bar');
+  const keyInput = $('#ai-key-input');
+  const keySave = $('#ai-key-save');
+  const messages = $('#ai-messages');
+  const form = $('#ai-form');
+  const input = $('#ai-input');
+
+  const addMsg = (text, role) => {
+    const node = el('div', { className: `ai-msg ${role}`, textContent: text });
+    messages.append(node);
+    messages.scrollTop = messages.scrollHeight;
+    return node;
+  };
+
+  addMsg("Ask me to explain any story, compare topics, or find related news. Tap 🔑 to add a Gemini API key for full AI answers.", 'bot');
+
+  const setOpen = (open) => {
+    panel.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    if (open) input.focus();
+  };
+
+  toggle.addEventListener('click', () => setOpen(panel.hidden));
+  closeBtn.addEventListener('click', () => setOpen(false));
+  keyBtn.addEventListener('click', () => { keyBar.hidden = !keyBar.hidden; });
+
+  keySave.addEventListener('click', () => {
+    const val = keyInput.value.trim();
+    try {
+      if (val) localStorage.setItem('gemini_api_key', val);
+      else localStorage.removeItem('gemini_api_key');
+    } catch {}
+    keyBar.hidden = true;
+    addMsg(val ? 'Gemini API key saved locally.' : 'Gemini API key cleared.', 'bot');
+  });
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const q = input.value.trim();
+    if (!q) return;
+    input.value = '';
+    addMsg(q, 'user');
+
+    let apiKey = '';
+    try { apiKey = localStorage.getItem('gemini_api_key') || ''; } catch {}
+
+    if (!apiKey) {
+      const terms = q.toLowerCase().split(/\s+/).filter((w) => w.length > 2);
+      const matches = state.stories
+        .filter((s) => terms.some((t) => `${s.title} ${s.summary} ${s.category}`.toLowerCase().includes(t)))
+        .slice(0, 3);
+      if (matches.length) {
+        addMsg(matches.map((m) => `• ${m.title} (${m.source_name})\n  ${m.summary}`).join('\n\n'), 'bot');
+      } else {
+        addMsg("No matching stories found in today's briefing. Tap 🔑 to add a Gemini API key for full AI explanations.", 'bot');
+      }
+      return;
+    }
+
+    const pending = addMsg('Thinking…', 'bot');
+    try {
+      const context = state.stories.slice(0, 25).map((s, i) => `${i + 1}. [${s.category}] ${s.title} (${s.source_name}): ${s.summary}`).join('\n');
+      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: `You are a concise tech & frontier news assistant. Use today's stories below as context when relevant, and explain clearly.\n\nStories:\n${context}\n\nUser question: ${q}` }] }]
+        })
+      });
+      const data = await res.json();
+      const reply = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+      pending.textContent = reply || data?.error?.message || 'No response from Gemini.';
+    } catch (err) {
+      pending.textContent = 'Failed to reach Gemini API.';
+    }
+  });
+}
+
+setupChat();
