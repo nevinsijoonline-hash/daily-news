@@ -1,0 +1,57 @@
+name: Daily news update
+
+on:
+  schedule:
+    - cron: "0 8 * * *"   # 08:00 UTC every day
+  workflow_dispatch:        # manual runs from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch, summarize, and write news.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python scripts/fetch_news.py
+
+      - name: Validate data/news.json
+        run: |
+          python - <<'EOF'
+          import json
+          d = json.load(open("data/news.json", encoding="utf-8"))
+          n = len(d["stories"])
+          assert 20 <= n <= 40 and d["total_stories"] == n, f"invalid story count: {n}"
+          print(f"OK: {n} stories")
+          EOF
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "daily-news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/news.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: daily news update $(date -u +%F)"
+          git push

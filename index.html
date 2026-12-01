@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // Apply saved theme before first paint to avoid a flash.
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <title>Nevin's Daily Tech &amp; Frontier Briefing</title>
+  <meta name="description" content="20 to 40 curated daily stories across AI, space, neurotech and biotech, developer tools, markets, semiconductors and quantum, and tech policy.">
+  <meta name="author" content="Nevin Sijo">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://dailynews.nevinprojects.fun/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nevin's Daily Tech &amp; Frontier Briefing">
+  <meta property="og:title" content="Nevin's Daily Tech &amp; Frontier Briefing">
+  <meta property="og:description" content="Your daily briefing on AI, space, biotech, developer tools, markets, chips, and tech policy.">
+  <meta property="og:url" content="https://dailynews.nevinprojects.fun/">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Nevin's Daily Tech &amp; Frontier Briefing">
+  <meta name="twitter:description" content="Your daily briefing on AI, space, biotech, developer tools, markets, chips, and tech policy.">
+
+  <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <div class="title-row">
+        <h1>Nevin's Daily Tech &amp; Frontier Briefing</h1>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle light and dark mode">◐</button>
+      </div>
+      <p id="date-line" class="meta">Loading today's briefing…</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="Search and filter">
+      <label class="search">
+        <span class="sr-only">Search stories</span>
+        <input id="search" type="search" placeholder="Search headlines, summaries, or sources…" autocomplete="off">
+      </label>
+      <nav id="filters" class="pills" aria-label="Filter by category"></nav>
+    </section>
+
+    <p id="count" class="meta" aria-live="polite"></p>
+    <section id="grid" class="grid" aria-live="polite"></section>
+    <p id="empty" class="empty" hidden>No stories match your filters.</p>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Curated automatically each morning. Summaries may be machine-generated, so check the original source before relying on them.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

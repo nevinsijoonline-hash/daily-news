@@ -1,0 +1,232 @@
+{
+  "last_updated": "2026-12-01T00:00:00Z",
+  "date_display": "December 01, 2026",
+  "total_stories": 25,
+  "stories": [
+    {
+      "id": "seed-01",
+      "category": "Artificial Intelligence",
+      "title": "Labs race to ship smaller reasoning models for everyday devices",
+      "summary": "Several AI labs released compact models designed to handle multi-step reasoning on laptops and phones. Developers say the gap in accuracy against larger systems is narrowing for many tasks.",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "seed-02",
+      "category": "Artificial Intelligence",
+      "title": "Enterprises move AI agents from pilots into daily operations",
+      "summary": "Companies report deploying agents for support triage and internal document search. Most still require human approval before agents take actions on sensitive systems.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "seed-03",
+      "category": "Artificial Intelligence",
+      "title": "New benchmark measures whether models admit uncertainty",
+      "summary": "A research group released an evaluation that rewards models for declining to answer when evidence is missing. Early results show wide differences between systems.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/",
+      "published_at": "2026-11-29"
+    },
+    {
+      "id": "seed-04",
+      "category": "Artificial Intelligence",
+      "title": "Open-weight model releases accelerate academic research",
+      "summary": "Universities are fine-tuning publicly released model weights for domain-specific studies. Researchers cite lower costs and easier reproducibility as the main benefits.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/",
+      "published_at": "2026-12-01"
+    },
+    {
+      "id": "seed-05",
+      "category": "Space Research",
+      "title": "Commercial launch cadence reaches new monthly high",
+      "summary": "Private providers completed a record number of orbital launches in November. Analysts say reusable boosters are driving the increase in flight frequency.",
+      "source_name": "SpaceNews",
+      "source_url": "https://spacenews.com/",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "seed-06",
+      "category": "Space Research",
+      "title": "Agency outlines logistics plan for a crewed lunar surface base",
+      "summary": "The plan breaks down cargo delivery, power systems, and habitat assembly across several missions. Officials expect the first components to reach the surface within the decade.",
+      "source_name": "SpaceNews",
+      "source_url": "https://spacenews.com/",
+      "published_at": "2026-11-29"
+    },
+    {
+      "id": "seed-07",
+      "category": "Space Research",
+      "title": "Telescope data sharpens picture of exoplanet atmospheres",
+      "summary": "Spectroscopy from recent observations detected molecules in the atmospheres of several rocky worlds. The team plans follow-up measurements next year.",
+      "source_name": "SpaceNews",
+      "source_url": "https://spacenews.com/",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "seed-08",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Implant trial reports faster speech decoding",
+      "summary": "Participants with paralysis used a brain-computer interface to produce speech at higher rates than in earlier studies. Researchers say the next phase will test home use.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "seed-09",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Gene-editing therapy shows durable effects in early study",
+      "summary": "Patients in a small early-stage trial maintained improvements for more than a year after a single treatment. Larger studies are needed to assess long-term safety.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "seed-10",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Researchers map cortical signaling across forty brain regions",
+      "summary": "A new dataset links activity patterns to behaviors in mice and primates. The authors have released the data publicly for other labs to analyze.",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/",
+      "published_at": "2026-11-29"
+    },
+    {
+      "id": "seed-11",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Biotech funding rebounds as manufacturing costs fall",
+      "summary": "Venture investment in biotech rose in the third quarter, led by late-stage clinical programs. Investors point to lower production costs for cell and gene therapies.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/",
+      "published_at": "2026-12-01"
+    },
+    {
+      "id": "seed-12",
+      "category": "Programming & Developer Tools",
+      "title": "Package manager adds native lockfile signing",
+      "summary": "The update lets maintainers cryptographically sign dependency lockfiles to detect tampering. Several large projects have announced plans to adopt it.",
+      "source_name": "GitHub Blog",
+      "source_url": "https://github.blog/",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "seed-13",
+      "category": "Programming & Developer Tools",
+      "title": "Rust-based toolchain outpaces older compilers in new benchmarks",
+      "summary": "Independent tests show faster build times for large codebases compared with previous releases. The maintainers say incremental compilation is the main driver.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "seed-14",
+      "category": "Programming & Developer Tools",
+      "title": "Developer survey shows growth in AI-assisted code review",
+      "summary": "Teams report using automated reviewers to catch bugs before human review. Respondents still rank test coverage and clear documentation as the top priorities.",
+      "source_name": "GitHub Blog",
+      "source_url": "https://github.blog/",
+      "published_at": "2026-11-29"
+    },
+    {
+      "id": "seed-15",
+      "category": "Programming & Developer Tools",
+      "title": "Popular web framework releases major version with server components",
+      "summary": "The release adds server-first rendering and simpler data fetching for common app patterns. The project also published a migration guide for existing applications.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/",
+      "published_at": "2026-12-01"
+    },
+    {
+      "id": "seed-16",
+      "category": "Trading, Fintech & Markets",
+      "title": "Payments startups report record holiday-season volume",
+      "summary": "Several payment processors said transaction counts climbed sharply in late November. Analysts attribute the growth to earlier holiday shopping and wider use of digital wallets.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "seed-17",
+      "category": "Trading, Fintech & Markets",
+      "title": "Chip stocks lead late rally on upbeat guidance",
+      "summary": "Semiconductor shares gained after several companies raised their outlooks for data-center demand. Market strategists cautioned that valuations remain elevated.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.com/news/technology",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "seed-18",
+      "category": "Trading, Fintech & Markets",
+      "title": "Fintech lenders tighten standards as delinquencies rise",
+      "summary": "Several online lenders reported higher late-payment rates and said they are reviewing approval criteria. Borrowers may see stricter requirements in coming months.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.com/news/technology",
+      "published_at": "2026-11-29"
+    },
+    {
+      "id": "seed-19",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Foundry expands advanced packaging capacity for AI accelerators",
+      "summary": "The company plans new lines for stacking high-bandwidth memory alongside logic chips. The expansion targets shortages that have limited accelerator output.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "seed-20",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Team demonstrates error-corrected logical qubits",
+      "summary": "Researchers showed that encoded qubits maintained information longer than their physical components. The result is a step toward fault-tolerant quantum computing.",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "seed-21",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "New memory architecture targets lower power for edge devices",
+      "summary": "The design reduces data movement between processor and memory, which the authors say cuts energy use for on-device inference. Prototype chips are expected next year.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/",
+      "published_at": "2026-11-29"
+    },
+    {
+      "id": "seed-22",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Laptop makers preview machines with dedicated neural engines",
+      "summary": "Several manufacturers showed notebooks with chips built for running AI models locally. Pricing and availability were not disclosed.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/",
+      "published_at": "2026-12-01"
+    },
+    {
+      "id": "seed-23",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Lawmakers advance bill requiring disclosure of AI training data",
+      "summary": "A committee approved legislation that would require developers to publish summaries of the data used to train large models. Industry groups have raised concerns about trade secrets.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "seed-24",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "App store fee dispute enters a new legal phase",
+      "summary": "A court scheduled hearings on whether platform commission rules violate competition law. The outcome could affect how developers distribute paid apps.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.com/news/technology",
+      "published_at": "2026-11-30"
+    },
+    {
+      "id": "seed-25",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Privacy regulator fines platform over cross-site tracking",
+      "summary": "The authority found that a platform collected browsing data without adequate consent. The company said it will appeal and is revising its consent flow.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.com/news/technology",
+      "published_at": "2026-11-29"
+    }
+  ]
+}
