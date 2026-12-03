@@ -1,8 +1,53 @@
 {
-  "last_updated": "2026-12-01T12:41:21Z",
-  "date_display": "December 01, 2026",
-  "total_stories": 31,
+  "last_updated": "2026-12-03T09:50:19Z",
+  "date_display": "December 03, 2026",
+  "total_stories": 35,
   "stories": [
+    {
+      "id": "b3051b6e7630",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to ",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "22c7385d541d",
+      "category": "Artificial Intelligence",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI ",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "a3190c09669c",
+      "category": "Artificial Intelligence",
+      "title": "Building the next cognitive network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambigu",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "published_at": "2026-12-01"
+    },
+    {
+      "id": "7bca0090a315",
+      "category": "Artificial Intelligence",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in c",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "published_at": "2026-12-01"
+    },
+    {
+      "id": "a599c67566d2",
+      "category": "Artificial Intelligence",
+      "title": "Securing the enterprise with AI detection and response",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which f",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "published_at": "2026-12-01"
+    },
     {
       "id": "9a96ec1d4535",
       "category": "Artificial Intelligence",
@@ -16,235 +61,217 @@
       "id": "bd0ad0ab0884",
       "category": "Artificial Intelligence",
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers about a “bombshell” brea",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshel",
       "source_name": "MIT Technology Review",
       "source_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
       "published_at": "2026-12-01"
     },
     {
-      "id": "dc902ab0ee5a",
-      "category": "Artificial Intelligence",
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields ",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "id": "c21cbd212b9f",
-      "category": "Artificial Intelligence",
-      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "id": "08654c12bf15",
-      "category": "Artificial Intelligence",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "id": "764b97b04e88",
-      "category": "Artificial Intelligence",
-      "title": "AI learns from us. How can we learn from AI?",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on Dec",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "id": "834245360ce3",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
-      "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "id": "2bd4e64f226d",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "id": "bed6adc593b1",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "id": "b593ddf1cfde",
+      "id": "9dcf29b20c65",
       "category": "Space Research",
-      "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-      "summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
+      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
       "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-      "published_at": "2026-11-30"
+      "source_url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "published_at": "2026-12-02"
     },
     {
-      "id": "25072322bd7f",
-      "category": "Space Research",
-      "title": "This car really sucks",
-      "summary": "Last month, Tesla unveiled its redesigned Roadster sports car with a live demonstration that, if you spend any time online, was pretty hard to miss. The prototype drove up a vertical ramp and launched off the edge, executing a midair flip with cold-gas thrusters. Tesla also toute",
+      "id": "e1ebf64ee2d0",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+      "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "28c6317fa244",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "757639fcc211",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "fce7468df11d",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - in",
       "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce",
-      "published_at": "2026-12-01"
+      "source_url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "published_at": "2026-12-03"
     },
     {
-      "id": "308a977b9679",
-      "category": "Space Research",
-      "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
-      "summary": "Ikea's new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unorthodox designs. Over the past few years, Ikea has launched speakers integrated into lamps, wrapped in stylish fabrics, and even one shaped like a little mouse. T",
+      "id": "419c19391e41",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of ",
       "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
-      "published_at": "2026-11-30"
+      "source_url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "published_at": "2026-12-02"
     },
     {
-      "id": "ad98d0887e32",
+      "id": "29111ee11ae4",
+      "category": "Programming & Developer Tools",
+      "title": "Xbox is cracking down on achievement stacking",
+      "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished, ",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "17c9ed8c521c",
+      "category": "Space Research",
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "summary": "The test unfolded several hundred miles above Earth in late October.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "326b0609125c",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+      "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "3aa799c8f886",
       "category": "Semiconductors, Hardware & Quantum",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "title": "How new materials can beat copper for internal chip wiring",
+      "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
       "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "published_at": "2026-11-30"
+      "source_url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+      "published_at": "2026-12-02"
     },
     {
-      "id": "9ace7d9340fb",
-      "category": "Space Research",
-      "title": "Apple launches its first (RED) products in three years",
-      "summary": "(RED) Apple products return for World AIDS day.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "id": "aff35535e94f",
+      "id": "1cb488291f0b",
       "category": "Regulation, Policy & Big Tech",
-      "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
-      "summary": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
+      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+      "summary": "State spent years digging through Amazon's trash to prevent pollution.",
       "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
-      "published_at": "2026-11-30"
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+      "published_at": "2026-12-02"
     },
     {
-      "id": "f0162bc97d3a",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-      "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "id": "bc40f6f0e3b0",
-      "category": "Trading, Fintech & Markets",
-      "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
-      "summary": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "id": "9362b1eb9097",
+      "id": "49ff27b28095",
       "category": "Space Research",
-      "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
-      "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […] The post Lockheed Martin Ventures Invests in Proteus Space to Advanc",
-      "source_name": "SpaceNews",
-      "source_url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
       "published_at": "2026-12-01"
     },
     {
-      "id": "a676dbd585c3",
-      "category": "Space Research",
-      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
-      "summary": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […] The post OSSIE: From In-House Technology to Orbital Op",
-      "source_name": "SpaceNews",
-      "source_url": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "id": "f69fd0c4ca17",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
-      "summary": "Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Kennedy Jr. announced Monday night",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
+      "id": "56d18f290f92",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
       "published_at": "2026-12-01"
     },
     {
-      "id": "193283232115",
+      "id": "f2549ba1b540",
       "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
-      "summary": "BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer.",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
-      "published_at": "2026-11-30"
+      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+      "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
+      "published_at": "2026-12-01"
     },
     {
-      "id": "f31559a04a2c",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: Pharmalittle: We’re reading about trust in clinical trials, Democrats and Trump’s MFN plan, and more",
-      "summary": "Drugmakers are taking seriously the possibility that President Trump and Democrats might agree on requiring them to lower prices",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/?utm_campaign=rss",
-      "published_at": "2026-11-30"
+      "id": "380c3dd80e20",
+      "category": "Space Research",
+      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+      "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band ",
+      "source_name": "SpaceNews",
+      "source_url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
+      "published_at": "2026-12-03"
     },
     {
-      "id": "99a6ec5349fe",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-      "summary": "Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China.",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
-      "published_at": "2026-11-30"
+      "id": "5db62151035f",
+      "category": "Space Research",
+      "title": "Basalt Space: Why we’re here.",
+      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
+      "source_name": "SpaceNews",
+      "source_url": "https://spacenews.com/basalt-space-why-were-here/",
+      "published_at": "2026-12-02"
     },
     {
-      "id": "1116712165f9",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: The U.S. wants faster clinical trials. But first, it needs more willing patients",
-      "summary": "Advocates want to improve the U.S. clinical trial infrastructure. But do Americans trust the U.S. health care system enough to take part?",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss",
-      "published_at": "2026-11-30"
+      "id": "16223fa81447",
+      "category": "Space Research",
+      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+      "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Miss",
+      "source_name": "SpaceNews",
+      "source_url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+      "published_at": "2026-12-02"
     },
     {
-      "id": "58d48a9a4e8c",
+      "id": "be8a99dfe4eb",
       "category": "Neurotechnology & Biotechnology",
-      "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
-      "summary": "FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya.",
+      "title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+      "summary": "In this edition of STAT's RSNA in 30 Seconds newsletter: FDA's approach to generative AI, legal liability, and the latest on whole body MRIs.",
       "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
-      "published_at": "2026-11-30"
+      "source_url": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/?utm_campaign=rss",
+      "published_at": "2026-12-02"
     },
     {
-      "id": "5db1cb2ab1f0",
+      "id": "aefbc69ff4ef",
       "category": "Regulation, Policy & Big Tech",
-      "title": "STAT+: From slashed quality scores to ‘Medicare for All,’ Medicare Advantage faces regulatory tidal wave",
-      "summary": "The Medicare Advantage industry is staring down a future that could cut tens of billions of dollars annually from budgets.",
+      "title": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
+      "summary": "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT.",
       "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure/?utm_campaign=rss",
-      "published_at": "2026-11-30"
+      "source_url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
+      "published_at": "2026-12-02"
     },
     {
-      "id": "bb60ecb806f6",
+      "id": "1c6170a77e7a",
+      "category": "Programming & Developer Tools",
+      "title": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?",
+      "summary": "Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/?utm_campaign=rss",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "93cf93685318",
       "category": "Programming & Developer Tools",
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
       "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open ",
       "source_name": "GitHub Blog",
-      "source_url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "source_url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "published_at": "2026-11-30"
+    },
+    {
+      "id": "ad1c1e1c2f99",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "211fb53ce0a8",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03"
     },
     {
       "id": "1e1be0b6fe0d",
@@ -256,31 +283,40 @@
       "published_at": "2026-12-01"
     },
     {
-      "id": "7bf28fedb3c0",
+      "id": "2c52a2c4fac5",
       "category": "Semiconductors, Hardware & Quantum",
-      "title": "Post-quantum cryptography is still safe",
-      "summary": "Article URL: https://blog.cloudflare.com/pq-is-still-safe/ Comments URL: https://news.ycombinator.com/item?id=50709585 Points: 154 # Comments: 25",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Article URL: https://openai.com/index/joint-statement-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=50740554 Points: 325 # Comments: 252",
       "source_name": "Hacker News",
-      "source_url": "https://blog.cloudflare.com/pq-is-still-safe/",
-      "published_at": "2026-12-01"
+      "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "published_at": "2026-12-03"
     },
     {
-      "id": "008e79103fab",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "summary": "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Comments URL: https://news.ycombinator.com/item?id=50707904 Points: 281 # Comments: 146",
-      "source_name": "Hacker News",
-      "source_url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-      "published_at": "2026-11-30"
-    },
-    {
-      "id": "bb62c582697b",
+      "id": "3c3a571be86a",
       "category": "Programming & Developer Tools",
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "summary": "Article URL: https://github.com/QuixiAI/nvdriver Comments URL: https://news.ycombinator.com/item?id=50698903 Points: 901 # Comments: 447",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 232 # Comments: 101",
       "source_name": "Hacker News",
-      "source_url": "https://github.com/QuixiAI/nvdriver",
-      "published_at": "2026-11-30"
+      "source_url": "https://8e9f.github.io/amber_eye/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "1bc54e021561",
+      "category": "Programming & Developer Tools",
+      "title": "Laravel Go",
+      "summary": "Article URL: https://github.com/laravel/go Comments URL: https://news.ycombinator.com/item?id=50733083 Points: 234 # Comments: 174",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/laravel/go",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "5729b9b41ece",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ Comments URL: https://news.ycombinator.com/item?id=50730738 Points: 2246 # Comments: 1101",
+      "source_name": "Hacker News",
+      "source_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "published_at": "2026-12-02"
     }
   ]
 }
