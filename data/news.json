@@ -1,8 +1,53 @@
 {
-  "last_updated": "2026-12-03T09:50:19Z",
-  "date_display": "December 03, 2026",
-  "total_stories": 35,
+  "last_updated": "2026-12-04T16:39:05Z",
+  "date_display": "December 04, 2026",
+  "total_stories": 39,
   "stories": [
+    {
+      "id": "991c0bb33808",
+      "category": "Space Research",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "81df4b47cf7a",
+      "category": "Artificial Intelligence",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a simil",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "1d0781313883",
+      "category": "Space Research",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "67e1399c1f67",
+      "category": "Artificial Intelligence",
+      "title": "Rethinking governance for AI at scale",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users in",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "9f8537e6809c",
+      "category": "Artificial Intelligence",
+      "title": "Building for two complementary modes of AI work",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line betw",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "published_at": "2026-12-03"
+    },
     {
       "id": "b3051b6e7630",
       "category": "Semiconductors, Hardware & Quantum",
@@ -22,301 +67,292 @@
       "published_at": "2026-12-02"
     },
     {
-      "id": "a3190c09669c",
-      "category": "Artificial Intelligence",
-      "title": "Building the next cognitive network",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambigu",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "published_at": "2026-12-01"
-    },
-    {
-      "id": "7bca0090a315",
-      "category": "Artificial Intelligence",
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in c",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "published_at": "2026-12-01"
-    },
-    {
-      "id": "a599c67566d2",
-      "category": "Artificial Intelligence",
-      "title": "Securing the enterprise with AI detection and response",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which f",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "published_at": "2026-12-01"
-    },
-    {
-      "id": "9a96ec1d4535",
-      "category": "Artificial Intelligence",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more ne",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "published_at": "2026-12-01"
-    },
-    {
-      "id": "bd0ad0ab0884",
-      "category": "Artificial Intelligence",
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshel",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "published_at": "2026-12-01"
-    },
-    {
-      "id": "9dcf29b20c65",
-      "category": "Space Research",
-      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-      "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
+      "id": "9a6133f4ec3e",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
       "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-      "published_at": "2026-12-02"
+      "source_url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "published_at": "2026-12-04"
     },
     {
-      "id": "e1ebf64ee2d0",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-      "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+      "id": "dfd920e06629",
+      "category": "Artificial Intelligence",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
       "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-      "published_at": "2026-12-02"
+      "source_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "published_at": "2026-12-04"
     },
     {
-      "id": "28c6317fa244",
+      "id": "b7f74c27be38",
+      "category": "Artificial Intelligence",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "8b6fa013cae6",
       "category": "Semiconductors, Hardware & Quantum",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
       "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "published_at": "2026-12-02"
+      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "published_at": "2026-12-04"
     },
     {
-      "id": "757639fcc211",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "id": "65c68bfa98c8",
+      "category": "Trading, Fintech & Markets",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
       "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "published_at": "2026-12-02"
+      "source_url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "published_at": "2026-12-04"
     },
     {
-      "id": "fce7468df11d",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-      "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - in",
+      "id": "abda87fd795a",
+      "category": "Trading, Fintech & Markets",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "9142c71d3a1f",
+      "category": "Space Research",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "3739a9c9c210",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "03329e0b5db7",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "d07b00c3139d",
+      "category": "Space Research",
+      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "summary": "Pillowfort will be available to users aged 18 and above at launch.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "e6e5063bc333",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Jensen Huang’s testimony does not compute",
+      "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even w",
       "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-      "published_at": "2026-12-03"
+      "source_url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "published_at": "2026-12-04"
     },
     {
-      "id": "419c19391e41",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of ",
+      "id": "867a899a5f85",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "The Kindle is finally a great gadget",
+      "summary": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have been relatively featureless rectangles. ",
       "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-      "published_at": "2026-12-02"
+      "source_url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+      "published_at": "2026-12-04"
     },
     {
-      "id": "29111ee11ae4",
+      "id": "00c98b283c43",
       "category": "Programming & Developer Tools",
-      "title": "Xbox is cracking down on achievement stacking",
-      "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished, ",
+      "title": "Valve’s canceled indie showcase has left some developers scrambling",
+      "summary": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game stor",
       "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
-      "published_at": "2026-12-02"
+      "source_url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+      "published_at": "2026-12-04"
     },
     {
-      "id": "17c9ed8c521c",
+      "id": "ddbe07626352",
       "category": "Space Research",
-      "title": "Here's what we know about China's recent test of a space weapon",
-      "summary": "The test unfolded several hundred miles above Earth in late October.",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The rea",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "774b859ebbdd",
+      "category": "Space Research",
+      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+      "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
       "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "source_url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "d00aad773cc6",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+      "summary": "Help yourself to prizes by helping us raise money for good causes.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "1574aa8c14c3",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
       "published_at": "2026-12-03"
     },
     {
-      "id": "326b0609125c",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-      "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+      "id": "bfdb02b27fb7",
+      "category": "Programming & Developer Tools",
+      "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+      "summary": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
       "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-      "published_at": "2026-12-02"
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+      "published_at": "2026-12-03"
     },
     {
-      "id": "3aa799c8f886",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "How new materials can beat copper for internal chip wiring",
-      "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-      "published_at": "2026-12-02"
-    },
-    {
-      "id": "1cb488291f0b",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-      "summary": "State spent years digging through Amazon's trash to prevent pollution.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
-      "published_at": "2026-12-02"
-    },
-    {
-      "id": "49ff27b28095",
-      "category": "Space Research",
-      "title": "German company sets its sights on super heavy rocket after historic launch",
-      "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
-      "published_at": "2026-12-01"
-    },
-    {
-      "id": "56d18f290f92",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-      "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
-      "published_at": "2026-12-01"
-    },
-    {
-      "id": "f2549ba1b540",
+      "id": "92788a07dbca",
       "category": "Neurotechnology & Biotechnology",
-      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
-      "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
-      "published_at": "2026-12-01"
+      "title": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug",
+      "summary": "In a severe form of childhood epilepsy, every patient in a small trial saw at least a 50% reduction in seizure frequency.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/?utm_campaign=rss",
+      "published_at": "2026-12-04"
     },
     {
-      "id": "380c3dd80e20",
-      "category": "Space Research",
-      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
-      "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band ",
-      "source_name": "SpaceNews",
-      "source_url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
-      "published_at": "2026-12-03"
-    },
-    {
-      "id": "5db62151035f",
-      "category": "Space Research",
-      "title": "Basalt Space: Why we’re here.",
-      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
-      "source_name": "SpaceNews",
-      "source_url": "https://spacenews.com/basalt-space-why-were-here/",
-      "published_at": "2026-12-02"
-    },
-    {
-      "id": "16223fa81447",
-      "category": "Space Research",
-      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-      "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Miss",
-      "source_name": "SpaceNews",
-      "source_url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-      "published_at": "2026-12-02"
-    },
-    {
-      "id": "be8a99dfe4eb",
+      "id": "100b5f9f2142",
       "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
-      "summary": "In this edition of STAT's RSNA in 30 Seconds newsletter: FDA's approach to generative AI, legal liability, and the latest on whole body MRIs.",
+      "title": "STAT+: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
+      "summary": "Roche activated its incident response procedures after the company became the latest firm to be ‌hit by a possible cyberattack",
       "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/?utm_campaign=rss",
-      "published_at": "2026-12-02"
+      "source_url": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss",
+      "published_at": "2026-12-04"
     },
     {
-      "id": "aefbc69ff4ef",
+      "id": "70b1f93cebac",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Gearing up for the first FDA-approved psychedelics",
+      "summary": "On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? And how accessible would these new drugs be?",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "0789f60f575a",
       "category": "Regulation, Policy & Big Tech",
-      "title": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
-      "summary": "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT.",
+      "title": "New NIH proposal would get research in public much earlier",
+      "summary": "NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers:",
       "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
-      "published_at": "2026-12-02"
+      "source_url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
+      "published_at": "2026-12-04"
     },
     {
-      "id": "1c6170a77e7a",
-      "category": "Programming & Developer Tools",
-      "title": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?",
-      "summary": "Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement.",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/?utm_campaign=rss",
-      "published_at": "2026-12-02"
-    },
-    {
-      "id": "93cf93685318",
-      "category": "Programming & Developer Tools",
-      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open ",
-      "source_name": "GitHub Blog",
-      "source_url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "id": "ad1c1e1c2f99",
+      "id": "df4560540ebe",
       "category": "Regulation, Policy & Big Tech",
-      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-      "source_name": "BBC Technology",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
+      "summary": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "a636ca8f3034",
+      "category": "Programming & Developer Tools",
+      "title": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
+      "summary": "“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "d7cc573ba91c",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
+      "summary": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "8c3393c9ecec",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
+      "summary": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "2077c939fd19",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
+      "summary": "A group of institutional investors has filed shareholder proposals asking some of the largest drugmakers to disclose how they determine R&D spending for newly launched medicines.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss",
       "published_at": "2026-12-03"
     },
     {
-      "id": "211fb53ce0a8",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-      "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
-      "source_name": "BBC Technology",
-      "source_url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+      "id": "593b8fb8a16b",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "STAT+: Hospital use of generative AI explodes, data show",
+      "summary": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
       "published_at": "2026-12-03"
     },
     {
-      "id": "1e1be0b6fe0d",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "How Nvidia became a money-making machine worth trillions",
-      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-      "source_name": "BBC Technology",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-01"
-    },
-    {
-      "id": "2c52a2c4fac5",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Article URL: https://openai.com/index/joint-statement-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=50740554 Points: 325 # Comments: 252",
+      "id": "8cea213a3eed",
+      "category": "Trading, Fintech & Markets",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "summary": "Article URL: https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/ Comments URL: https://news.ycombinator.com/item?id=50759957 Points: 273 # Comments: 87",
       "source_name": "Hacker News",
-      "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-      "published_at": "2026-12-03"
+      "source_url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "published_at": "2026-12-04"
     },
     {
-      "id": "3c3a571be86a",
+      "id": "771c530a052e",
       "category": "Programming & Developer Tools",
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 232 # Comments: 101",
+      "title": "Future of Software Is Open Source",
+      "summary": "Article URL: https://bexx.io/post/future-of-software-is-open-source/ Comments URL: https://news.ycombinator.com/item?id=50757204 Points: 184 # Comments: 146",
       "source_name": "Hacker News",
-      "source_url": "https://8e9f.github.io/amber_eye/",
-      "published_at": "2026-12-02"
+      "source_url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "published_at": "2026-12-04"
     },
     {
-      "id": "1bc54e021561",
+      "id": "2a7b6cbaff9e",
       "category": "Programming & Developer Tools",
-      "title": "Laravel Go",
-      "summary": "Article URL: https://github.com/laravel/go Comments URL: https://news.ycombinator.com/item?id=50733083 Points: 234 # Comments: 174",
+      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "summary": "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 134 # Comments: 6",
       "source_name": "Hacker News",
-      "source_url": "https://github.com/laravel/go",
-      "published_at": "2026-12-02"
+      "source_url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "published_at": "2026-12-04"
     },
     {
-      "id": "5729b9b41ece",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ Comments URL: https://news.ycombinator.com/item?id=50730738 Points: 2246 # Comments: 1101",
+      "id": "5b995cfacaac",
+      "category": "Programming & Developer Tools",
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "summary": "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler Comments URL: https://news.ycombinator.com/item?id=50755297 Points: 148 # Comments: 76",
       "source_name": "Hacker News",
-      "source_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "published_at": "2026-12-02"
+      "source_url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+      "published_at": "2026-12-04"
     }
   ]
 }
