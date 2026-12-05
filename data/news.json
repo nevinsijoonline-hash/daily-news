@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-04T16:39:05Z",
-  "date_display": "December 04, 2026",
-  "total_stories": 39,
+  "last_updated": "2026-12-05T16:48:56Z",
+  "date_display": "December 05, 2026",
+  "total_stories": 38,
   "stories": [
     {
       "id": "991c0bb33808",
@@ -49,22 +49,58 @@
       "published_at": "2026-12-03"
     },
     {
-      "id": "b3051b6e7630",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to ",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-      "published_at": "2026-12-02"
+      "id": "f2f0fc4c3414",
+      "category": "Artificial Intelligence",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "published_at": "2026-12-05"
     },
     {
-      "id": "22c7385d541d",
+      "id": "6837082ad86e",
+      "category": "Programming & Developer Tools",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "published_at": "2026-12-05"
+    },
+    {
+      "id": "dde2fffd59d4",
       "category": "Artificial Intelligence",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI ",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "published_at": "2026-12-02"
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "published_at": "2026-12-05"
+    },
+    {
+      "id": "0e8759300aa8",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "a37aed59ac67",
+      "category": "Artificial Intelligence",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "b8ef15878878",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "published_at": "2026-12-04"
     },
     {
       "id": "9a6133f4ec3e",
@@ -73,24 +109,6 @@
       "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
       "source_name": "TechCrunch",
       "source_url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "dfd920e06629",
-      "category": "Artificial Intelligence",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "b7f74c27be38",
-      "category": "Artificial Intelligence",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
       "published_at": "2026-12-04"
     },
     {
@@ -112,84 +130,66 @@
       "published_at": "2026-12-04"
     },
     {
-      "id": "abda87fd795a",
+      "id": "558c594cb6d2",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Ta",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "54cb3d776a56",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Drugs aren’t good for everyone",
+      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. ",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "47b82b52be2e",
+      "category": "Space Research",
+      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Invest",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "4e02ed2490cf",
       "category": "Trading, Fintech & Markets",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-      "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-      "published_at": "2026-12-03"
-    },
-    {
-      "id": "9142c71d3a1f",
-      "category": "Space Research",
-      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
-      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-      "published_at": "2026-12-03"
-    },
-    {
-      "id": "3739a9c9c210",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-      "published_at": "2026-12-03"
-    },
-    {
-      "id": "03329e0b5db7",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "published_at": "2026-12-03"
-    },
-    {
-      "id": "d07b00c3139d",
-      "category": "Space Research",
-      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-      "summary": "Pillowfort will be available to users aged 18 and above at launch.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
-      "published_at": "2026-12-03"
-    },
-    {
-      "id": "e6e5063bc333",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "Jensen Huang’s testimony does not compute",
-      "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even w",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" J",
       "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "source_url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
       "published_at": "2026-12-04"
     },
     {
-      "id": "867a899a5f85",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "The Kindle is finally a great gadget",
-      "summary": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have been relatively featureless rectangles. ",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "00c98b283c43",
+      "id": "3a60597f214b",
       "category": "Programming & Developer Tools",
-      "title": "Valve’s canceled indie showcase has left some developers scrambling",
-      "summary": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game stor",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
       "published_at": "2026-12-04"
     },
     {
-      "id": "ddbe07626352",
+      "id": "4d4b0938a975",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "185b5f2cdfcd",
       "category": "Space Research",
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The rea",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
       "published_at": "2026-12-04"
     },
     {
@@ -220,13 +220,40 @@
       "published_at": "2026-12-03"
     },
     {
-      "id": "bfdb02b27fb7",
-      "category": "Programming & Developer Tools",
-      "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
-      "summary": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+      "id": "6e81a0c0344a",
+      "category": "Space Research",
+      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+      "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Spac",
+      "source_name": "SpaceNews",
+      "source_url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
       "published_at": "2026-12-03"
+    },
+    {
+      "id": "a489a57c37bd",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+      "summary": "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "f2d73cd51587",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "STAT+: FDA approves first drug for CNS lymphoma",
+      "summary": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": "21fd9f03e006",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+      "summary": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
+      "published_at": "2026-12-04"
     },
     {
       "id": "92788a07dbca",
@@ -244,15 +271,6 @@
       "summary": "Roche activated its incident response procedures after the company became the latest firm to be ‌hit by a possible cyberattack",
       "source_name": "STAT News",
       "source_url": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "70b1f93cebac",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "Gearing up for the first FDA-approved psychedelics",
-      "summary": "On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? And how accessible would these new drugs be?",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
       "published_at": "2026-12-04"
     },
     {
@@ -292,67 +310,40 @@
       "published_at": "2026-12-04"
     },
     {
-      "id": "8c3393c9ecec",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
-      "summary": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
-      "published_at": "2026-12-04"
+      "id": "ad1c1e1c2f99",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05"
     },
     {
-      "id": "2077c939fd19",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
-      "summary": "A group of institutional investors has filed shareholder proposals asking some of the largest drugmakers to disclose how they determine R&D spending for newly launched medicines.",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss",
-      "published_at": "2026-12-03"
-    },
-    {
-      "id": "593b8fb8a16b",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: Hospital use of generative AI explodes, data show",
-      "summary": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
-      "published_at": "2026-12-03"
-    },
-    {
-      "id": "8cea213a3eed",
-      "category": "Trading, Fintech & Markets",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "summary": "Article URL: https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/ Comments URL: https://news.ycombinator.com/item?id=50759957 Points: 273 # Comments: 87",
-      "source_name": "Hacker News",
-      "source_url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "771c530a052e",
+      "id": "0ff6fe705a29",
       "category": "Programming & Developer Tools",
-      "title": "Future of Software Is Open Source",
-      "summary": "Article URL: https://bexx.io/post/future-of-software-is-open-source/ Comments URL: https://news.ycombinator.com/item?id=50757204 Points: 184 # Comments: 146",
+      "title": "Why not rewrite ESLint in Rust?",
+      "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 106 # Comments: 99",
       "source_name": "Hacker News",
-      "source_url": "https://bexx.io/post/future-of-software-is-open-source/",
-      "published_at": "2026-12-04"
+      "source_url": "https://github.com/eslint/eslint/discussions/21626",
+      "published_at": "2026-12-05"
     },
     {
-      "id": "2a7b6cbaff9e",
+      "id": "61a3fec9e200",
       "category": "Programming & Developer Tools",
-      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-      "summary": "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 134 # Comments: 6",
+      "title": "FreeHand",
+      "summary": "Article URL: https://microsoft.github.io/FreeHand/ Comments URL: https://news.ycombinator.com/item?id=50770612 Points: 215 # Comments: 100",
       "source_name": "Hacker News",
-      "source_url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-      "published_at": "2026-12-04"
+      "source_url": "https://microsoft.github.io/FreeHand/",
+      "published_at": "2026-12-05"
     },
     {
-      "id": "5b995cfacaac",
+      "id": "37ebf8398fe3",
       "category": "Programming & Developer Tools",
-      "title": "Am I a developer or just a good Googler? (2013)",
-      "summary": "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler Comments URL: https://news.ycombinator.com/item?id=50755297 Points: 148 # Comments: 76",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "summary": "Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f Comments URL: https://news.ycombinator.com/item?id=50770294 Points: 177 # Comments: 71",
       "source_name": "Hacker News",
-      "source_url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
-      "published_at": "2026-12-04"
+      "source_url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "published_at": "2026-12-05"
     }
   ]
 }
