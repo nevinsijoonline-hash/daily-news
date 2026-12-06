@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-05T16:48:56Z",
-  "date_display": "December 05, 2026",
-  "total_stories": 38,
+  "last_updated": "2026-12-06T16:49:37Z",
+  "date_display": "December 06, 2026",
+  "total_stories": 35,
   "stories": [
     {
       "id": "991c0bb33808",
@@ -31,22 +31,40 @@
       "published_at": "2026-12-04"
     },
     {
-      "id": "67e1399c1f67",
+      "id": "e6b718ed3859",
       "category": "Artificial Intelligence",
-      "title": "Rethinking governance for AI at scale",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users in",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "published_at": "2026-12-03"
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "published_at": "2026-12-06"
     },
     {
-      "id": "9f8537e6809c",
+      "id": "03ab832ce195",
       "category": "Artificial Intelligence",
-      "title": "Building for two complementary modes of AI work",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line betw",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "published_at": "2026-12-03"
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "published_at": "2026-12-05"
+    },
+    {
+      "id": "ad0bab3d154f",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published_at": "2026-12-05"
+    },
+    {
+      "id": "601ea175c07c",
+      "category": "Programming & Developer Tools",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "published_at": "2026-12-05"
     },
     {
       "id": "f2f0fc4c3414",
@@ -112,58 +130,67 @@
       "published_at": "2026-12-04"
     },
     {
-      "id": "8b6fa013cae6",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "65c68bfa98c8",
-      "category": "Trading, Fintech & Markets",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "558c594cb6d2",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Ta",
+      "id": "b68409c2c496",
+      "category": "Programming & Developer Tools",
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time har",
       "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "published_at": "2026-12-04"
+      "source_url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "published_at": "2026-12-06"
     },
     {
-      "id": "54cb3d776a56",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "Drugs aren’t good for everyone",
-      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. ",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "47b82b52be2e",
+      "id": "f9c8f6bb2c9b",
       "category": "Space Research",
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Invest",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to canc",
       "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "published_at": "2026-12-05"
+    },
+    {
+      "id": "69cd96645768",
+      "category": "Trading, Fintech & Markets",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, bu",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "published_at": "2026-12-05"
+    },
+    {
+      "id": "522bd8ee1c33",
+      "category": "Space Research",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, ",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "published_at": "2026-12-05"
+    },
+    {
+      "id": "4fa12ebb52f0",
+      "category": "Space Research",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of ",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
       "published_at": "2026-12-04"
     },
     {
-      "id": "4e02ed2490cf",
-      "category": "Trading, Fintech & Markets",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" J",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "published_at": "2026-12-04"
+      "id": "35b2ebacda12",
+      "category": "Programming & Developer Tools",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "published_at": "2026-12-06"
+    },
+    {
+      "id": "e60bd22b534c",
+      "category": "Space Research",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "summary": "\"China appears to have done something the United States has not done.\"",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "published_at": "2026-12-05"
     },
     {
       "id": "3a60597f214b",
@@ -184,24 +211,6 @@
       "published_at": "2026-12-04"
     },
     {
-      "id": "185b5f2cdfcd",
-      "category": "Space Research",
-      "title": "The European Space Agency is seeking its own human spaceflight program",
-      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "774b859ebbdd",
-      "category": "Space Research",
-      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-      "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-      "published_at": "2026-12-04"
-    },
-    {
       "id": "d00aad773cc6",
       "category": "Semiconductors, Hardware & Quantum",
       "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
@@ -217,15 +226,6 @@
       "summary": "Preparing for quantum-safe encryption means securing today's systems.",
       "source_name": "Ars Technica",
       "source_url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-      "published_at": "2026-12-03"
-    },
-    {
-      "id": "6e81a0c0344a",
-      "category": "Space Research",
-      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-      "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Spac",
-      "source_name": "SpaceNews",
-      "source_url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
       "published_at": "2026-12-03"
     },
     {
@@ -316,33 +316,6 @@
       "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
       "source_name": "BBC Technology",
       "source_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05"
-    },
-    {
-      "id": "0ff6fe705a29",
-      "category": "Programming & Developer Tools",
-      "title": "Why not rewrite ESLint in Rust?",
-      "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 106 # Comments: 99",
-      "source_name": "Hacker News",
-      "source_url": "https://github.com/eslint/eslint/discussions/21626",
-      "published_at": "2026-12-05"
-    },
-    {
-      "id": "61a3fec9e200",
-      "category": "Programming & Developer Tools",
-      "title": "FreeHand",
-      "summary": "Article URL: https://microsoft.github.io/FreeHand/ Comments URL: https://news.ycombinator.com/item?id=50770612 Points: 215 # Comments: 100",
-      "source_name": "Hacker News",
-      "source_url": "https://microsoft.github.io/FreeHand/",
-      "published_at": "2026-12-05"
-    },
-    {
-      "id": "37ebf8398fe3",
-      "category": "Programming & Developer Tools",
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "summary": "Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f Comments URL: https://news.ycombinator.com/item?id=50770294 Points: 177 # Comments: 71",
-      "source_name": "Hacker News",
-      "source_url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
       "published_at": "2026-12-05"
     }
   ]
