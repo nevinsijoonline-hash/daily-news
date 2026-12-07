@@ -1,178 +1,160 @@
 {
-  "last_updated": "2026-12-06T16:49:37Z",
-  "date_display": "December 06, 2026",
-  "total_stories": 35,
+  "last_updated": "2026-12-07T21:25:43Z",
+  "date_display": "December 07, 2026",
+  "total_stories": 29,
   "stories": [
     {
-      "id": "991c0bb33808",
-      "category": "Space Research",
-      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "81df4b47cf7a",
-      "category": "Artificial Intelligence",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a simil",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "1d0781313883",
-      "category": "Space Research",
-      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can",
-      "source_name": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "e6b718ed3859",
-      "category": "Artificial Intelligence",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "published_at": "2026-12-06"
-    },
-    {
-      "id": "03ab832ce195",
-      "category": "Artificial Intelligence",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "published_at": "2026-12-05"
-    },
-    {
-      "id": "ad0bab3d154f",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "published_at": "2026-12-05"
-    },
-    {
-      "id": "601ea175c07c",
-      "category": "Programming & Developer Tools",
-      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-      "published_at": "2026-12-05"
-    },
-    {
-      "id": "f2f0fc4c3414",
-      "category": "Artificial Intelligence",
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "published_at": "2026-12-05"
-    },
-    {
-      "id": "6837082ad86e",
-      "category": "Programming & Developer Tools",
-      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
-      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-      "published_at": "2026-12-05"
-    },
-    {
-      "id": "dde2fffd59d4",
-      "category": "Artificial Intelligence",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "published_at": "2026-12-05"
-    },
-    {
-      "id": "0e8759300aa8",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "a37aed59ac67",
-      "category": "Artificial Intelligence",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "b8ef15878878",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "9a6133f4ec3e",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "Data centers and startups face big changes with new permitting bill",
-      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "b68409c2c496",
-      "category": "Programming & Developer Tools",
-      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time har",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-      "published_at": "2026-12-06"
-    },
-    {
-      "id": "f9c8f6bb2c9b",
-      "category": "Space Research",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to canc",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "published_at": "2026-12-05"
-    },
-    {
-      "id": "69cd96645768",
+      "id": "7c6e87c8ffeb",
       "category": "Trading, Fintech & Markets",
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, bu",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "published_at": "2026-12-05"
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "published_at": "2026-12-07"
     },
     {
-      "id": "522bd8ee1c33",
-      "category": "Space Research",
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, ",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-      "published_at": "2026-12-05"
+      "id": "c9bec826510e",
+      "category": "Artificial Intelligence",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pacho",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "published_at": "2026-12-07"
     },
     {
-      "id": "4fa12ebb52f0",
+      "id": "c3e2f9fc7676",
+      "category": "Artificial Intelligence",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development ",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "9b4ea3bd6d90",
+      "category": "Artificial Intelligence",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "9c635c989ec3",
+      "category": "Artificial Intelligence",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "f23d278f39f8",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "590c6f86615c",
       "category": "Space Research",
-      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of ",
+      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+      "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "f3c40c48fa2d",
+      "category": "Artificial Intelligence",
+      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+      "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "670452329a75",
+      "category": "Trading, Fintech & Markets",
+      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+      "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "01fef3f40621",
+      "category": "Artificial Intelligence",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "f2ab25699fe3",
+      "category": "Space Research",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "ab3860f6a0d5",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "published_at": "2026-12-06"
+    },
+    {
+      "id": "d74ae2a04c56",
+      "category": "Trading, Fintech & Markets",
+      "title": "The PlayStation 5 is back in stock",
+      "summary": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but ",
       "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-      "published_at": "2026-12-04"
+      "source_url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "71958755a55b",
+      "category": "Space Research",
+      "title": "The Light Phone is getting its own kind of app store",
+      "summary": "Light, the company behind the minimalist Light Phone, is officially launching its new app store-like Tool Library that lets users add more capabilities to their devices for free. The hub offers more than 40 open-source tools built on LightOS, ranging from internet radio streaming",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "d47625a30335",
+      "category": "Space Research",
+      "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
+      "summary": "The largest corporate merger in history is officially DOA. In a filing today with the Securities and Exchange Commission, Tesla and SpaceX confirmed that their special committees failed to agree on terms and have formally ended their talks. It was a strangely anticlimactic end to",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "38a8b292d350",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+      "summary": "The 2026 season delivered some good racing despite flawed technical regulations.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "145c700a3bb3",
+      "category": "Space Research",
+      "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+      "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+      "published_at": "2026-12-07"
     },
     {
       "id": "35b2ebacda12",
@@ -193,121 +175,58 @@
       "published_at": "2026-12-05"
     },
     {
-      "id": "3a60597f214b",
-      "category": "Programming & Developer Tools",
-      "title": "Chrome will stop trusting popular HTTPS certificates in March",
-      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "4d4b0938a975",
+      "id": "6990697cf6e4",
       "category": "Neurotechnology & Biotechnology",
-      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
-      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
-      "published_at": "2026-12-04"
+      "title": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
+      "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
+      "published_at": "2026-12-07"
     },
     {
-      "id": "d00aad773cc6",
+      "id": "1cf184c3aae5",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
+      "summary": "Eli Lilly shared that its next-gen obesity drug retatrutide led to more weight loss in a head-to-head trial against its blockbuster Zepbound.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "cc937eea281f",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
+      "summary": "Two of the most well-known GLP-1 telehealth companies have been cutting costs and loosening clinical standards, current and former clinicians say.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "82cd8fd46644",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms",
+      "summary": "Sanofi’s recent purchase of the biotech Insmed was a sign that the company, facing pressure to reinvent itself, means business.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "6df35e0c1b6c",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
+      "summary": "Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\"",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
+      "published_at": "2026-12-06"
+    },
+    {
+      "id": "8da72acf0f26",
       "category": "Semiconductors, Hardware & Quantum",
-      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-      "summary": "Help yourself to prizes by helping us raise money for good causes.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "1574aa8c14c3",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "The NSA's six steps to prepare for post-quantum cryptography",
-      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-      "published_at": "2026-12-03"
-    },
-    {
-      "id": "a489a57c37bd",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
-      "summary": "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith.",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "f2d73cd51587",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: FDA approves first drug for CNS lymphoma",
-      "summary": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer.",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "21fd9f03e006",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
-      "summary": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants.",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "92788a07dbca",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug",
-      "summary": "In a severe form of childhood epilepsy, every patient in a small trial saw at least a 50% reduction in seizure frequency.",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/?utm_campaign=rss",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "100b5f9f2142",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
-      "summary": "Roche activated its incident response procedures after the company became the latest firm to be ‌hit by a possible cyberattack",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "0789f60f575a",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "New NIH proposal would get research in public much earlier",
-      "summary": "NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers:",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "df4560540ebe",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
-      "summary": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "a636ca8f3034",
-      "category": "Programming & Developer Tools",
-      "title": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
-      "summary": "“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder.",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": "d7cc573ba91c",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
-      "summary": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.",
-      "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss",
-      "published_at": "2026-12-04"
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07"
     },
     {
       "id": "ad1c1e1c2f99",
@@ -317,6 +236,33 @@
       "source_name": "BBC Technology",
       "source_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-05"
+    },
+    {
+      "id": "a145a27b7a1d",
+      "category": "Programming & Developer Tools",
+      "title": "GitHub needs collective moderation primitives",
+      "summary": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 148 # Comments: 70",
+      "source_name": "Hacker News",
+      "source_url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "90ac76e5f96e",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/ Comments URL: https://news.ycombinator.com/item?id=50796259 Points: 134 # Comments: 52",
+      "source_name": "Hacker News",
+      "source_url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "97e21cfd9562",
+      "category": "Programming & Developer Tools",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "summary": "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 489 # Comments: 129",
+      "source_name": "Hacker News",
+      "source_url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "published_at": "2026-12-07"
     }
   ]
 }
