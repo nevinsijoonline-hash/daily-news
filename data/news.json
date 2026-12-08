@@ -1,8 +1,17 @@
 {
-  "last_updated": "2026-12-07T21:25:43Z",
-  "date_display": "December 07, 2026",
-  "total_stories": 29,
+  "last_updated": "2026-12-08T20:01:40Z",
+  "date_display": "December 08, 2026",
+  "total_stories": 28,
   "stories": [
+    {
+      "id": "aba798d2b850",
+      "category": "Artificial Intelligence",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "published_at": "2026-12-08"
+    },
     {
       "id": "7c6e87c8ffeb",
       "category": "Trading, Fintech & Markets",
@@ -31,111 +40,120 @@
       "published_at": "2026-12-07"
     },
     {
-      "id": "9b4ea3bd6d90",
+      "id": "0c74f7b722d8",
       "category": "Artificial Intelligence",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
       "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "published_at": "2026-12-07"
+      "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "9c635c989ec3",
+      "id": "ccbd5e3cd687",
       "category": "Artificial Intelligence",
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
       "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "published_at": "2026-12-07"
+      "source_url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "f23d278f39f8",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-      "published_at": "2026-12-07"
-    },
-    {
-      "id": "590c6f86615c",
-      "category": "Space Research",
-      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-      "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-      "published_at": "2026-12-07"
-    },
-    {
-      "id": "f3c40c48fa2d",
+      "id": "fe45116b5387",
       "category": "Artificial Intelligence",
-      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-      "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
       "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-      "published_at": "2026-12-07"
+      "source_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "670452329a75",
+      "id": "13623f9ec077",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+      "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "ff8d7327501c",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "dd2c7da6bb0e",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "40fed6cb80fa",
       "category": "Trading, Fintech & Markets",
-      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
       "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-      "published_at": "2026-12-07"
+      "source_url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "01fef3f40621",
-      "category": "Artificial Intelligence",
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "published_at": "2026-12-07"
+      "id": "a2c35f269a2e",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by the Associated Press and The New York Times. The updated indictment, unsealed on Tuesday, builds on a federal case agai",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "f2ab25699fe3",
-      "category": "Space Research",
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "published_at": "2026-12-07"
+      "id": "6f4cdc2f5053",
+      "category": "Programming & Developer Tools",
+      "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+      "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "ab3860f6a0d5",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "published_at": "2026-12-06"
+      "id": "2856f9b624bb",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "d74ae2a04c56",
+      "id": "fa650ab5206d",
       "category": "Trading, Fintech & Markets",
-      "title": "The PlayStation 5 is back in stock",
-      "summary": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but ",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
-      "published_at": "2026-12-07"
+      "title": "The EV market isn't getting a fair shake in America",
+      "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "71958755a55b",
+      "id": "daa6a3d779a2",
       "category": "Space Research",
-      "title": "The Light Phone is getting its own kind of app store",
-      "summary": "Light, the company behind the minimalist Light Phone, is officially launching its new app store-like Tool Library that lets users add more capabilities to their devices for free. The hub offers more than 40 open-source tools built on LightOS, ranging from internet radio streaming",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
-      "published_at": "2026-12-07"
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+      "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "d47625a30335",
-      "category": "Space Research",
-      "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
-      "summary": "The largest corporate merger in history is officially DOA. In a filing today with the Securities and Exchange Commission, Tesla and SpaceX confirmed that their special committees failed to agree on terms and have formally ended their talks. It was a strangely anticlimactic end to",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
+      "id": "83d27832c8c0",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+      "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up to 23.5%.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
       "published_at": "2026-12-07"
     },
     {
@@ -148,76 +166,67 @@
       "published_at": "2026-12-07"
     },
     {
-      "id": "145c700a3bb3",
+      "id": "2f238b90cced",
       "category": "Space Research",
-      "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
-      "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
-      "published_at": "2026-12-07"
+      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+      "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations",
+      "source_name": "SpaceNews",
+      "source_url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "35b2ebacda12",
-      "category": "Programming & Developer Tools",
-      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-      "published_at": "2026-12-06"
-    },
-    {
-      "id": "e60bd22b534c",
-      "category": "Space Research",
-      "title": "US official: China tested a new kind of space weapon nobody else has",
-      "summary": "\"China appears to have done something the United States has not done.\"",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-      "published_at": "2026-12-05"
-    },
-    {
-      "id": "6990697cf6e4",
+      "id": "608146a48d4a",
       "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
-      "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
+      "title": "STAT+: Wyden memo lays out health care goals and cautions against compromising with GOP",
+      "summary": "Oregon Sen. Ron Wyden wants Democrats to lower drug costs, restore ACA subsidies and expand Medicare benefits.",
       "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
-      "published_at": "2026-12-07"
+      "source_url": "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/?utm_campaign=rss",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "1cf184c3aae5",
+      "id": "7fc96d7b6f12",
       "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
-      "summary": "Eli Lilly shared that its next-gen obesity drug retatrutide led to more weight loss in a head-to-head trial against its blockbuster Zepbound.",
+      "title": "STAT+: Treeline Biosciences, biotech’s silent unicorn, speaks at last",
+      "summary": "For years, Treeline Biosciences has been biotech’s silent startup. Now its co-founders have plenty to say.",
       "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
-      "published_at": "2026-12-07"
+      "source_url": "https://www.statnews.com/2026/12/08/treeline-biosciences-cancer-biotech-merger-interview/?utm_campaign=rss",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "cc937eea281f",
+      "id": "aedb3a650348",
       "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
-      "summary": "Two of the most well-known GLP-1 telehealth companies have been cutting costs and loosening clinical standards, current and former clinicians say.",
+      "title": "STAT+: Cytokinetics expands reach of heart drug with international marketing pact",
+      "summary": "Cytokinetics announced a new partnership with Medison aimed at expanding sales of its heart drug Myqorzo beyond the U.S., Europe, China, and Japan.",
       "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss",
-      "published_at": "2026-12-07"
+      "source_url": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/?utm_campaign=rss",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "82cd8fd46644",
+      "id": "bf1f96dfc610",
       "category": "Neurotechnology & Biotechnology",
-      "title": "STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms",
-      "summary": "Sanofi’s recent purchase of the biotech Insmed was a sign that the company, facing pressure to reinvent itself, means business.",
+      "title": "STAT+: Pharmalittle: We’re reading about U.S. biotech restrictions in China, a Lilly obesity pill, and more",
+      "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing obesity treatments with longer-lasting effects",
       "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss",
-      "published_at": "2026-12-07"
+      "source_url": "https://www.statnews.com/pharmalot/2026/12/08/us-china-biotech-restrictions-lilly-obesity-pill/?utm_campaign=rss",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "6df35e0c1b6c",
+      "id": "358c83ae0af9",
       "category": "Regulation, Policy & Big Tech",
-      "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
-      "summary": "Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\"",
+      "title": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen",
+      "summary": "“On July 1, 2015, my own lymphocytes — 148 billion of them — were returned to me,” writes Patient 4095, aka Celine Ryan.",
       "source_name": "STAT News",
-      "source_url": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
-      "published_at": "2026-12-06"
+      "source_url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/?utm_campaign=rss",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "245312308127",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Opinion: Who gets to say no to genetically modified mosquitoes?",
+      "summary": "Some fear new pest control technologies. Others want the protection from mosquito-borne illness. Who gets to decide?",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/08/genetically-modified-mosquitoes-ticks-public-health-trump-executive-order/?utm_campaign=rss",
+      "published_at": "2026-12-08"
     },
     {
       "id": "8da72acf0f26",
@@ -229,40 +238,22 @@
       "published_at": "2026-12-07"
     },
     {
-      "id": "ad1c1e1c2f99",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "source_name": "BBC Technology",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05"
-    },
-    {
-      "id": "a145a27b7a1d",
+      "id": "978cae283c10",
       "category": "Programming & Developer Tools",
-      "title": "GitHub needs collective moderation primitives",
-      "summary": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 148 # Comments: 70",
+      "title": "Updates to R2 Pricing in 2027",
+      "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/ Comments URL: https://news.ycombinator.com/item?id=50809372 Points: 159 # Comments: 77",
       "source_name": "Hacker News",
-      "source_url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-      "published_at": "2026-12-07"
+      "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "published_at": "2026-12-08"
     },
     {
-      "id": "90ac76e5f96e",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "summary": "Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/ Comments URL: https://news.ycombinator.com/item?id=50796259 Points: 134 # Comments: 52",
-      "source_name": "Hacker News",
-      "source_url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "published_at": "2026-12-07"
-    },
-    {
-      "id": "97e21cfd9562",
+      "id": "88d5387b9160",
       "category": "Programming & Developer Tools",
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "summary": "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 489 # Comments: 129",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 421 # Comments: 303",
       "source_name": "Hacker News",
-      "source_url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "published_at": "2026-12-07"
+      "source_url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "published_at": "2026-12-08"
     }
   ]
 }
