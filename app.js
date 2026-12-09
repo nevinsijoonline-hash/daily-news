@@ -18,10 +18,12 @@ const saveSet = (key, set) => {
 const state = {
   stories: [],
   category: 'All',
+  source: 'All',
   query: '',
   unreadOnly: false,
   saved: getSet('saved_stories'),
   read: getSet('read_stories'),
+  keywords: (() => { try { return JSON.parse(localStorage.getItem('highlight_keywords') || '[]'); } catch { return []; } })(),
   lastUpdated: '',
 };
 const $ = (sel) => document.querySelector(sel);
@@ -118,7 +120,9 @@ function card(story) {
     if (window.askAboutStory) window.askAboutStory(story);
   });
 
-  const article = el('article', { className: `card${state.read.has(id) ? ' is-read' : ''}` });
+  const textHay = `${story.title} ${story.summary} ${story.source_name}`.toLowerCase();
+  const isHighlighted = state.keywords.some((kw) => kw && textHay.includes(kw.toLowerCase()));
+  const article = el('article', { className: `card${state.read.has(id) ? ' is-read' : ''}${isHighlighted ? ' is-highlighted' : ''}` });
   article.style.setProperty('--h', hueFor(story.category));
   article.append(
     el('span', { className: 'badge', textContent: story.category }),
@@ -133,17 +137,32 @@ function card(story) {
   return article;
 }
 
-function render() {
+function getFilteredStories() {
   const q = state.query.trim().toLowerCase();
-  const list = state.stories.filter((s) => {
+  return state.stories.filter((s) => {
     const id = s.source_url || s.title;
     const inCategory = state.category === 'All'
       || (state.category === 'Saved' ? state.saved.has(id) : s.category === state.category);
+    const inSource = state.source === 'All' || s.source_name === state.source;
     const inUnread = !state.unreadOnly || !state.read.has(id);
     const hay = `${s.title} ${s.summary} ${s.source_name} ${s.category}`.toLowerCase();
-    return inCategory && inUnread && (!q || hay.includes(q));
+    return inCategory && inSource && inUnread && (!q || hay.includes(q));
   });
+}
 
+function buildSourceFilter() {
+  const sel = $('#source-filter');
+  if (!sel) return;
+  const sources = [...new Set(state.stories.map((s) => s.source_name).filter(Boolean))].sort();
+  sel.replaceChildren(
+    el('option', { value: 'All', textContent: 'All sources' }),
+    ...sources.map((src) => el('option', { value: src, textContent: src }))
+  );
+  sel.value = sources.includes(state.source) ? state.source : 'All';
+}
+
+function render() {
+  const list = getFilteredStories();
   $('#grid').replaceChildren(...list.map(card));
   $('#count').textContent = `${list.length} of ${state.stories.length} stories`;
   $('#empty').hidden = list.length > 0;
@@ -186,6 +205,7 @@ async function load() {
     }
   }
   buildFilters();
+  buildSourceFilter();
   render();
 }
 
@@ -362,3 +382,48 @@ window.askAboutStory = (story) => {
   input.value = `Explain this story in detail and why it matters: "${story.title}" (${story.source_name}) — ${story.summary}`;
   form.dispatchEvent(new Event('submit', { cancelable: true, bubbles: true }));
 };
+
+$('#source-filter')?.addEventListener('change', (e) => {
+  state.source = e.target.value;
+  render();
+});
+
+$('#keywords-btn')?.addEventListener('click', () => {
+  const input = prompt('Highlight keywords (comma-separated, e.g. NVIDIA, SpaceX, Rust):', state.keywords.join(', '));
+  if (input === null) return;
+  state.keywords = input.split(',').map((k) => k.trim()).filter(Boolean);
+  try { localStorage.setItem('highlight_keywords', JSON.stringify(state.keywords)); } catch {}
+  render();
+});
+
+$('#export-btn')?.addEventListener('click', async (e) => {
+  const btn = e.currentTarget;
+  const list = getFilteredStories();
+  const md = list.map((s) => `- **${s.title}** (${s.source_name}) — ${s.summary} [Link](${s.source_url})`).join('\n');
+  try {
+    await navigator.clipboard.writeText(md || 'No stories to export.');
+    btn.textContent = '✓ Exported';
+    setTimeout(() => { btn.textContent = '📋 Export'; }, 1400);
+  } catch {}
+});
+
+$('#listen-btn')?.addEventListener('click', (e) => {
+  const btn = e.currentTarget;
+  if (!('speechSynthesis' in window)) return;
+  if (speechSynthesis.speaking) {
+    speechSynthesis.cancel();
+    btn.textContent = '🔊';
+    return;
+  }
+  const tldr = $('#tldr-content')?.textContent || '';
+  const useTldr = tldr && !tldr.startsWith('Click Generate') && !tldr.startsWith('Generating');
+  const text = useTldr
+    ? tldr
+    : getFilteredStories().slice(0, 10).map((s, i) => `${i + 1}. ${s.title}. ${s.summary}`).join(' ');
+  if (!text) return;
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.onend = () => { btn.textContent = '🔊'; };
+  utter.onerror = () => { btn.textContent = '🔊'; };
+  btn.textContent = '⏹';
+  speechSynthesis.speak(utter);
+});

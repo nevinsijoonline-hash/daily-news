@@ -402,3 +402,12 @@ a:focus-visible {
   color: #fff;
   border-color: transparent;
 }
+
+.card.is-highlighted {
+  border-color: var(--accent, #2563eb);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.22);
+}
+
+#source-filter {
+  max-width: 170px;
+}

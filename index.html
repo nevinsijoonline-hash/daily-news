@@ -32,6 +32,7 @@
 
   <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.json">
 
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -41,6 +42,7 @@
       <div class="title-row">
         <h1>Nevin's Daily Tech &amp; Frontier Briefing</h1>
         <div class="actions">
+          <button id="listen-btn" class="icon-btn" type="button" aria-label="Listen to briefing" title="Listen to briefing">🔊</button>
           <button id="refresh-btn" class="icon-btn" type="button" aria-label="Refresh news" title="Refresh news">↻</button>
           <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle light and dark mode" title="Toggle theme">◐</button>
         </div>
@@ -64,7 +66,12 @@
           <span class="sr-only">Search stories</span>
           <input id="search" type="search" placeholder="Search headlines, summaries, or sources… (/)" autocomplete="off">
         </label>
+        <select id="source-filter" class="pill" aria-label="Filter by source">
+          <option value="All">All sources</option>
+        </select>
         <button id="unread-toggle" class="pill" type="button" aria-pressed="false">Unread only</button>
+        <button id="keywords-btn" class="pill" type="button" title="Highlight keywords">★ Keywords</button>
+        <button id="export-btn" class="pill" type="button" title="Copy visible stories as Markdown">📋 Export</button>
       </div>
       <nav id="filters" class="pills" aria-label="Filter by category"></nav>
     </section>
