@@ -8,7 +8,22 @@ const CATEGORIES = [
   'Regulation, Policy & Big Tech',
 ];
 
-const state = { stories: [], category: 'All', query: '' };
+const getSet = (key) => {
+  try { return new Set(JSON.parse(localStorage.getItem(key) || '[]')); } catch { return new Set(); }
+};
+const saveSet = (key, set) => {
+  try { localStorage.setItem(key, JSON.stringify([...set])); } catch {}
+};
+
+const state = {
+  stories: [],
+  category: 'All',
+  query: '',
+  unreadOnly: false,
+  saved: getSet('saved_stories'),
+  read: getSet('read_stories'),
+  lastUpdated: '',
+};
 const $ = (sel) => document.querySelector(sel);
 
 // Small DOM helper. All data is set via textContent, never innerHTML, so feed content cannot inject markup.
@@ -49,7 +64,7 @@ function safeUrl(u) {
 function buildFilters() {
   const nav = $('#filters');
   nav.replaceChildren();
-  for (const label of ['All', ...CATEGORIES]) {
+  for (const label of ['All', 'Saved', ...CATEGORIES]) {
     const btn = el('button', { type: 'button', className: 'pill', textContent: label });
     btn.setAttribute('aria-pressed', String(label === state.category));
     btn.addEventListener('click', () => {
@@ -62,21 +77,58 @@ function buildFilters() {
 }
 
 function card(story) {
+  const id = story.source_url || story.title;
   const href = safeUrl(story.source_url);
-  const title = href
+  const titleEl = href
     ? el('a', { href, target: '_blank', rel: 'noopener noreferrer', textContent: story.title })
     : story.title;
 
-  const article = el('article', { className: 'card' });
+  if (href && typeof titleEl !== 'string') {
+    titleEl.addEventListener('click', () => {
+      state.read.add(id);
+      saveSet('read_stories', state.read);
+      article.classList.add('is-read');
+    });
+  }
+
+  const isSaved = state.saved.has(id);
+  const saveBtn = el('button', { type: 'button', className: 'card-btn', textContent: isSaved ? '★ Saved' : '☆ Save' });
+  saveBtn.setAttribute('aria-pressed', String(isSaved));
+  saveBtn.addEventListener('click', () => {
+    if (state.saved.has(id)) state.saved.delete(id);
+    else state.saved.add(id);
+    saveSet('saved_stories', state.saved);
+    const nowSaved = state.saved.has(id);
+    saveBtn.textContent = nowSaved ? '★ Saved' : '☆ Save';
+    saveBtn.setAttribute('aria-pressed', String(nowSaved));
+    if (state.category === 'Saved') render();
+  });
+
+  const shareBtn = el('button', { type: 'button', className: 'card-btn', textContent: '🔗 Copy' });
+  shareBtn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(href || story.title);
+      shareBtn.textContent = '✓ Copied';
+      setTimeout(() => { shareBtn.textContent = '🔗 Copy'; }, 1400);
+    } catch {}
+  });
+
+  const askBtn = el('button', { type: 'button', className: 'card-btn', textContent: '✨ Ask AI' });
+  askBtn.addEventListener('click', () => {
+    if (window.askAboutStory) window.askAboutStory(story);
+  });
+
+  const article = el('article', { className: `card${state.read.has(id) ? ' is-read' : ''}` });
   article.style.setProperty('--h', hueFor(story.category));
   article.append(
     el('span', { className: 'badge', textContent: story.category }),
-    el('h2', {}, title),
+    el('h2', {}, titleEl),
     el('p', { textContent: story.summary }),
     el('footer', {},
       el('span', { textContent: story.source_name }),
       el('time', { dateTime: story.published_at, textContent: fmtDate(story.published_at) })
-    )
+    ),
+    el('div', { className: 'card-actions' }, askBtn, saveBtn, shareBtn)
   );
   return article;
 }
@@ -84,9 +136,12 @@ function card(story) {
 function render() {
   const q = state.query.trim().toLowerCase();
   const list = state.stories.filter((s) => {
-    const inCategory = state.category === 'All' || s.category === state.category;
+    const id = s.source_url || s.title;
+    const inCategory = state.category === 'All'
+      || (state.category === 'Saved' ? state.saved.has(id) : s.category === state.category);
+    const inUnread = !state.unreadOnly || !state.read.has(id);
     const hay = `${s.title} ${s.summary} ${s.source_name} ${s.category}`.toLowerCase();
-    return inCategory && (!q || hay.includes(q));
+    return inCategory && inUnread && (!q || hay.includes(q));
   });
 
   $('#grid').replaceChildren(...list.map(card));
@@ -118,6 +173,7 @@ async function load() {
     if (!Array.isArray(data.stories)) throw new Error('Unexpected news.json schema');
 
     state.stories = data.stories;
+    state.lastUpdated = data.last_updated || '';
     $('#date-line').textContent = `${data.date_display} · Updated ${fmtTime(data.last_updated)}`;
     document.title = `${data.date_display} · Nevin's Daily Tech & Frontier Briefing`;
   } catch (err) {
@@ -223,3 +279,86 @@ function setupChat() {
 }
 
 setupChat();
+
+$('#unread-toggle')?.addEventListener('click', (e) => {
+  state.unreadOnly = !state.unreadOnly;
+  e.currentTarget.setAttribute('aria-pressed', String(state.unreadOnly));
+  render();
+});
+
+document.addEventListener('keydown', (e) => {
+  const tag = document.activeElement?.tagName;
+  if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+  if (e.key === '/') {
+    e.preventDefault();
+    $('#search')?.focus();
+  } else if (e.key === 'r' && !e.ctrlKey && !e.metaKey) {
+    load();
+  }
+});
+
+$('#tldr-btn')?.addEventListener('click', async (e) => {
+  e.preventDefault();
+  e.stopPropagation();
+  const box = $('#tldr-box');
+  const out = $('#tldr-content');
+  const btn = e.currentTarget;
+  box.open = true;
+
+  const cacheKey = `tldr_${state.lastUpdated}`;
+  try {
+    const cached = localStorage.getItem(cacheKey);
+    if (cached) { out.textContent = cached; return; }
+  } catch {}
+
+  if (!state.stories.length) {
+    out.textContent = 'Stories are still loading.';
+    return;
+  }
+
+  btn.disabled = true;
+  out.textContent = 'Generating Top 3 Takeaways…';
+  const context = state.stories.slice(0, 20).map((s, i) => `${i + 1}. ${s.title}: ${s.summary}`).join('\n');
+  const prompt = `Summarize the 3 most important takeaways from today's tech & frontier news in 3 concise bullet points:\n\n${context}`;
+
+  try {
+    let apiKey = '';
+    try { apiKey = localStorage.getItem('gemini_api_key') || ''; } catch {}
+    let text = '';
+    if (apiKey) {
+      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=${encodeURIComponent(apiKey)}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
+      });
+      const data = await res.json();
+      text = data?.candidates?.[0]?.content?.parts?.[0]?.text || data?.error?.message || '';
+    } else {
+      const res = await fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ prompt })
+      });
+      const data = await res.json();
+      text = data?.reply || data?.error || '';
+    }
+    out.textContent = text || 'Could not generate summary.';
+    if (text && state.lastUpdated) {
+      try { localStorage.setItem(cacheKey, text); } catch {}
+    }
+  } catch {
+    out.textContent = 'Failed to generate summary.';
+  } finally {
+    btn.disabled = false;
+  }
+});
+
+window.askAboutStory = (story) => {
+  const toggle = $('#ai-chat-toggle');
+  const panel = $('#ai-chat-panel');
+  const input = $('#ai-input');
+  const form = $('#ai-form');
+  if (panel.hidden) toggle.click();
+  input.value = `Explain this story in detail and why it matters: "${story.title}" (${story.source_name}) — ${story.summary}`;
+  form.dispatchEvent(new Event('submit', { cancelable: true, bubbles: true }));
+};

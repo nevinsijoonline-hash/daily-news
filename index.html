@@ -50,11 +50,22 @@
   </header>
 
   <main class="wrap">
+    <details id="tldr-box" class="tldr-box">
+      <summary>
+        <span>Daily TL;DR — Top 3 Takeaways</span>
+        <button id="tldr-btn" class="tldr-btn" type="button">Generate</button>
+      </summary>
+      <div id="tldr-content" class="tldr-content">Click Generate for an AI summary of today's top stories.</div>
+    </details>
+
     <section class="controls" aria-label="Search and filter">
-      <label class="search">
-        <span class="sr-only">Search stories</span>
-        <input id="search" type="search" placeholder="Search headlines, summaries, or sources…" autocomplete="off">
-      </label>
+      <div class="search-row">
+        <label class="search">
+          <span class="sr-only">Search stories</span>
+          <input id="search" type="search" placeholder="Search headlines, summaries, or sources… (/)" autocomplete="off">
+        </label>
+        <button id="unread-toggle" class="pill" type="button" aria-pressed="false">Unread only</button>
+      </div>
       <nav id="filters" class="pills" aria-label="Filter by category"></nav>
     </section>
 
