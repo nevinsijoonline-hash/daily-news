@@ -20,7 +20,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "data" / "news.json"
-MIN_STORIES, MAX_STORIES = 20, 40
+MIN_STORIES, MAX_STORIES = 30, 80
 PER_CATEGORY_FALLBACK_CAP = 6
 LOOKBACK = timedelta(hours=72)
 UA = "Mozilla/5.0 (compatible; DailyBriefBot/1.0; +https://dailynews.nevinprojects.fun)"
