@@ -13,7 +13,7 @@ const CATEGORIES = [
   'Global Affairs & Geopolitics',
 ];
 
-// Filter list organized into labeled sections
+// Grouped options for the category menu
 const FILTER_SECTIONS = [
   {
     label: 'Browse',
@@ -108,28 +108,35 @@ function buildFilters() {
   const nav = $('#filters');
   nav.replaceChildren();
 
-  const setActive = (activeBtn) => {
-    nav.querySelectorAll('.pill').forEach((p) => p.setAttribute('aria-pressed', String(p === activeBtn)));
-  };
+  const menu = el('div', { className: 'category-menu' });
+
+  const label = el('label', { className: 'category-menu-label', htmlFor: 'category-select' });
+  label.textContent = 'Section';
+
+  const select = el('select', {
+    id: 'category-select',
+    className: 'category-select',
+    'aria-label': 'Filter by section or category',
+  });
 
   for (const section of FILTER_SECTIONS) {
-    const group = el('div', { className: 'filter-section' });
-    group.append(el('span', { className: 'filter-section-label', textContent: section.label }));
-
-    const row = el('div', { className: 'pills' });
-    for (const label of section.items) {
-      const btn = el('button', { type: 'button', className: 'pill', textContent: label });
-      btn.setAttribute('aria-pressed', String(label === state.category));
-      btn.addEventListener('click', () => {
-        state.category = label;
-        setActive(btn);
-        render();
-      });
-      row.append(btn);
+    const group = document.createElement('optgroup');
+    group.label = section.label;
+    for (const item of section.items) {
+      const opt = el('option', { value: item, textContent: item });
+      if (item === state.category) opt.selected = true;
+      group.append(opt);
     }
-    group.append(row);
-    nav.append(group);
+    select.append(group);
   }
+
+  select.addEventListener('change', () => {
+    state.category = select.value;
+    render();
+  });
+
+  menu.append(label, select);
+  nav.append(menu);
 }
 
 function openModal(story) {
@@ -276,6 +283,12 @@ function render() {
   $('#grid').replaceChildren(...list.map(card));
   $('#count').textContent = `${list.length} of ${state.stories.length} stories`;
   $('#empty').hidden = list.length > 0;
+
+  // Keep dropdown in sync if category changed elsewhere
+  const select = $('#category-select');
+  if (select && select.value !== state.category) {
+    select.value = state.category;
+  }
 }
 
 function setupTheme() {
