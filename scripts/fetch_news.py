@@ -21,6 +21,7 @@ from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "data" / "news.json"
 MIN_STORIES, MAX_STORIES = 200, 320
+SOFT_MIN_STORIES = 80  # publish if we at least hit this on thin days
 PER_CATEGORY_FALLBACK_CAP = 28
 LOOKBACK = timedelta(hours=120)
 UA = "Mozilla/5.0 (compatible; DailyBriefBot/1.0; +https://dailynews.nevinprojects.fun)"
@@ -101,7 +102,6 @@ FEEDS = [
     ("https://arstechnica.com/feed/", "Ars Technica"),
     ("https://www.wired.com/feed/rss", "WIRED"),
     ("https://www.engadget.com/rss.xml", "Engadget"),
-    ("https://www.theverge.com/rss/index.xml", "The Verge"),
     ("https://hnrss.org/frontpage?points=50", "Hacker News"),
     ("https://github.blog/feed/", "GitHub Blog"),
     ("https://www.theregister.com/headlines.atom", "The Register"),
@@ -263,7 +263,6 @@ def llm_select_batch(candidates, offset, batch_size):
         f"{i}. [{c['source']}] {c['title']} :: {c['summary'][:280]}"
         for i, c in enumerate(slice_)
     )
-    # Aim high per batch so total can reach 200+
     per_batch_target = max(40, min(90, batch_size // 2))
     prompt = (
         "You are the editor of a global daily tech, science, and frontier briefing. "
@@ -298,7 +297,6 @@ def llm_select_batch(candidates, offset, batch_size):
             )
             text = res["choices"][0]["message"]["content"]
         stories = extract_json(text).get("stories", [])
-        # Remap local batch index -> global candidate index
         for s in stories:
             try:
                 s["index"] = int(s["index"]) + offset
@@ -317,13 +315,11 @@ def llm_select(candidates):
     if not (os.environ.get("GEMINI_API_KEY") or os.environ.get("OPENAI_API_KEY")):
         return None
 
-    # Process in batches so we can score a large candidate pool
     batch_size = 120
     all_picked = []
     for offset in range(0, min(len(candidates), 480), batch_size):
         batch = llm_select_batch(candidates, offset, batch_size)
         if batch is None:
-            # One total failure -> fall back to keywords for the whole run
             if not all_picked:
                 return None
             break
@@ -345,7 +341,6 @@ def build_stories(candidates):
                     continue
                 category = p.get("category")
                 if category not in CATEGORIES:
-                    # Try soft match / fallback keyword
                     category = keyword_category(candidates[idx]) or CATEGORIES[0]
                 if category not in CATEGORIES:
                     continue
@@ -394,12 +389,14 @@ def make_record(story):
 REQUIRED_STORY_FIELDS = ("id", "category", "title", "summary", "source_name", "source_url", "published_at")
 
 
-def validate(data):
+def validate(data, min_stories=MIN_STORIES):
     if not isinstance(data, dict) or not {"last_updated", "date_display", "total_stories", "stories"} <= data.keys():
         raise ValueError("missing top-level keys")
     stories = data["stories"]
-    if not isinstance(stories, list) or not MIN_STORIES <= len(stories) <= MAX_STORIES:
-        raise ValueError(f"story count {len(stories) if isinstance(stories, list) else 'n/a'} outside {MIN_STORIES}-{MAX_STORIES}")
+    if not isinstance(stories, list) or not min_stories <= len(stories) <= MAX_STORIES:
+        raise ValueError(
+            f"story count {len(stories) if isinstance(stories, list) else 'n/a'} outside {min_stories}-{MAX_STORIES}"
+        )
     if data["total_stories"] != len(stories):
         raise ValueError("total_stories does not match stories length")
 
@@ -415,7 +412,7 @@ def validate(data):
         if s["id"] in ids:
             raise ValueError(f"duplicate id {s['id']!r}")
         ids.add(s["id"])
-    json.dumps(data)  # round-trip check
+    json.dumps(data)
     return data
 
 
@@ -439,19 +436,16 @@ def main():
         "stories": stories,
     }
 
-    # Soft floor: if LLM/keywords can't hit 200, still publish if we have a solid set
-    # (prevents total blackout on thin news days). Prefer meeting MIN when possible.
+    floor = MIN_STORIES
     if len(stories) < MIN_STORIES:
-        log(f"only {len(stories)} stories (target {MIN_STORIES}+); relaxing validation floor to 80")
-        if len(stories) < 80:
+        log(f"only {len(stories)} stories (target {MIN_STORIES}+); relaxing validation floor to {SOFT_MIN_STORIES}")
+        if len(stories) < SOFT_MIN_STORIES:
             log("refusing to overwrite data/news.json: too few stories")
             return 1
-        # Temporarily relax for this write
-        global MIN_STORIES
-        MIN_STORIES = 80
+        floor = SOFT_MIN_STORIES
 
     try:
-        validate(data)
+        validate(data, min_stories=floor)
     except ValueError as exc:
         log(f"refusing to overwrite data/news.json: {exc}")
         return 1
