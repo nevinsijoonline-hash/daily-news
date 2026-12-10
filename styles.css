@@ -133,11 +133,11 @@ a:focus-visible,
   box-shadow: var(--shadow);
 }
 
-/* Sectioned filter list — high visibility */
+/* Sectioned filter list — compact so all sections stay visible */
 #filters {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
   padding: 0.85rem 1rem;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -145,36 +145,48 @@ a:focus-visible,
   box-shadow: var(--shadow);
 }
 
+@media (min-width: 720px) {
+  #filters {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 980px) {
+  #filters {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
 .filter-section {
   display: flex;
   flex-direction: column;
-  gap: 0.45rem;
-}
-
-.filter-section + .filter-section {
-  padding-top: 0.75rem;
-  border-top: 1px solid var(--line);
+  gap: 0.4rem;
+  min-width: 0;
 }
 
 .filter-section-label {
-  display: inline-block;
-  font-size: 0.8rem;
+  display: block;
+  font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--accent);
 }
 
-.pills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
 
 .pill {
   border: 1px solid var(--line);
   background: var(--chip);
   color: var(--text);
   border-radius: 999px;
-  padding: 0.4rem 0.85rem;
+  padding: 0.35rem 0.7rem;
   font: inherit;
-  font-size: 0.88rem;
+  font-size: 0.82rem;
   cursor: pointer;
   transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
