@@ -2,7 +2,8 @@ name: Daily news update
 
 on:
   schedule:
-    - cron: "17 1 * * *"  # 01:17 UTC (06:47 IST) off-peak to avoid :00 delays
+    # 06:17 UTC ≈ early morning Ireland / UK
+    - cron: "17 6 * * *"
   workflow_dispatch:        # manual runs from the Actions tab
 
 permissions:
@@ -40,7 +41,7 @@ jobs:
           import json
           d = json.load(open("data/news.json", encoding="utf-8"))
           n = len(d["stories"])
-          assert 20 <= n <= 40 and d["total_stories"] == n, f"invalid story count: {n}"
+          assert 40 <= n <= 100 and d["total_stories"] == n, f"invalid story count: {n}"
           print(f"OK: {n} stories")
           EOF
 

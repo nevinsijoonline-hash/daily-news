@@ -20,9 +20,9 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "data" / "news.json"
-MIN_STORIES, MAX_STORIES = 30, 80
-PER_CATEGORY_FALLBACK_CAP = 6
-LOOKBACK = timedelta(hours=72)
+MIN_STORIES, MAX_STORIES = 45, 100
+PER_CATEGORY_FALLBACK_CAP = 12
+LOOKBACK = timedelta(hours=96)
 UA = "Mozilla/5.0 (compatible; DailyBriefBot/1.0; +https://dailynews.nevinprojects.fun)"
 
 CATEGORIES = [
@@ -54,7 +54,10 @@ FEEDS = [
     ("https://www.statnews.com/feed/", "STAT News"),
     ("https://github.blog/feed/", "GitHub Blog"),
     ("https://feeds.bbci.co.uk/news/technology/rss.xml", "BBC Technology"),
-    ("https://hnrss.org/frontpage?points=100", "Hacker News"),
+    ("https://hnrss.org/frontpage?points=80", "Hacker News"),
+    ("https://www.wired.com/feed/rss", "WIRED"),
+    ("https://www.nature.com/nature.rss", "Nature"),
+    ("https://feeds.reuters.com/reuters/technologyNews", "Reuters Technology"),
 ]
 
 
@@ -179,12 +182,15 @@ def llm_select(candidates):
 
     listing = "\n".join(
         f"{i}. [{c['source']}] {c['title']} :: {c['summary'][:300]}"
-        for i, c in enumerate(candidates[:150])
+        for i, c in enumerate(candidates[:180])
     )
+    target_low = MIN_STORIES
+    target_high = MAX_STORIES
     prompt = (
         "You are the editor of a daily tech and frontier-science briefing. From the numbered stories below, "
-        f"select {MIN_STORIES + 5} to {MAX_STORIES} of the most significant stories, with no duplicates, "
-        "spread across as many categories as possible. Assign each one exactly one category from this list: "
+        f"select between {target_low} and {target_high} of the most significant stories, with no duplicates, "
+        "spread across as many categories as possible. Prefer fresh, high-signal items. "
+        "Assign each one exactly one category from this list: "
         + "; ".join(CATEGORIES)
         + ". For each, write a factual headline (max 15 words) and a 2-3 sentence neutral summary using only "
         "the provided text. Return ONLY JSON in this form: "

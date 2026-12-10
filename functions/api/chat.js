@@ -3,7 +3,7 @@ export async function onRequestPost(context) {
   const apiKey = env.GEMINI_API_KEY;
   if (!apiKey) {
     return Response.json(
-      { error: 'Default GEMINI_API_KEY is not configured on Cloudflare Pages. Tap 🔑 to use your own key.' },
+      { error: 'Server GEMINI_API_KEY is not configured. Please contact the site owner.' },
       { status: 503 }
     );
   }
@@ -20,12 +20,18 @@ export async function onRequestPost(context) {
     return Response.json({ error: 'Missing prompt' }, { status: 400 });
   }
 
+  // Use a stable, widely available model
+  const model = env.GEMINI_MODEL || 'gemini-2.5-flash';
+
   const res = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
+    `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`,
     {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }),
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: { temperature: 0.4 },
+      }),
     }
   );
 

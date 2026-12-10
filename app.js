@@ -25,6 +25,7 @@ const state = {
   read: getSet('read_stories'),
   keywords: (() => { try { return JSON.parse(localStorage.getItem('highlight_keywords') || '[]'); } catch { return []; } })(),
   lastUpdated: '',
+  activeStory: null,
 };
 const $ = (sel) => document.querySelector(sel);
 
@@ -78,25 +79,67 @@ function buildFilters() {
   }
 }
 
+function openModal(story) {
+  state.activeStory = story;
+  const id = story.source_url || story.title;
+  const href = safeUrl(story.source_url);
+
+  const modal = $('#story-modal');
+  const badge = $('#modal-badge');
+  const title = $('#modal-title');
+  const summary = $('#modal-summary');
+  const source = $('#modal-source');
+  const date = $('#modal-date');
+  const link = $('#modal-link');
+  const saveBtn = $('#modal-save');
+
+  badge.textContent = story.category;
+  badge.style.setProperty('--h', hueFor(story.category));
+  title.textContent = story.title;
+  summary.textContent = story.summary || 'No summary available.';
+  source.textContent = story.source_name || '';
+  date.dateTime = story.published_at || '';
+  date.textContent = fmtDate(story.published_at);
+
+  if (href) {
+    link.href = href;
+    link.hidden = false;
+  } else {
+    link.hidden = true;
+  }
+
+  const isSaved = state.saved.has(id);
+  saveBtn.textContent = isSaved ? '★ Saved' : '☆ Save';
+  saveBtn.setAttribute('aria-pressed', String(isSaved));
+
+  // Mark as read when opened
+  state.read.add(id);
+  saveSet('read_stories', state.read);
+
+  modal.hidden = false;
+  modal.setAttribute('aria-hidden', 'false');
+  document.body.classList.add('modal-open');
+  $('#modal-close')?.focus();
+}
+
+function closeModal() {
+  const modal = $('#story-modal');
+  modal.hidden = true;
+  modal.setAttribute('aria-hidden', 'true');
+  document.body.classList.remove('modal-open');
+  state.activeStory = null;
+  render(); // refresh read state on cards
+}
+
 function card(story) {
   const id = story.source_url || story.title;
   const href = safeUrl(story.source_url);
-  const titleEl = href
-    ? el('a', { href, target: '_blank', rel: 'noopener noreferrer', textContent: story.title })
-    : story.title;
-
-  if (href && typeof titleEl !== 'string') {
-    titleEl.addEventListener('click', () => {
-      state.read.add(id);
-      saveSet('read_stories', state.read);
-      article.classList.add('is-read');
-    });
-  }
 
   const isSaved = state.saved.has(id);
   const saveBtn = el('button', { type: 'button', className: 'card-btn', textContent: isSaved ? '★ Saved' : '☆ Save' });
   saveBtn.setAttribute('aria-pressed', String(isSaved));
-  saveBtn.addEventListener('click', () => {
+  saveBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
     if (state.saved.has(id)) state.saved.delete(id);
     else state.saved.add(id);
     saveSet('saved_stories', state.saved);
@@ -107,7 +150,8 @@ function card(story) {
   });
 
   const shareBtn = el('button', { type: 'button', className: 'card-btn', textContent: '🔗 Copy' });
-  shareBtn.addEventListener('click', async () => {
+  shareBtn.addEventListener('click', async (e) => {
+    e.stopPropagation();
     try {
       await navigator.clipboard.writeText(href || story.title);
       shareBtn.textContent = '✓ Copied';
@@ -116,17 +160,30 @@ function card(story) {
   });
 
   const askBtn = el('button', { type: 'button', className: 'card-btn', textContent: '✨ Ask AI' });
-  askBtn.addEventListener('click', () => {
+  askBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
     if (window.askAboutStory) window.askAboutStory(story);
   });
 
   const textHay = `${story.title} ${story.summary} ${story.source_name}`.toLowerCase();
   const isHighlighted = state.keywords.some((kw) => kw && textHay.includes(kw.toLowerCase()));
-  const article = el('article', { className: `card${state.read.has(id) ? ' is-read' : ''}${isHighlighted ? ' is-highlighted' : ''}` });
+  const article = el('article', {
+    className: `card${state.read.has(id) ? ' is-read' : ''}${isHighlighted ? ' is-highlighted' : ''}`,
+    tabIndex: 0,
+    role: 'button',
+  });
   article.style.setProperty('--h', hueFor(story.category));
+  article.addEventListener('click', () => openModal(story));
+  article.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      openModal(story);
+    }
+  });
+
   article.append(
     el('span', { className: 'badge', textContent: story.category }),
-    el('h2', {}, titleEl),
+    el('h2', {}, story.title),
     el('p', { textContent: story.summary }),
     el('footer', {},
       el('span', { textContent: story.source_name }),
@@ -219,14 +276,51 @@ $('#search').addEventListener('input', (e) => {
 setupTheme();
 load();
 
+// Modal wiring
+$('#modal-close')?.addEventListener('click', closeModal);
+$('#story-modal')?.addEventListener('click', (e) => {
+  if (e.target.hasAttribute('data-close-modal')) closeModal();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && !$('#story-modal')?.hidden) closeModal();
+});
+
+$('#modal-ask')?.addEventListener('click', () => {
+  if (state.activeStory && window.askAboutStory) {
+    window.askAboutStory(state.activeStory);
+    closeModal();
+  }
+});
+
+$('#modal-save')?.addEventListener('click', () => {
+  const story = state.activeStory;
+  if (!story) return;
+  const id = story.source_url || story.title;
+  if (state.saved.has(id)) state.saved.delete(id);
+  else state.saved.add(id);
+  saveSet('saved_stories', state.saved);
+  const btn = $('#modal-save');
+  const nowSaved = state.saved.has(id);
+  btn.textContent = nowSaved ? '★ Saved' : '☆ Save';
+  btn.setAttribute('aria-pressed', String(nowSaved));
+});
+
+async function callAI(prompt) {
+  // Always use the server-side key so visitors never need their own API key.
+  const res = await fetch('/api/chat', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ prompt }),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data?.error || 'AI request failed');
+  return data?.reply || 'No response from AI assistant.';
+}
+
 function setupChat() {
   const toggle = $('#ai-chat-toggle');
   const panel = $('#ai-chat-panel');
   const closeBtn = $('#ai-chat-close');
-  const keyBtn = $('#ai-key-btn');
-  const keyBar = $('#ai-key-bar');
-  const keyInput = $('#ai-key-input');
-  const keySave = $('#ai-key-save');
   const messages = $('#ai-messages');
   const form = $('#ai-form');
   const input = $('#ai-input');
@@ -238,7 +332,7 @@ function setupChat() {
     return node;
   };
 
-  addMsg("Ask me to explain any story, compare topics, or find related news. Tap 🔑 to add a Gemini API key for full AI answers.", 'bot');
+  addMsg("Ask me to explain any story, compare topics, or find related news. Powered by the site's shared AI — no API key needed.", 'bot');
 
   const setOpen = (open) => {
     panel.hidden = !open;
@@ -248,17 +342,6 @@ function setupChat() {
 
   toggle.addEventListener('click', () => setOpen(panel.hidden));
   closeBtn.addEventListener('click', () => setOpen(false));
-  keyBtn.addEventListener('click', () => { keyBar.hidden = !keyBar.hidden; });
-
-  keySave.addEventListener('click', () => {
-    const val = keyInput.value.trim();
-    try {
-      if (val) localStorage.setItem('gemini_api_key', val);
-      else localStorage.removeItem('gemini_api_key');
-    } catch {}
-    keyBar.hidden = true;
-    addMsg(val ? 'Gemini API key saved locally.' : 'Gemini API key cleared.', 'bot');
-  });
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -267,33 +350,14 @@ function setupChat() {
     input.value = '';
     addMsg(q, 'user');
 
-    let apiKey = '';
-    try { apiKey = localStorage.getItem('gemini_api_key') || ''; } catch {}
-
     const pending = addMsg('Thinking…', 'bot');
-    const context = state.stories.slice(0, 25).map((s, i) => `${i + 1}. [${s.category}] ${s.title} (${s.source_name}): ${s.summary}`).join('\n');
+    const context = state.stories.slice(0, 30).map((s, i) => `${i + 1}. [${s.category}] ${s.title} (${s.source_name}): ${s.summary}`).join('\n');
     const prompt = `You are a concise tech & frontier news assistant. Use today's stories below as context when relevant, and explain clearly.\n\nStories:\n${context}\n\nUser question: ${q}`;
 
     try {
-      if (apiKey) {
-        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=${encodeURIComponent(apiKey)}`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
-        });
-        const data = await res.json();
-        pending.textContent = data?.candidates?.[0]?.content?.parts?.[0]?.text || data?.error?.message || 'No response from Gemini.';
-      } else {
-        const res = await fetch('/api/chat', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ prompt })
-        });
-        const data = await res.json();
-        pending.textContent = data?.reply || data?.error || 'No response from AI assistant.';
-      }
-    } catch {
-      pending.textContent = 'Failed to reach AI assistant.';
+      pending.textContent = await callAI(prompt);
+    } catch (err) {
+      pending.textContent = err.message || 'Failed to reach AI assistant.';
     }
   });
 }
@@ -338,30 +402,11 @@ $('#tldr-btn')?.addEventListener('click', async (e) => {
 
   btn.disabled = true;
   out.textContent = 'Generating Top 3 Takeaways…';
-  const context = state.stories.slice(0, 20).map((s, i) => `${i + 1}. ${s.title}: ${s.summary}`).join('\n');
+  const context = state.stories.slice(0, 25).map((s, i) => `${i + 1}. ${s.title}: ${s.summary}`).join('\n');
   const prompt = `Summarize the 3 most important takeaways from today's tech & frontier news in 3 concise bullet points:\n\n${context}`;
 
   try {
-    let apiKey = '';
-    try { apiKey = localStorage.getItem('gemini_api_key') || ''; } catch {}
-    let text = '';
-    if (apiKey) {
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=${encodeURIComponent(apiKey)}`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
-      });
-      const data = await res.json();
-      text = data?.candidates?.[0]?.content?.parts?.[0]?.text || data?.error?.message || '';
-    } else {
-      const res = await fetch('/api/chat', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ prompt })
-      });
-      const data = await res.json();
-      text = data?.reply || data?.error || '';
-    }
+    const text = await callAI(prompt);
     out.textContent = text || 'Could not generate summary.';
     if (text && state.lastUpdated) {
       try { localStorage.setItem(cacheKey, text); } catch {}
