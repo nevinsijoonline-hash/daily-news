@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-10T17:49:55Z",
+  "last_updated": "2026-12-10T18:12:20Z",
   "date_display": "December 10, 2026",
-  "total_stories": 62,
+  "total_stories": 320,
   "stories": [
     {
       "id": "3452a9fe6f70",
@@ -10,6 +10,15 @@
       "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influenti",
       "source_name": "MIT Technology Review",
       "source_url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "4f368fedcb39",
+      "category": "Science & Research",
+      "title": "The EV transition is coming. What happens to gas stations?",
+      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
       "published_at": "2026-12-10"
     },
     {
@@ -40,6 +49,33 @@
       "published_at": "2026-12-08"
     },
     {
+      "id": "da3a9388c809",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Energy Systems for the Future",
+      "summary": "Energy Systems for the Future",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "4b27d7573cfc",
+      "category": "Consumer Tech & Gadgets",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Lu",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "fdeace86b777",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game B",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "published_at": "2026-12-08"
+    },
+    {
       "id": "7c6e87c8ffeb",
       "category": "Trading, Fintech & Markets",
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -64,6 +100,15 @@
       "summary": "Meta video editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
       "source_name": "TechCrunch",
       "source_url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "d484fb054af4",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
       "published_at": "2026-12-10"
     },
     {
@@ -94,8 +139,17 @@
       "published_at": "2026-12-10"
     },
     {
+      "id": "202b24d2af6a",
+      "category": "Cybersecurity & Privacy",
+      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+      "summary": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+      "published_at": "2026-12-10"
+    },
+    {
       "id": "29a981084ba6",
-      "category": "Artificial Intelligence",
+      "category": "Programming & Developer Tools",
       "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
       "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
       "source_name": "TechCrunch",
@@ -121,12 +175,48 @@
       "published_at": "2026-12-10"
     },
     {
+      "id": "1a0feb354722",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "published_at": "2026-12-10"
+    },
+    {
       "id": "a0d5e8bba767",
       "category": "Artificial Intelligence",
       "title": "Former product chief at X launches trust infrastructure startup called Foil",
       "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
       "source_name": "TechCrunch",
       "source_url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "0a521836f987",
+      "category": "Artificial Intelligence",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "151246065bbc",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "950960376221",
+      "category": "Artificial Intelligence",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
       "published_at": "2026-12-09"
     },
     {
@@ -139,12 +229,111 @@
       "published_at": "2026-12-09"
     },
     {
+      "id": "8716d92078f7",
+      "category": "Consumer Tech & Gadgets",
+      "title": "You might be able to get an iPhone Duo for the holidays after all",
+      "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "35de322c1006",
+      "category": "Artificial Intelligence",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "897edcb402e0",
+      "category": "Consumer Tech & Gadgets",
+      "title": "The Verge’s 2026 holiday gift guide for moms",
+      "summary": "Given everything moms do for us, it feels good to give back during the holidays. But where to start? How do you come up with a physical representation of how you feel about such a key and influential figure in your life? The possibilities seem as endless as they are daunting, but",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "dc210b68b614",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
+      "summary": "Microsoft is celebrating 25 years of Xbox with translucent green gaming gear that harkens back to the original Xbox, but the most sought-after item is arguably the special edition Xbox Series X. Thankfully, you now have another chance to score one of these limited-edition console",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "59b6da046898",
+      "category": "Artificial Intelligence",
+      "title": "Cryptography for normies",
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors an",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "d42bd93a5a2a",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
+      "summary": "If you missed out on Sony’s excellent headphone deals during Black Friday, you’re in luck. The recently released WH-1000XM4C are now available at Amazon in all three colors for an all-time low of $168 ($130 off) for Prime members (at checkout), while Best Buy and Sony are selling",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "932b02e69783",
+      "category": "Global Affairs & Geopolitics",
+      "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
+      "summary": "Federal Communications Commission Chair Brendan Carr is planning to block the import of even more tech products from China and other countries \"into next year and next year,\" as reported earlier by Reuters. During an American Enterprise Institute event on Wednesday, Carr said \"I'",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "dd84cf5cd61e",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
+      "summary": "iPhones purchased through Apple's new \"Managed Financing\" program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document on its website. If Restricted Mode is on, you'll still have access to several critical apps, includin",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
+      "published_at": "2026-12-10"
+    },
+    {
       "id": "0270d1ca4303",
       "category": "Space Research",
       "title": "YouTube’s new hub is all about books",
       "summary": "YouTube is rolling out a new space dedicated to book-related videos and audiobooks. The new youtube.com/books section organizes audiobooks into genres and makes it easier to find creator-hosted book clubs, read-alongs, reviews, recaps, and more. The new hub presents you with long",
       "source_name": "The Verge",
       "source_url": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "f85277cb2d32",
+      "category": "Artificial Intelligence",
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founde",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "b2be9dc685c4",
+      "category": "Artificial Intelligence",
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "a6b851db5bbb",
+      "category": "Consumer Tech & Gadgets",
+      "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+      "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
       "published_at": "2026-12-10"
     },
     {
@@ -166,8 +355,17 @@
       "published_at": "2026-12-09"
     },
     {
+      "id": "488fb0f518fd",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Microsoft finally addresses years of complaints about Windows Search",
+      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "published_at": "2026-12-09"
+    },
+    {
       "id": "24d7a34bad22",
-      "category": "Space Research",
+      "category": "Consumer Tech & Gadgets",
       "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
       "summary": "Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel.",
       "source_name": "Ars Technica",
@@ -220,6 +418,24 @@
       "published_at": "2026-12-09"
     },
     {
+      "id": "9ea39ab10a15",
+      "category": "Cybersecurity & Privacy",
+      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+      "summary": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "51998ce4b227",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
+      "summary": "Review calls emissions an “indisputable danger to human health.”",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+      "published_at": "2026-12-09"
+    },
+    {
       "id": "3eb73dabc0b6",
       "category": "Trading, Fintech & Markets",
       "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
@@ -227,6 +443,726 @@
       "source_name": "Ars Technica",
       "source_url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
       "published_at": "2026-12-09"
+    },
+    {
+      "id": "b9663a9ab3df",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+      "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "e1242e393950",
+      "category": "Artificial Intelligence",
+      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "f7797b112beb",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face",
+      "summary": "Samsung and Google’s first smart glasses, branded “Intelligent Eyewear,” put the helpful Gemini assistant on your face. But you’re still wearing a camera in public.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "ca9772b95925",
+      "category": "Consumer Tech & Gadgets",
+      "title": "The 5 Best Lightweight Laptops (2026): Quality Without Compromise",
+      "summary": "These five laptops weigh roughly 2 pounds without compromising build quality or performance.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/the-best-lightweight-laptops/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "ced2818e89b6",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026)",
+      "summary": "Because “as many reps as possible” is their love language.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/gallery/gifts-for-gym-bros-2026/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "d5ed7d272f75",
+      "category": "Space Research",
+      "title": "Best Bluetooth Speaker (2026): JBL, Sonos, Marshall, and More",
+      "summary": "I tested portable speakers of all shapes and sizes, from pocket to party-sized.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/best-bluetooth-speakers/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "6d270b3d2387",
+      "category": "Artificial Intelligence",
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "98b82db6b675",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Lovehoney Coupon Offers: 70% Off",
+      "summary": "Save on Lovehoney, including bestselling toys, lingerie, and popular gift sets for date nights, self-care, and couples’ play.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/lovehoney-discount-code/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "1f21968723fc",
+      "category": "Trading, Fintech & Markets",
+      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+      "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "3fa7ebf7d8ae",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Howard Lutnick Is About to Sit in the Hot Seat",
+      "summary": "Congressional investigators want to know if the Commerce Department gave Nvidia sensitive information.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "c29e0437a52c",
+      "category": "Artificial Intelligence",
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "f83fe81d2e40",
+      "category": "Artificial Intelligence",
+      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+      "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "b3f76a343643",
+      "category": "Trading, Fintech & Markets",
+      "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
+      "summary": "The prediction market has launched a First Amendment legal challenge to Utah’s attempted ban, claiming that it’s a free speech issue for traders.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "524139bf644a",
+      "category": "Space Research",
+      "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+      "summary": "Small-caliber impact launchers and pepper balls are among the so-called “less lethal weaponry” being stocked across the country. Despite the name, the UN warns these weapons can still be fatal.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "37aecac9709f",
+      "category": "Artificial Intelligence",
+      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
+      "summary": "The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/review/amazon-bee-eclipse/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "7e8e166acad0",
+      "category": "Cybersecurity & Privacy",
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "3c0a248d1949",
+      "category": "Trading, Fintech & Markets",
+      "title": "He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter",
+      "summary": "Mohammad Muzahir, who leaked a crypto scam compound’s secrets to WIRED, has won the Blueprint for Free Speech Whistleblower Prize—and he’s co-developing a video game about his experience.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "ae0b678839f2",
+      "category": "Artificial Intelligence",
+      "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
+      "summary": "Governor Kathy Hochul says the effort, which took less than six months, might have taken seven years if done by humans.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "d7e24ce52826",
+      "category": "Cybersecurity & Privacy",
+      "title": "AirPods Pro 3 Are Still at Their Black Friday Price",
+      "summary": "Cyber Monday is over, but these top-tier earbuds have quietly remained at $150, their lowest price ever.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "802cc9fd09aa",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Whoop Promo Codes: 20% Off This December 2026",
+      "summary": "Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of your fitness goals for less.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/whoop-promo-code/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "648a2d34cb34",
+      "category": "Consumer Tech & Gadgets",
+      "title": "eBay Coupons: 20% Off in December 2026",
+      "summary": "Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/ebay-coupon-code/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "ba04824536d3",
+      "category": "Consumer Tech & Gadgets",
+      "title": "HP Coupon Codes and Deals December 2026",
+      "summary": "Save up to 60%, plus an extra 20% with HP promo codes for laptops, printers, PCs, and more tech.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/hp-coupon-code/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "f150aacdcef0",
+      "category": "Consumer Tech & Gadgets",
+      "title": "5 handy car gadgets that are just as useful in your home",
+      "summary": "Wondering which car gear actually pulls double duty indoors? See how jump starters, phone mounts, seat cushions, cleaning putty and diffusers work at home too.",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/2342105/handy-car-gadgets-for-home-use/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "880d47598697",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
+      "summary": "He's worth around $120 billion, so this is largely symbolic.",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "c459554d06b2",
+      "category": "Trading, Fintech & Markets",
+      "title": "8 of the best gadget stocking stuffers under $25 that are actually worth giving",
+      "summary": "These are fun, compact gadgets that will fit well within your budget and the stockings you're filling Christmas Eve.",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/2342257/best-gadget-stocking-stuffers-under-25-dollars-worth-giving/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "189730cc4786",
+      "category": "Cybersecurity & Privacy",
+      "title": "House votes to ban Chinese cars that basically aren't sold in the US anyway",
+      "summary": "The Connected Vehicle Security Act of 2026 could take effect as soon as January if it passes the Senate and is signed into law.",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/2342216/house-votes-to-ban-chinese-cars-that-basically-arent-sold-in-the-us-anyway/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "cc573156c880",
+      "category": "Artificial Intelligence",
+      "title": "Google Intelligent Eyewear review: The best vessel for Gemini yet",
+      "summary": "With help from partners like Samsung, Warby Parker and Gentle Monster, Google is taking ambient computing to a whole new level.",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "98dd9982b8e7",
+      "category": "Artificial Intelligence",
+      "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+      "summary": "It's the first Republican-led federal proposal to limit new data center builds.",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "b7e8c6723f80",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Apple takes its $2 billion EU fine to court",
+      "summary": "Apple's lawyer argued streaming services like Spotify are \"thriving\" under its rules.",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "c5cc77b1cfcc",
+      "category": "Artificial Intelligence",
+      "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
+      "summary": "The CMA might force the company to let rival AI agents run on the app at least until the investigation wraps up.",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "9bb608df7b27",
+      "category": "Artificial Intelligence",
+      "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
+      "summary": "In one exchange, the chatbot generated a story chronicling the aftermath of a mall shooting.",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "fcc912513585",
+      "category": "Trading, Fintech & Markets",
+      "title": "Polymarket is mounting a First Amendment defense against a ban in Utah",
+      "summary": "The prediction market platform argues it is actually a publisher.",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/2341416/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "1e5011a84a35",
+      "category": "Space Research",
+      "title": "We finally have a trailer for Spaceballs 2 and it's got plenty of Rick Moranis",
+      "summary": "The film is inexplicably not titled The Search for More Money.",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/2341365/we-finally-have-a-trailer-for-spaceballs-2-and-its-got-plenty-of-rick-moranis/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "9a09b254a9c6",
+      "category": "Artificial Intelligence",
+      "title": "Americans have majorly soured on AI this year, Pew poll finds",
+      "summary": "People are especially wary of its impact on the news and on human relationships.",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "85827b4cf6e8",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "The new teaser for Apple's Neuromancer show is cyberpunk in all the right ways",
+      "summary": "The original novel pretty much wrote the blueprint for this type of neo-noir.",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/2341047/the-new-teaser-for-apples-neuromancer-show-is-cyberpunk-in-all-the-right-ways/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "a9f643d432a8",
+      "category": "Space Research",
+      "title": "The Italian Space Agency will build a habitat for NASA's Moon Base",
+      "summary": "Humans could be living on the moon for up to 30 days at a time by 2032.",
+      "source_name": "Engadget",
+      "source_url": "https://www.engadget.com/2341033/the-italian-space-agency-will-build-a-habitat-for-nasas-moon-base/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "b2b5283602c7",
+      "category": "Cybersecurity & Privacy",
+      "title": "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
+      "summary": "Article URL: https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/ Comments URL: https://news.ycombinator.com/item?id=50838714 Points: 87 # Comments: 19",
+      "source_name": "Hacker News",
+      "source_url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "c75683e9a058",
+      "category": "Programming & Developer Tools",
+      "title": "Qwen-SVG",
+      "summary": "Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 412 # Comments: 65",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/QwenLM/Qwen-SVG",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "6574d83f371d",
+      "category": "Programming & Developer Tools",
+      "title": "Programming Vehicles in Games",
+      "summary": "Article URL: https://wassimulator.com/blog/programming-vehicles-in-games Comments URL: https://news.ycombinator.com/item?id=50837498 Points: 113 # Comments: 27",
+      "source_name": "Hacker News",
+      "source_url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "224e4945f456",
+      "category": "Programming & Developer Tools",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "summary": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 2343 # Comments: 557",
+      "source_name": "Hacker News",
+      "source_url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "da001e7a4b9a",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "summary": "Article URL: https://maccus.fr/en/theta-danish-social-network/ Comments URL: https://news.ycombinator.com/item?id=50836606 Points: 653 # Comments: 294",
+      "source_name": "Hacker News",
+      "source_url": "https://maccus.fr/en/theta-danish-social-network/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "b6b1b9d12580",
+      "category": "Trading, Fintech & Markets",
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 220 # Comments: 188",
+      "source_name": "Hacker News",
+      "source_url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "c90ae25b73dd",
+      "category": "Programming & Developer Tools",
+      "title": "Run iOS 27 as an App on Android",
+      "summary": "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 451 # Comments: 151",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/tiann/iDroid",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "e48dacd50913",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 313 # Comments: 191",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/facebookresearch/universal-brain",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "a0247ad4d97e",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "The x86-64 levels do not match the hardware",
+      "summary": "Article URL: https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/ Comments URL: https://news.ycombinator.com/item?id=50831660 Points: 63 # Comments: 38",
+      "source_name": "Hacker News",
+      "source_url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "0032c2ba63d6",
+      "category": "Programming & Developer Tools",
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "summary": "Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce Comments URL: https://news.ycombinator.com/item?id=50828804 Points: 322 # Comments: 128",
+      "source_name": "Hacker News",
+      "source_url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "88f4ae18dbdf",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "summary": "Article URL: https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html Comments URL: https://news.ycombinator.com/item?id=50821619 Points: 128 # Comments: 51",
+      "source_name": "Hacker News",
+      "source_url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "b25cf17518b7",
+      "category": "Programming & Developer Tools",
+      "title": "GitHub availability report: November 2026",
+      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+      "source_name": "GitHub Blog",
+      "source_url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "6f38421ab656",
+      "category": "Programming & Developer Tools",
+      "title": "Creative coding from algoraves to quantum computing",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+      "source_name": "GitHub Blog",
+      "source_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "9ca8b522ff15",
+      "category": "Programming & Developer Tools",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared f",
+      "source_name": "GitHub Blog",
+      "source_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "170c13f7447a",
+      "category": "Programming & Developer Tools",
+      "title": "Secure your repository in two minutes with gh secure",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "source_name": "GitHub Blog",
+      "source_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "c05ffa40276e",
+      "category": "Trading, Fintech & Markets",
+      "title": "Panmnesia taps One Stop Systems to offer relief from RAMpocalypse with network-attached memory",
+      "summary": "South Korean startup taps One Stop Systems to bring CXL switches to market",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/systems/2026/12/10/panmnesia-taps-one-stop-systems-to-offer-relief-from-rampocalypse-with-network-attached-memory/5315726",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "6bc85f4b0cf7",
+      "category": "Programming & Developer Tools",
+      "title": "Developer gives vintage Sun workstation a reason to boot again",
+      "summary": "AI-assisted drivers bring accelerated graphics, easier Debian installation, and a BeOS-inspired desktop",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "56acd1db155f",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "UK public sector's annual Microsoft bill tops £2B",
+      "summary": "Spending through discount deals rises 64% since 2020/21, despite expectations it would remain stable",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/public-sector/2026/12/10/uk-public-sectors-annual-microsoft-bill-tops-2b/5315526",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "fa609abcff7c",
+      "category": "Cybersecurity & Privacy",
+      "title": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
+      "summary": "Hackpocalypse when?",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "3b4cfaec3388",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient",
+      "summary": "Meanwhile, VMware users aren’t rushing for on-prem AI",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "c9786348c477",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
+      "summary": "Nvidia finally posts filings that reveal it fears outcome of probe into Taiwan sales",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "de9231434a72",
+      "category": "Cybersecurity & Privacy",
+      "title": "Australian minister likens cyberattacks to wildfires: manageable but inevitable",
+      "summary": "More hacks roil nation after Woolworths closed web stores and told people to shop with DoorDash … which got attacked",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "494c3d38e234",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Nvidia blames ransomware gang's leak on third-party supplier",
+      "summary": "The Gentlemen came calling and the AI chipmaker didn't answer",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "c70558c0ecf8",
+      "category": "Space Research",
+      "title": "From space, cloud computing looks like cloud polluting",
+      "summary": "MIT researchers use NASA kit to spot emissions from SpaceX's datacenter power plant - and it's ugly",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/ai-and-ml/2026/12/09/from-space-cloud-computing-looks-like-cloud-polluting/5315712",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "69b77ecebc62",
+      "category": "Space Research",
+      "title": "NASA bids farewell to Mars Odyssey after a quarter-century in orbit",
+      "summary": "Reaction wheel failure forced a switch to fuel-hungry thrusters, leaving engineers days to shut down the veteran spacecraft",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/science/2026/12/09/nasa-bids-farewell-to-mars-odyssey-after-a-quarter-century-in-orbit/5315629",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "10bfef493950",
+      "category": "Cybersecurity & Privacy",
+      "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
+      "summary": "Investment platform says funds are safe, but won't say how many clients were affected",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "97e1f3dbe98d",
+      "category": "Programming & Developer Tools",
+      "title": "Kodak brings microfilm back into the picture",
+      "summary": "New range goes on sale in 2027, promising centuries of preservation without software updates",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "e30695c810c5",
+      "category": "Cybersecurity & Privacy",
+      "title": "SMS blaster operator busted after phishing texts hit the cops who pulled him over",
+      "summary": "28-month sentence suspended for man who planned to drive his rogue base station around London and beyond",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/cyber-crime/2026/12/09/sms-blaster-operator-busted-after-phishing-texts-hit-the-cops-who-pulled-him-over/5315603",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "402081571b9a",
+      "category": "Space Research",
+      "title": "US satellites sneak a peek inside China's secretive spaceplane",
+      "summary": "Vantor images reveal an open payload bay, a deployed solar array, and hardware analysts have yet to identify",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/offbeat/2026/12/09/us-satellites-sneak-a-peek-inside-chinas-secretive-spaceplane/5315575",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "66e219ef7014",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Cloudflare hikes R2 storage prices 23%, keeps egress free",
+      "summary": "Hardware costs take the blame as new subscribers pay more from January, existing customers from March",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "e568662306aa",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Microsoft issues a hotpatch for a hotpatch on the same day",
+      "summary": "October certificate update left some Windows Server 2025 systems without December's RCE fix",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "81fe9c8f2668",
+      "category": "Cybersecurity & Privacy",
+      "title": "UK plans new powers to keep suspected hackers on a tight leash",
+      "summary": "Computer Misuse Act overhaul also promises a statutory defense for legitimate security research",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "3d1e588c6513",
+      "category": "Programming & Developer Tools",
+      "title": "UK public sector spending with Capita down 62% since 2016",
+      "summary": "Outsourcer still lands £1.7B in contract awards since civil service pension troubles began",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/public-sector/2026/12/09/uk-public-sector-spending-with-capita-down-62-since-2016/5315336",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "92a224644c13",
+      "category": "Space Research",
+      "title": "Talon gets its claws into Royal Navy's carrier drone trials",
+      "summary": "Jet-powered aircraft will launch from a flight deck in late 2027, but head ashore to land",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/offbeat/2026/12/09/talon-gets-its-claws-into-royal-navys-carrier-drone-trials/5315224",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "1b0613e4cbb1",
+      "category": "Climate, Energy & Sustainability",
+      "title": "OpenWrt shrinks security support window, citing its small and part-time team",
+      "summary": "This is not great news, given the open-source router OS is widely used by commercial vendors",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "bd221d8ed72e",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus",
+      "summary": "Chaebol clearly thinks the datacenter boom has years to run",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "a0dec8ae2ca5",
+      "category": "Cybersecurity & Privacy",
+      "title": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
+      "summary": "Record-setting year for Redmond's security flaws",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "01e446e724c0",
+      "category": "Global Affairs & Geopolitics",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "summary": "Maybe threats, tariffs, and capricious policies aren't great for business",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "14908a4c6a8a",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "DoJ adds Megaspeed associate to Supermicro chip smuggling case",
+      "summary": "Shuwei 'Sam' Shao allegedly helped Megaspeed procure Nvidia GPU-equipped servers and arrange their shipment to China",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/legal/2026/12/08/doj-adds-megaspeed-associate-to-supermicro-chip-smuggling-case/5315388",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "be99d665dbf2",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "SQLite 3.55.0 ends the database's entirely human-written run",
+      "summary": "Creator turns to coding assistants as AI-generated bug reports swamp small team",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "a4df3bd024a8",
+      "category": "Cybersecurity & Privacy",
+      "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+      "summary": "Security biz insists customer data is safe, but questions remain over blanket license revocation",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "0b033ef7f8c3",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Oak Ridge motor gives rare earth magnets the brush-off",
+      "summary": "Wireless power system promises a smaller design with fewer parts to wear out",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/science/2026/12/08/oak-ridge-motor-gives-rare-earth-magnets-the-brush-off/5315276",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "83b683796eef",
+      "category": "Trading, Fintech & Markets",
+      "title": "Brussels slaps AWS and Azure with cloud gatekeeper status",
+      "summary": "Hyperscalers given six months to comply with Digital Markets Act as EU takes aim at vendor lock-in",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "d1b2fafc6bed",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Alpine Linux gives the all clear for AI-assisted code",
+      "summary": "New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100",
+      "published_at": "2026-12-08"
     },
     {
       "id": "40f12e44019a",
@@ -328,6 +1264,15 @@
       "published_at": "2026-12-10"
     },
     {
+      "id": "75aab19313f2",
+      "category": "Science & Research",
+      "title": "STAT+: In a first, mouse embryos were grown entirely outside the womb until organs began forming",
+      "summary": "Scientists have grown mouse embryos from fertilization through the stage of development when organs begin forming entirely outside the uterus",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/?utm_campaign=rss",
+      "published_at": "2026-12-10"
+    },
+    {
       "id": "a14fbcb1a7a7",
       "category": "Neurotechnology & Biotechnology",
       "title": "STAT+: Trump administration wants the Supreme Court to review Oregon drug pricing transparency law",
@@ -364,166 +1309,31 @@
       "published_at": "2026-12-09"
     },
     {
-      "id": "b25cf17518b7",
-      "category": "Programming & Developer Tools",
-      "title": "GitHub availability report: November 2026",
-      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
-      "source_name": "GitHub Blog",
-      "source_url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "published_at": "2026-12-10"
-    },
-    {
-      "id": "6f38421ab656",
-      "category": "Programming & Developer Tools",
-      "title": "Creative coding from algoraves to quantum computing",
-      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
-      "source_name": "GitHub Blog",
-      "source_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "id": "c2292e4d74e3",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Earlier measles vaccination recommended for infants traveling near outbreaks",
+      "summary": "Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/?utm_campaign=rss",
       "published_at": "2026-12-09"
     },
     {
-      "id": "9ca8b522ff15",
-      "category": "Programming & Developer Tools",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared f",
-      "source_name": "GitHub Blog",
-      "source_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "published_at": "2026-12-09"
-    },
-    {
-      "id": "170c13f7447a",
-      "category": "Programming & Developer Tools",
-      "title": "Secure your repository in two minutes with gh secure",
-      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
-      "source_name": "GitHub Blog",
-      "source_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-      "published_at": "2026-12-08"
-    },
-    {
-      "id": "7cd768f9859a",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "source_name": "BBC Technology",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "id": "441e34d42749",
+      "category": "Space Research",
+      "title": "I work with an astronaut on Earth-bound research — perhaps you could, too",
+      "summary": "I work with an astronaut on Earth-bound research — perhaps you could, too",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-04034-7",
       "published_at": "2026-12-10"
     },
     {
-      "id": "b0a8e8e626f1",
-      "category": "Regulation, Policy & Big Tech",
-      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-      "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
-      "source_name": "BBC Technology",
-      "source_url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "id": "732ea51fddf5",
+      "category": "Science & Research",
+      "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
+      "summary": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11471-x",
       "published_at": "2026-12-10"
-    },
-    {
-      "id": "60bb70f3615e",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-      "source_name": "BBC Technology",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09"
-    },
-    {
-      "id": "6fbe8a828a8c",
-      "category": "Trading, Fintech & Markets",
-      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-      "source_name": "BBC Technology",
-      "source_url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09"
-    },
-    {
-      "id": "c75683e9a058",
-      "category": "Programming & Developer Tools",
-      "title": "Qwen-SVG",
-      "summary": "Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 389 # Comments: 63",
-      "source_name": "Hacker News",
-      "source_url": "https://github.com/QwenLM/Qwen-SVG",
-      "published_at": "2026-12-10"
-    },
-    {
-      "id": "6574d83f371d",
-      "category": "Programming & Developer Tools",
-      "title": "Programming Vehicles in Games",
-      "summary": "Article URL: https://wassimulator.com/blog/programming-vehicles-in-games Comments URL: https://news.ycombinator.com/item?id=50837498 Points: 111 # Comments: 26",
-      "source_name": "Hacker News",
-      "source_url": "https://wassimulator.com/blog/programming-vehicles-in-games",
-      "published_at": "2026-12-10"
-    },
-    {
-      "id": "224e4945f456",
-      "category": "Programming & Developer Tools",
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "summary": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 2227 # Comments: 529",
-      "source_name": "Hacker News",
-      "source_url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "published_at": "2026-12-10"
-    },
-    {
-      "id": "b6b1b9d12580",
-      "category": "Trading, Fintech & Markets",
-      "title": "Apple tests locking iPhone apps over missed device payments",
-      "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 212 # Comments: 183",
-      "source_name": "Hacker News",
-      "source_url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-      "published_at": "2026-12-10"
-    },
-    {
-      "id": "c90ae25b73dd",
-      "category": "Programming & Developer Tools",
-      "title": "Run iOS 27 as an App on Android",
-      "summary": "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 442 # Comments: 146",
-      "source_name": "Hacker News",
-      "source_url": "https://github.com/tiann/iDroid",
-      "published_at": "2026-12-10"
-    },
-    {
-      "id": "e48dacd50913",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 309 # Comments: 191",
-      "source_name": "Hacker News",
-      "source_url": "https://github.com/facebookresearch/universal-brain",
-      "published_at": "2026-12-10"
-    },
-    {
-      "id": "88f4ae18dbdf",
-      "category": "Neurotechnology & Biotechnology",
-      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
-      "summary": "Article URL: https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html Comments URL: https://news.ycombinator.com/item?id=50821619 Points: 119 # Comments: 44",
-      "source_name": "Hacker News",
-      "source_url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
-      "published_at": "2026-12-09"
-    },
-    {
-      "id": "24eab362f55a",
-      "category": "Semiconductors, Hardware & Quantum",
-      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-      "summary": "Article URL: https://blog.bosscher.ch/posts/linux_memory_hierarchy/ Comments URL: https://news.ycombinator.com/item?id=50807851 Points: 278 # Comments: 85",
-      "source_name": "Hacker News",
-      "source_url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-      "published_at": "2026-12-08"
-    },
-    {
-      "id": "1f21968723fc",
-      "category": "Trading, Fintech & Markets",
-      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-      "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-      "source_name": "WIRED",
-      "source_url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-      "published_at": "2026-12-09"
-    },
-    {
-      "id": "b3f76a343643",
-      "category": "Trading, Fintech & Markets",
-      "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
-      "summary": "The prediction market has launched a First Amendment legal challenge to Utah’s attempted ban, claiming that it’s a free speech issue for traders.",
-      "source_name": "WIRED",
-      "source_url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
-      "published_at": "2026-12-09"
     },
     {
       "id": "78578970ec81",
@@ -535,12 +1345,102 @@
       "published_at": "2026-12-10"
     },
     {
+      "id": "ab835a1e484d",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Ancient DNA traces the origins of European dog breeds",
+      "summary": "Ancient DNA traces the origins of European dog breeds",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-03619-6",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "3c7c46b54a55",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Global warming will weaken ocean currents — could this make Europe colder?",
+      "summary": "Global warming will weaken ocean currents — could this make Europe colder?",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-03617-8",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "b9c119784554",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Breakthrough in self-assembly process could usher in next-generation displays",
+      "summary": "Breakthrough in self-assembly process could usher in next-generation displays",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-03688-7",
+      "published_at": "2026-12-10"
+    },
+    {
       "id": "bcb303e333e7",
       "category": "Semiconductors, Hardware & Quantum",
       "title": "Quantum-photonic circuits made at chip size by combining materials",
       "summary": "Quantum-photonic circuits made at chip size by combining materials",
       "source_name": "Nature",
       "source_url": "https://www.nature.com/articles/d41586-026-03933-z",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "7211e6e13efd",
+      "category": "Science & Research",
+      "title": "Why some scientists leave the lab for finance",
+      "summary": "Why some scientists leave the lab for finance",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-03460-x",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "fffbdb06470a",
+      "category": "Science & Research",
+      "title": "AI’s water use is colossal — scientists are now revealing just how big",
+      "summary": "AI’s water use is colossal — scientists are now revealing just how big",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-04017-8",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "60a0176e32ea",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Lineages leading to European dog breeds diverged by the high Middle Ages",
+      "summary": "Lineages leading to European dog breeds diverged by the high Middle Ages",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11383-w",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "50d980ac6983",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+      "summary": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11131-0",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "fa423312d585",
+      "category": "Programming & Developer Tools",
+      "title": "Rapid global growth and intensification of dengue since 1990",
+      "summary": "Rapid global growth and intensification of dengue since 1990",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11419-1",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "6941a928c53f",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
+      "summary": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11296-8",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "e67ef383688b",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5",
+      "summary": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11407-5",
       "published_at": "2026-12-10"
     },
     {
@@ -559,6 +1459,1428 @@
       "summary": "Ordered Pyrin inflammasome assembly is licensed by regulated condensation",
       "source_name": "Nature",
       "source_url": "https://www.nature.com/articles/s41586-026-11408-4",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "57d87afe8be6",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial",
+      "summary": "Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11441-3",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "20824ee1c165",
+      "category": "Climate, Energy & Sustainability",
+      "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+      "summary": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11361-2",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "6baf4efc5ccd",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Reaction-generated Zn 3 (OH) 3 –Cu interfaces for CO 2 hydrogenation to methanol",
+      "summary": "Reaction-generated Zn 3 (OH) 3 –Cu interfaces for CO 2 hydrogenation to methanol",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11307-8",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "48ebac0c0f7d",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Gene therapy improves phenotypes in a SHANK3 marmoset model of autism",
+      "summary": "Gene therapy improves phenotypes in a SHANK3 marmoset model of autism",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11397-4",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "e2d772f53de5",
+      "category": "Science & Research",
+      "title": "Research careers should extend beyond university walls",
+      "summary": "Research careers should extend beyond university walls",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-04008-9",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "82ecadacf070",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
+      "summary": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-03923-1",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "e471c0c21908",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Clinical guidelines should flag pivotal trials",
+      "summary": "Clinical guidelines should flag pivotal trials",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-04007-w",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "33f8afd0c323",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Fast-warming Arctic sets record for greenness in 2026",
+      "summary": "Fast-warming Arctic sets record for greenness in 2026",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-04018-7",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "f1c001aca224",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Math teacher heads to Congress—with former students as part of his team",
+      "summary": "Democrat Jake Johnson inspired a generation of Minnesota students to work on his successful campaign",
+      "source_name": "Science",
+      "source_url": "https://www.science.org/content/article/math-teacher-heads-congress-former-students-part-his-team",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "7217287f1771",
+      "category": "Climate, Energy & Sustainability",
+      "title": "A new way to monitor the atmosphere takes flight",
+      "summary": "NOAA is attaching a sensor to commercial aircraft that could fill gaps in weather and climate observations",
+      "source_name": "Science",
+      "source_url": "https://www.science.org/content/article/new-way-monitor-atmosphere-takes-flight",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "a80cf6308101",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Small brains, big skills: How human ancestors butchered an elephant 2.6 million years ago",
+      "summary": "Stone blades and cracked bones reveal sophisticated teamwork in a mysterious group of our ancient relatives",
+      "source_name": "Science",
+      "source_url": "https://www.science.org/content/article/small-brains-big-skills-how-human-ancestors-butchered-elephant-2-6-million-years-ago",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "a07558f0373c",
+      "category": "Science & Research",
+      "title": "New far-right state government could shake up German research",
+      "summary": "AfD promises to reform universities in Saxony-Anhalt and remove “ideology” from research, but its victory may have limited national impact for now",
+      "source_name": "Science",
+      "source_url": "https://www.science.org/content/article/new-far-right-state-government-could-shake-german-research",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "19d467873c21",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "After trial deaths, China doubles down on gene therapy",
+      "summary": "Beijing and Shanghai pledge financing and tighter oversight",
+      "source_name": "Science",
+      "source_url": "https://www.science.org/content/article/after-trial-deaths-china-doubles-down-gene-therapy",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "4fb96ecb93b0",
+      "category": "Climate, Energy & Sustainability",
+      "title": "U.K. should double window for human embryo studies, says bioethics group",
+      "summary": "Nuffield Council recommends changing law banning studies of embryos older than 14 days to a 30-day threshold",
+      "source_name": "Science",
+      "source_url": "https://www.science.org/content/article/u-k-should-double-window-human-embryo-studies-says-bioethics-group",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "010499dffffc",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "NIH moves to cancel controversial research agreement with Defense Department",
+      "summary": "Pact provoked concern billions of dollars would shift from infectious disease institute to Pentagon",
+      "source_name": "Science",
+      "source_url": "https://www.science.org/content/article/nih-moves-cancel-controversial-research-agreement-defense-department",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "359b06ecac00",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Findings upend long-held ideas about how brain’s key gateway works",
+      "summary": "Studies reveal new rules for penetrating the blood-brain barrier, suggesting better ways to deliver therapies",
+      "source_name": "Science",
+      "source_url": "https://www.science.org/content/article/new-findings-upend-long-held-ideas-about-how-body-s-gateway-brain-actually-works",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "1fc9f52206a2",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Europe's extreme summer cost France far more than the damage suggests",
+      "summary": "France elects a new president in April 2027, and polls put purchasing power far ahead of climate issues among voters' worries. In Ipsos bva's \"Fractures françaises\" survey for Le Monde, CEVIPOF, the Fondation Jean-Jaurès and the Institut Montaigne, published in November 2026, 47%",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-europe-extreme-summer-france.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "ed8290e289d5",
+      "category": "Science & Research",
+      "title": "How nature creates patterns that seem to defy Newton's third law",
+      "summary": "From the hexagonal cells of honeycombs to the spiraling scales of pinecones, nature is full of mesmerizing patterns that can be explained by math. But scientists have struggled to explain the complex patterns formed by moving groups of the same species, such as a flock of birds, ",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-nature-patterns-defy-newton-law.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "9e0ff0b389b9",
+      "category": "Science & Research",
+      "title": "Wildlife crime: DNA evidence could help catch traffickers and protect native species",
+      "summary": "Australian researchers are calling for greater investment in wildlife forensic science after a study of court cases involving more than 1,700 native animals revealed gaps in the use and reporting of forensic evidence to prosecute wildlife crime.",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-wildlife-crime-dna-evidence-traffickers.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "1d8def0f93b4",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Interstellar comet 3I/ATLAS reflects light like some of our solar system's oldest meteorites",
+      "summary": "Comet 3I/ATLAS is the third confirmed interstellar object to visit our solar system. It is a celestial body that formed in another region of the Milky Way and arrived here after wandering among the stars for billions of years. It was visible from Earth between July and November 2",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-interstellar-comet-3iatlas-solar-oldest.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "798606e8c998",
+      "category": "Science & Research",
+      "title": "Scientists uncover genetic 'safety switch' that protects fungi from attacking themselves",
+      "summary": "It has long been known that many organisms can edit their own genetic material, but why they do so is unclear. Publishing in PLoS Biology, a team from Nanjing University in China and the University of Bath in the U.K. has now identified a most unexpected reason for such editing: ",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-scientists-uncover-genetic-safety-fungi.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "7c2b521173cb",
+      "category": "Science & Research",
+      "title": "Milky Way's superbubbles may explain the Radcliffe Wave and help sculpt our galaxy",
+      "summary": "From our vantage point inside the Milky Way, it is hard to study how the galaxy is structured. However, astronomers have identified areas where winds and supernova explosions from massive stars have carved out cavities in the interstellar gas and swept the surrounding material in",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-milky-superbubbles-radcliffe-sculpt-galaxy.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "6a48cea24ae9",
+      "category": "Science & Research",
+      "title": "Nearly one-third of tagged female hammerheads may have been caught on their way to give birth",
+      "summary": "The scalloped hammerhead is a species teetering on the edge of existence. Scientists estimate the global population has declined by more than 80% in the past seven decades, a plummeting trajectory that shows little sign of slowing. And now a new study, published in the journal Co",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-tagged-female-hammerheads-caught-birth.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "112852dfefd4",
+      "category": "Science & Research",
+      "title": "Game on this Christmas: Study finds benefits linked to gaming",
+      "summary": "For Christmas shoppers wondering whether popping a game console in a loved one's stocking is really a good idea, new research from the University of Aberdeen offers some reassuring festive reading. The study, published in the International Journal of Human-Computer Interaction, f",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-game-christmas-benefits-linked-gaming.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "22489fd53371",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Scientists release first 3D images of the solar wind from NASA's PUNCH mission",
+      "summary": "New visuals from NASA's Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission are making the solar wind visible through novel three-dimensional imaging produced by Southwest Research Institute (SwRI). The latest 3D data reveal polarized light from the solar wind itself,",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-scientists-3d-images-solar-nasa.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "f53b41e9cdde",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Santa makes it look easy: The deadly science of getting stuck in chimneys",
+      "summary": "Santa might slide down millions of chimneys every Christmas Eve without a scratch, but a Murdoch University forensic scientist says his favorite method of delivering presents is far more dangerous than it seems.",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-santa-easy-deadly-science-stuck.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "148313f4cb4b",
+      "category": "Climate, Energy & Sustainability",
+      "title": "What makes collaboration last? New research examines governance in living labs",
+      "summary": "Getting the right people around the table is essential to tackling complex societal challenges like climate change. But once they're in the room, how do you keep them there?",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-collaboration-labs.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "25bc9d89ec97",
+      "category": "Science & Research",
+      "title": "New findings on the perception of bitter-tasting compounds in roasted cocoa and other heat-treated foods",
+      "summary": "A research team of the Leibniz Institute for Food Systems Biology at the Technical University of Munich has, for the first time, identified which human bitter taste receptors respond to a group of bitter-tasting compounds that are produced, among other processes, during the roast",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-perception-bitter-compounds-roasted-cocoa.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "cacd4295c11d",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Scientists convert CO₂ and waste carbon into CO via electrified catalysis",
+      "summary": "Chinese researchers have developed an electrified catalysis strategy that converts carbon dioxide (CO2) and waste carbon into carbon monoxide (CO), offering a low-carbon method for producing valuable chemical feedstocks and addressing both waste utilization and greenhouse gas mit",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-scientists-carbon-electrified-catalysis.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "b445545bd0d3",
+      "category": "Science & Research",
+      "title": "Cheaper metal alloy could be an alternative for orthopedic and dental implants",
+      "summary": "In Brazil, researchers at São Paulo State University (UNESP) and their collaborators have developed a low-cost metal alloy with potential for use in the manufacture of orthopedic and dental implants. Made up of titanium, zirconium, niobium, iron, manganese and aluminum, the mater",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-cheaper-metal-alloy-alternative-orthopedic.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "f337dfe6f09b",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Unraveling the anti-aging secrets of the 'immortal jellyfish'",
+      "summary": "A brainless, boneless sea creature may hold the key to eternal life. Turritopsis dohrnii, more commonly referred to as the \"immortal jellyfish,\" can rewind the clock on its own development, transforming from an adult jellyfish back into its more guarded juvenile state when the en",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-unraveling-anti-aging-secrets-immortal.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "cdfee381f945",
+      "category": "Science & Research",
+      "title": "Are urban trees stressed out? Not particularly, says forest ecologist",
+      "summary": "Trees come with many advantages in urban environments. They offer shade and cooling as water evaporates from their leaves, reducing the temperature in a city by as much as 2 to 3 degrees Celsius. Urban trees improve air quality and reduce noise and light pollution while providing",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-urban-trees-stressed-forest-ecologist.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "137fbcd8ceab",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Green, digital and security goals are pulling innovation policy in different directions",
+      "summary": "A new study has raised questions for the U.K. as well as the European Union, as governments across the continent try to balance the competitiveness of domestic manufacturers, the growth of clean technologies and a fairer spread of the benefits of innovation.",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-green-digital-goals-policy.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "366476af76d6",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Fast-eroding mountains add carbon to atmosphere, research shows",
+      "summary": "Mountains that erode slowly are best for pulling carbon dioxide from the atmosphere, whereas ones that erode quickly can be a source of carbon emissions, according to new research by Oregon State University scientists.",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-fast-eroding-mountains-carbon-atmosphere.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "b4aaab1d32ff",
+      "category": "Climate, Energy & Sustainability",
+      "title": "European green crabs will eat anything—that's a problem",
+      "summary": "European green crabs aren't exactly picky eaters. And that could be an issue for New England's shellfish.",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-european-green-crabs-problem.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "f542c14ef988",
+      "category": "Science & Research",
+      "title": "Fake signs of life from faraway planets",
+      "summary": "Only 40 light-years away, the TRAPPIST-1 system is considered prime real estate in the search for alien life. But a new UC Riverside study cautions that atmospheric signals from these Earth-sized planets could be bogus.",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-fake-life-faraway-planets.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "82beaf797e32",
+      "category": "Consumer Tech & Gadgets",
+      "title": "How did the cicada 13- and 17-year life cycles diverge?",
+      "summary": "Periodical cicadas of the genus Magicicada are an evolutionary anomaly. The cicadas belong to three sympatric species groups—groups that inhabit the same geographical range—and notoriously emerge from the ground every 13 or 17 years at the tail end of their life cycles. But why d",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-cicada-year-life-diverge.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "01fff5f54502",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Beetle battles over carrion offer clues to why females have horns",
+      "summary": "Horns, claws and other animal weapons are often more developed in males than in females. One possible explanation for this is that males of many species use weapons to compete with other males for access to potential mates. While this pattern is observed across many species, ther",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-beetle-carrion-clues-females-horns.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "c0972a7d5cbf",
+      "category": "Science & Research",
+      "title": "Translanguaging practices: Strengthening students' motivation to learn languages beyond English",
+      "summary": "As English is important in higher education and international communication, opportunities to learn additional languages can receive less attention. In Japan, university students often balance compulsory English courses with elective courses in languages other than English, inclu",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-translanguaging-students-languages-english.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "8a9a145ae7f5",
+      "category": "Space Research",
+      "title": "Indonesia wildfires burned over 3.5 million hectares: Monitor",
+      "summary": "Indonesian wildfires that caused a regional haze crisis burned more than 3.5 million hectares (8.6 million acres) in the first 11 months of the year, a monitor analyzing satellite data said on Thursday.",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-indonesia-wildfires-million-hectares.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "ef44f893a65e",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+      "summary": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one tested hybrid produced substantially more of certain toxic pollutants and higher ",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "280200eab3d0",
+      "category": "Space Research",
+      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+      "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could suppor",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "5988b1487020",
+      "category": "Science & Research",
+      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+      "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offerin",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "da7dd7cb4290",
+      "category": "Science & Research",
+      "title": "Scientists discover a way to kill cancer cells by making them consume more sugar",
+      "summary": "Scientists have discovered a surprising way to kill cancer cells by forcing them to break down more sugar while blocking their ability to use fat for energy. The experimental drug showed remarkable potential against multiple types of cancer cells and aggressive melanoma in mice w",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "19a460ba8dac",
+      "category": "Science & Research",
+      "title": "Scientists discover a hidden switch that could shut down arthritis pain",
+      "summary": "Scientists have discovered that a protein responsible for sensing harmless warmth also acts as a powerful switch for chronic pain. Blocking this protein with a single injection completely reversed arthritis pain in mice for two days, revealing a promising new avenue for pain reli",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209060255.htm",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "40eb74e37fef",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "The next big weight-loss drug is already raising unexpected safety questions",
+      "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and com",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "5e309e35a57a",
+      "category": "Space Research",
+      "title": "Astronomers discover the first known “disappearing planet”",
+      "summary": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about h",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "e039efa3e332",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "A popular superfood could help fight vitamin B12 deficiency",
+      "summary": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance on",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "3102ac83ceca",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
+      "summary": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263 significantly accelerated wound healing by removing these d",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "e420aa76e04d",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+      "summary": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technolog",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "606cdb0b3ed7",
+      "category": "Science & Research",
+      "title": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
+      "summary": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five. Researchers found that even modest dietary shifts toward whole foods may help support healthier emotional ",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "db697782e583",
+      "category": "Science & Research",
+      "title": "Tiny magnets implanted in muscles could make prosthetic hands feel real",
+      "summary": "Scientists have uncovered a surprising way the brain processes movement, revealing that it interprets muscle sensations as coordinated patterns rather than isolated signals. The discovery could help create prosthetic limbs that feel and move more naturally.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005152.htm",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "96f60b594c63",
+      "category": "Science & Research",
+      "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+      "summary": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "5a2b142184c5",
+      "category": "Cybersecurity & Privacy",
+      "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+      "summary": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "bae942c11c57",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Popular salty snacks linked to 32% higher risk of chronic bowel disease",
+      "summary": "Teenagers who frequently eat salty snacks may face a substantially higher risk of developing inflammatory bowel disease in young adulthood. Meanwhile, diets rich in fruit and fish during certain stages of childhood and adolescence were linked to a dramatically lower risk of Crohn",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "79e299b63706",
+      "category": "Cybersecurity & Privacy",
+      "title": "“Zombie cells” reveal a hidden weakness that could help fight aging",
+      "summary": "Scientists have identified an enzyme that makes aging “zombie” cells more vulnerable to death and allows them to spread that vulnerability to surrounding cells. Targeting this enzyme could offer a powerful new strategy for protecting healthy tissues and combating age-related dise",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182508.htm",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "2ea15f9cf6f5",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+      "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intri",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "f20750b61642",
+      "category": "Science & Research",
+      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+      "summary": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily dura",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "259d7f7a2d88",
+      "category": "Science & Research",
+      "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
+      "summary": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The findings suggest that these pr",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "a828fe881e21",
+      "category": "Programming & Developer Tools",
+      "title": "Saturn’s icy moon may be making alien life easier to find",
+      "summary": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individua",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "ac07b674672b",
+      "category": "Space Research",
+      "title": "Mysterious snake collected in 1965 turns out to be an entirely new species",
+      "summary": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake. A university student’s keen observation launched a multiyear investigation involving expeditions to Mexico, detailed physical measurements, and DNA analysis. The newly iden",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "9f2b4bf72b64",
+      "category": "Space Research",
+      "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
+      "summary": "James Webb observations reveal that seven giant exoplanets likely acquired most of their heavier elements by devouring asteroid-like objects. Their atmospheres preserve chemical clues to their formation and dramatic journeys across distant planetary systems billions of years ago.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "f7428314b5fd",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+      "summary": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "6254857cd9c3",
+      "category": "Consumer Tech & Gadgets",
+      "title": "Four tiny molecular changes reveal a new way to rewire living cells",
+      "summary": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and ot",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "4e0b3593e449",
+      "category": "Space Research",
+      "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+      "summary": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "704283a02e0f",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Stretching diamonds unlocks a hidden quantum power",
+      "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measu",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "7e9f32e2305f",
+      "category": "Climate, Energy & Sustainability",
+      "title": "People with dementia who carry extra weight may live longer",
+      "summary": "People who are overweight or obese when diagnosed with dementia may live longer than those of normal weight, with researchers finding up to a 27% lower risk of death. Extra energy reserves and muscle mass could help explain this surprising survival advantage.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "ff99adc36b4a",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
+      "summary": "Stanford researchers have discovered that sand dunes act as natural wind speedometers, with grain size revealing how fast the winds that formed them were blowing. The finding could unlock billions of years of hidden climate history on Earth, Mars, and potentially other worlds acr",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "9e187bba8b9b",
+      "category": "Science & Research",
+      "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
+      "summary": "The Sun is surprisingly rich in silver, containing 55% more than scientists previously estimated. The discovery solves a decades-old cosmic puzzle and could help reveal how precious elements are created and distributed throughout our galaxy.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "a915a1fd4f0e",
+      "category": "Science & Research",
+      "title": "People who live to 100 share a surprising gut bacteria trait",
+      "summary": "Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity. Enhancing this activity with engineered bacteria improved metabolic health in aged mice, pointing toward a promising new strategy for healthier aging.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+      "published_at": "2026-12-05"
+    },
+    {
+      "id": "fe39c29f19ef",
+      "category": "Trading, Fintech & Markets",
+      "title": "Ancient grain packed with iron reveals surprising gut health benefits",
+      "summary": "An ancient grain enriched with nearly three times more iron appears to strengthen the gut's natural defenses without the harmful microbial disruptions associated with iron supplements. The findings suggest that naturally nutrient-rich crops could offer a promising way to combat i",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200735.htm",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "20dd245decf0",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+      "summary": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, the electrons remain confined because their waves interfere with and cancel one an",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+      "published_at": "2026-12-06"
+    },
+    {
+      "id": "3c43b305558f",
+      "category": "Cybersecurity & Privacy",
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "34e6cb2af960",
+      "category": "Cybersecurity & Privacy",
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "7cd768f9859a",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "b0a8e8e626f1",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "b5c88266c51a",
+      "category": "Cybersecurity & Privacy",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "summary": "Other personal information including names and dates of birth was compromised in the incident.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "313367b39e95",
+      "category": "Programming & Developer Tools",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "60bb70f3615e",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "39fca75c890c",
+      "category": "Cybersecurity & Privacy",
+      "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
+      "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "6fbe8a828a8c",
+      "category": "Cybersecurity & Privacy",
+      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+      "source_name": "BBC Technology",
+      "source_url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "7a3e84e76f26",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "c0e32e1db0f7",
+      "category": "Programming & Developer Tools",
+      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+      "summary": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "660c47b21418",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Elephants join search for Indian tiger on the loose for six days",
+      "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "2bfc8d34f01a",
+      "category": "Space Research",
+      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+      "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "e4b33935a4f3",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Indian state races to fight spread of deadly Nipah virus",
+      "summary": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "1abf92879265",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Nigeria demands justice after citizen is shot dead by South African police",
+      "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "bbc82080d61d",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "27d5bb279437",
+      "category": "Programming & Developer Tools",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "5034ccfa69d0",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+      "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "d06cd22e8ad9",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "What AOC's Senate run could mean for her political future",
+      "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "ae1f2a80d64b",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "442fa9f3827b",
+      "category": "Cybersecurity & Privacy",
+      "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
+      "summary": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As Australia is hit by a wave of cyber-attacks, how are t",
+      "source_name": "The Guardian Tech",
+      "source_url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "f9807530e893",
+      "category": "Cybersecurity & Privacy",
+      "title": "Labour party confirms its systems were hit by ‘cyber incident’",
+      "summary": "Incident comes as UK’s National Cyber Security Centre warns organisations to take action over ‘critical vulnerability’ in a Microsoft service The Labour party has confirmed it was hit by a “cyber incident” that affected its internal systems and campaigning tools. A spokesperson f",
+      "source_name": "The Guardian Tech",
+      "source_url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "c64bdd6044aa",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Jensen Huang to testify before House intelligence committee",
+      "summary": "This will be the CEO’s fourth government committee appearance after reports of his affair with a businesswoman suspected of helping smuggle Nvidia chips to China The Nvidia CEO, Jensen Huang, will appear before a classified hearing in Washington DC on Thursday amid intense scruti",
+      "source_name": "The Guardian Tech",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "3d4156ee1e8d",
+      "category": "Cybersecurity & Privacy",
+      "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+      "summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against “industrial devices”, the British governmen",
+      "source_name": "The Guardian Tech",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "c3184c86bff8",
+      "category": "Programming & Developer Tools",
+      "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
+      "summary": "Facility the size of 56 football pitches and called a ‘massacre’ of green belt land by Havering residents is projected to need £14.7bn in capital investment An east London datacentre set to be one of the biggest developments in Europe will be financed using a cryptocurrency firm ",
+      "source_name": "The Guardian Tech",
+      "source_url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "c287af87558b",
+      "category": "Cybersecurity & Privacy",
+      "title": "Your personal information has been stolen in a cyber-attack. Can you sue?",
+      "summary": "With the personal data of millions of Australians exposed after a spate of hacking, an obvious question is what recourse do you have if you’re affected. We ask the experts As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Reader callout: tell us ",
+      "source_name": "The Guardian Tech",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/11/your-personal-information-has-been-stolen-in-a-cyber-attack-can-you-sue",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "e47f2fbf6633",
+      "category": "Trading, Fintech & Markets",
+      "title": "‘Human emotions get exploited’: how to protect a vulnerable loved one from scams",
+      "summary": "Scammers are everywhere and targeting everyone, experts say – and thinking ‘it won’t happen to me’ is a major risk factor “Mum, I can’t believe you fell for that!” I had nearly transferred more than $1,000 to an unknown bank account thinking it was for my daughter. It all started",
+      "source_name": "The Guardian Tech",
+      "source_url": "https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "3235efd6dea1",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "‘He radiated power, knowledge, and cool’: the final work of a legendary video game artist",
+      "summary": "The late Viktor Antonov was the artist behind the extraordinary video game cities of Dishonored and Half-Life 2. On the release of his final game Guns of Eschaton, an apocalyptic Western, collaborators and friends pay tribute to a groundbreaking worldbuilder You emerge blinking f",
+      "source_name": "The Guardian Tech",
+      "source_url": "https://www.theguardian.com/games/2026/dec/10/he-radiated-power-knowledge-and-cool-the-final-work-of-a-legendary-video-game-artist",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "f8f84086c2be",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+      "summary": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a r",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "f82d11ed344a",
+      "category": "Global Affairs & Geopolitics",
+      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+      "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that r",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "1336c22db248",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Chileans turn on far-right president who took power after election landslide",
+      "summary": "José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow Eight months after taking office on the back of a landslide electoral victory, José Antonio Kast is ",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "bdf560f0bc9a",
+      "category": "Programming & Developer Tools",
+      "title": "Colombia president says his helicopter targeted in drone attack",
+      "summary": "One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that left one person dead and another serious",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "0fb5ceb2ccba",
+      "category": "Programming & Developer Tools",
+      "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+      "summary": "Rights activists warn that civilians are caught in crossfire amid heavy shooting and drone attacks in Carrefour Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have l",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "1317b41048cd",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+      "summary": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India Canada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two decades, which outlines a pivot",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "72b7aa946993",
+      "category": "Global Affairs & Geopolitics",
+      "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+      "summary": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a formidable array of hardware from acros",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "a7d9f0415b9e",
+      "category": "Climate, Energy & Sustainability",
+      "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+      "summary": "High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague, the nation’s high court has rule",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "9ae6fa5c6a0b",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court",
+      "summary": "Simon Peter Carman appeared confused as he faced court accused of murdering Tunchanok Donhomla, 17, and stuffing her body in a suitcase Get our breaking news email , free app or daily news podcast The Australian man accused of murdering a Thai teenager found dumped in a suitcase ",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "c05e9f09a752",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Australian court overturns denial of visa for Palestinian woman seeking medical care after Gaza bombing",
+      "summary": "Decision not to give Médecins Sans Frontières worker visa did not adequately consider her strong reason to go home after treatment, court says Get our breaking news email , free app or daily news podcast The federal government refused to give a temporary medical treatment visa to",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "c9ab13192701",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Gina Rinehart claims victory after eldest children drop claim for mine royalties",
+      "summary": "Court moves to drop a claim by John Hancock and Bianca Rinehart on Hope Downs, ending a long-running battle with Australia’s richest woman Get our breaking news email , free app or daily news podcast A court has moved to drop a claim by Gina Rinehart’s children to part of her iro",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/business/2026/dec/10/gina-rinehart-claims-victory-after-eldest-children-drop-claim-for-mine-royalties",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "f759017fa33a",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Man who slapped French billionaire says: ‘Je ne regrette rien’",
+      "summary": "Michel Bosio has been locked in decades-long dispute with industrialist Vincent Bolloré A man who slapped the conservative French billionaire Vincent Bolloré in the face as he entered a Paris courtroom to stand trial on corruption charges has said he does not regret it, despite n",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/10/michel-bosio-regret-nothing-slapped-french-billionaire-vincent-bollore",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "6f3055f1ac41",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Lawmakers urge Congress to ‘cut off all funding’ to Israel at NAZA screening",
+      "summary": "Progressives in Senate and House call for Congress to use its leverage to dramatically alter US’s relationship with Israel Four progressive lawmakers on Tuesday night called for Congress to use its leverage over weapons and aid to dramatically alter the United States’ relationshi",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "c0a72cfb0da4",
+      "category": "Space Research",
+      "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+      "summary": "Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on the kingdom. Thirteen people ⁠were injured when a ​projecti",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "e1f5a4822eee",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Knesset to vote on installing new Israeli government on Thursday",
+      "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and tabled a vote to install a new government for",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "7b9833ba1f28",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+      "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices and businesses in a glaring admission that",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "d3d5fd380212",
+      "category": "Global Affairs & Geopolitics",
+      "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
+      "summary": "Chancellor announces £500m of trade and investment during visit to Delhi as delegation seeks more deals in India More than 2,600 jobs will be created in the UK by Indian companies after John Healey’s trade trip to Delhi, the British government has said. The chancellor is in India",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "ed47c6c6c7e2",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
+      "summary": "The Bengal tiger known as T37, but widely renamed on social media as ‘Tiger Kumar’, slipped out of his enclosure at a Tamil Nadu zoo on Saturday A vast operation to hunt down a man-eating tiger in south India has entered its fourth day as hundreds of personnel, including special ",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "34bc6ec62589",
+      "category": "Global Affairs & Geopolitics",
+      "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
+      "summary": "A contentious bill to radically supersize parliament and redraw constituencies could have far-reaching consequences. Plus, a stolen Taj Mahal panel goes to auction • Don’t get This is India delivered to your inbox? Sign up here In his 12 years in power, prime minister Narendra Mo",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "de0e1b97d6f2",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora",
+      "summary": "People who remarry after divorcing abroad could face prosecution in India if their divorce is not recognised under Indian law Arjun* has been married to his second wife for longer than he even knew his first wife. But he is now worried that could be prosecuted for bigamy – and co",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk",
+      "published_at": "2026-12-06"
+    },
+    {
+      "id": "f71350d85ef6",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+      "summary": "Pakistan’s foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast Former Australian army soldier Shane Hudson has been identified",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+      "published_at": "2026-12-06"
+    },
+    {
+      "id": "72d883137bda",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Palestine Action activists’ sentencing corrupts the definition of terrorism, court told",
+      "summary": "Protesters ‘in peril of disproportionate criminalisation’, appeal court hears, after judge’s finding that damage at Israeli-owned defence firm’s UK site had terrorist link The sentencing of four Palestine Action activists as terrorists represented a “corruption of the definition ",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/uk-news/2026/dec/10/palestine-action-activists-sentencing-corrupts-the-definition-of-terrorism-court-told",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "09eea68bc4ad",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Trump says House and Senate should ‘fight it out’ over funding impasse; US to extend China trade truce – US politics live",
+      "summary": "President refuses to endorse either stopgap proposal a day after White House supported Senate; trade comment comes ahead of G20 meeting with Xi Sign up for the Breaking News US email Trump also gave faint and rare praise to Alexandria Ocasio-Cortez, the progressive congresswoman ",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "c0272ef5f59b",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
+      "summary": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
+      "source_name": "NYT Technology",
+      "source_url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "ef3e377e16d8",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing",
+      "summary": "The embattled Nvidia chief executive will appear before lawmakers for the third time in two weeks. He is expected to discuss classified matters behind closed doors.",
+      "source_name": "NYT Technology",
+      "source_url": "https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "b675302088bb",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+      "summary": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
+      "source_name": "NYT Technology",
+      "source_url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "04188ba65ad0",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+      "summary": "Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence.",
+      "source_name": "NYT Technology",
+      "source_url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "10d695bf0ca6",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies",
+      "summary": "His photograph of a bright green hillside in Northern California became ubiquitous in the 2000s as the desktop wallpaper for the Microsoft operating system. He was 84.",
+      "source_name": "NYT Technology",
+      "source_url": "https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "bf1fe62193d5",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
+      "summary": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.",
+      "source_name": "NYT Technology",
+      "source_url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "f78526178730",
+      "category": "Programming & Developer Tools",
+      "title": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
+      "summary": "He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.",
+      "source_name": "NYT Technology",
+      "source_url": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
+      "published_at": "2026-12-06"
+    },
+    {
+      "id": "7e5a58488505",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government",
+      "summary": "Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "c8a34b567d89",
+      "category": "Global Affairs & Geopolitics",
+      "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
+      "summary": "The visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "6bd5f6fd7c52",
+      "category": "Global Affairs & Geopolitics",
+      "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
+      "summary": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "540f77170ce1",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
+      "summary": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "624bbb22d8c1",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+      "summary": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "dd0861786cf5",
+      "category": "Cybersecurity & Privacy",
+      "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
+      "summary": "Who beat Enigma, Germany’s wartime encryption system? Britain takes pride in the accomplishment, but some experts say other mathematicians should share more of the credit.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "d6dcc0818cb1",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Russian Court Extends Japanese Journalist’s Detention by 3 Months",
+      "summary": "Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "c6758e12449a",
+      "category": "Global Affairs & Geopolitics",
+      "title": "The Far Right AfD’s Win in Germany Rattles Europe",
+      "summary": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "0a59cc6e8e6c",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+      "summary": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "ce39db447c3f",
+      "category": "Global Affairs & Geopolitics",
+      "title": "Eisenkot compromises on ultra-Orthodox military service in a coalition deal.",
+      "summary": "Israeli ultra-Orthodox protesters gathered in Jerusalem to demonstrate against military conscription among members of their community, in 2025.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "64f147cc63e7",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
+      "summary": "​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "16e0cd7512da",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change",
+      "summary": "The city’s summers are now too hot for many traditional flower beds to survive. To cope, gardeners are introducing hardier exotics.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "5b3183ed1ede",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Russian Court Sentences American to 10½ Years in Prison on Drug Charge",
+      "summary": "The court identified the man as Henry Joseph Ramos and said that he had been detained at a Moscow airport in March.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "6a3b4e464603",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+      "summary": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "be6118c7acd8",
+      "category": "Cybersecurity & Privacy",
+      "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
+      "summary": "Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "10495129b9e2",
+      "category": "Programming & Developer Tools",
+      "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+      "summary": "The attack on Kingdom Tower was the latest in a string of aerial assaults on Riyadh, the Saudi capital. The militia said the strikes were retaliation for Saudi attacks in Yemen.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "f0dc0fb526e5",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Kenyan High Court Voids Health Deal With U.S.",
+      "summary": "The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "4cfba33fea53",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Sustainable Shopping Tips",
+      "summary": "How to buy greener without breaking your budget.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "33e049bfe736",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
+      "summary": "On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/08/world/europe/solange-alexandre-dead.html",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "3d36285d3b42",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "K-Pop Group NewJeans to Return as a Duo After Feud With Label",
+      "summary": "The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.",
+      "source_name": "NYT World",
+      "source_url": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "a2bfb68caebb",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Iran closes some schools to save energy as Rubio defends US pressure",
+      "summary": "US says Tehran is ‘hurting’ as schools, universities shut in at least five provinces amid energy shortages.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "e5c043b58c8e",
+      "category": "Programming & Developer Tools",
+      "title": "Lebanon protests live: Hezbollah supporters take to the streets of Beirut",
+      "summary": "Hezbollah supporters demonstrate in capital in what they have labelled an 'existential' fight against authorities.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut?traffic_source=rss",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "1657c927bbc9",
+      "category": "Climate, Energy & Sustainability",
+      "title": "Panasonic enjoys tailwind from Nvidia ties, battery capacity",
+      "summary": "Panasonic enjoys tailwind from Nvidia ties, battery capacity",
+      "source_name": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/business/technology/artificial-intelligence/panasonic-enjoys-tailwind-from-nvidia-ties-battery-capacity",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "08644036f560",
+      "category": "Programming & Developer Tools",
+      "title": "Honda taps 49-year-old as new CEO to boost software, match China's speed",
+      "summary": "Honda taps 49-year-old as new CEO to boost software, match China's speed",
+      "source_name": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/business/automobiles/honda-taps-49-year-old-as-new-ceo-to-boost-software-match-china-s-speed",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "9a1196861da3",
+      "category": "Trading, Fintech & Markets",
+      "title": "Auto suppliers flock to India as last hope after souring on Chinese market",
+      "summary": "Auto suppliers flock to India as last hope after souring on Chinese market",
+      "source_name": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/business/automobiles/auto-suppliers-flock-to-india-as-last-hope-after-souring-on-chinese-market",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "74bf04de700c",
+      "category": "Trading, Fintech & Markets",
+      "title": "US moves to block Chinese automakers from market through 2042",
+      "summary": "US moves to block Chinese automakers from market through 2042",
+      "source_name": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/business/automobiles/us-moves-to-block-chinese-automakers-from-market-through-2042",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "d6f4e3811395",
+      "category": "Trading, Fintech & Markets",
+      "title": "Tokyo Stock Exchange eyes after-hours trading to follow US, Asian markets",
+      "summary": "Tokyo Stock Exchange eyes after-hours trading to follow US, Asian markets",
+      "source_name": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/business/markets/tokyo-stock-exchange-eyes-after-hours-trading-to-follow-us-asian-markets",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "571cf6c0fa95",
+      "category": "Programming & Developer Tools",
+      "title": "Chinese robot developers stumble despite fancy dance moves",
+      "summary": "Chinese robot developers stumble despite fancy dance moves",
+      "source_name": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/business/technology/chinese-robot-developers-stumble-despite-fancy-dance-moves",
       "published_at": "2026-12-10"
     }
   ]
