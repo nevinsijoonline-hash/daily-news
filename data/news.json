@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-10T15:24:24Z",
+  "last_updated": "2026-12-10T17:49:55Z",
   "date_display": "December 10, 2026",
-  "total_stories": 36,
+  "total_stories": 62,
   "stories": [
     {
       "id": "3452a9fe6f70",
@@ -49,6 +49,24 @@
       "published_at": "2026-12-07"
     },
     {
+      "id": "b8e631073d92",
+      "category": "Artificial Intelligence",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "3d09159ac1c0",
+      "category": "Artificial Intelligence",
+      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+      "summary": "Meta video editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+      "published_at": "2026-12-10"
+    },
+    {
       "id": "631b2c99e876",
       "category": "Artificial Intelligence",
       "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
@@ -67,6 +85,24 @@
       "published_at": "2026-12-10"
     },
     {
+      "id": "ec01f25724df",
+      "category": "Artificial Intelligence",
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+      "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "29a981084ba6",
+      "category": "Artificial Intelligence",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "published_at": "2026-12-10"
+    },
+    {
       "id": "7857e2e4eae6",
       "category": "Space Research",
       "title": "Uber launches EV charging features to get more drivers to go electric",
@@ -74,6 +110,24 @@
       "source_name": "TechCrunch",
       "source_url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
       "published_at": "2026-12-10"
+    },
+    {
+      "id": "df4c6874f536",
+      "category": "Artificial Intelligence",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "a0d5e8bba767",
+      "category": "Artificial Intelligence",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "published_at": "2026-12-09"
     },
     {
       "id": "c8daf44ca4b7",
@@ -85,21 +139,12 @@
       "published_at": "2026-12-09"
     },
     {
-      "id": "3b2134b8c51c",
+      "id": "0270d1ca4303",
       "category": "Space Research",
-      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-      "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in T",
+      "title": "YouTube’s new hub is all about books",
+      "summary": "YouTube is rolling out a new space dedicated to book-related videos and audiobooks. The new youtube.com/books section organizes audiobooks into genres and makes it easier to find creator-hosted book clubs, read-alongs, reviews, recaps, and more. The new hub presents you with long",
       "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-      "published_at": "2026-12-10"
-    },
-    {
-      "id": "200589bae3fe",
-      "category": "Programming & Developer Tools",
-      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
-      "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+      "source_url": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch",
       "published_at": "2026-12-10"
     },
     {
@@ -184,6 +229,69 @@
       "published_at": "2026-12-09"
     },
     {
+      "id": "40f12e44019a",
+      "category": "Space Research",
+      "title": "Space Force targets budget and procurement rules in next phase of reforms",
+      "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews .",
+      "source_name": "SpaceNews",
+      "source_url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "d033a644b84b",
+      "category": "Space Research",
+      "title": "A new test for Space Force acquisition",
+      "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNe",
+      "source_name": "SpaceNews",
+      "source_url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "4ef173e03d2d",
+      "category": "Space Research",
+      "title": "Finding the gaps in space situational awareness",
+      "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews",
+      "source_name": "SpaceNews",
+      "source_url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "e9e9ac978e72",
+      "category": "Space Research",
+      "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+      "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the Firs",
+      "source_name": "SpaceNews",
+      "source_url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "2f238b90cced",
+      "category": "Space Research",
+      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+      "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations",
+      "source_name": "SpaceNews",
+      "source_url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "70d900ae11ec",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "STAT+: Democrats to target insurance execs",
+      "summary": "Key lawmakers plan to call health insurance execs in for hearings, and a government shutdown looms.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/10/democrats-health-insurer-hearings-medicare-for-all-government-shutdown/?utm_campaign=rss",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "5ce11be25e5a",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "STAT+: Biotech’s year of magical thinking held paradoxes and volatility",
+      "summary": "It’s been a paradoxical year for biotech: The XBI is up 31%, but many institutional investors are still reeling from the market’s volatility. What now?",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/10/biotechs-year-of-magical-thinking-held-paradoxes-and-volatility/?utm_campaign=rss",
+      "published_at": "2026-12-10"
+    },
+    {
       "id": "9ad8e0c99e53",
       "category": "Neurotechnology & Biotechnology",
       "title": "STAT+: Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
@@ -226,6 +334,33 @@
       "summary": "The Trump administration is urging the Supreme Court to review a prescription drug pricing transparency law in Oregon over concerns that it violates the First Amendment.",
       "source_name": "STAT News",
       "source_url": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "1f14a474b534",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "STAT+: Novartis CEO believes deaths in CAR-T trials unlikely due to drug manufacturing process",
+      "summary": "Novartis believes three deaths that occurred in studies of its CAR-T therapy for autoimmune conditions were not due to the treatment’s manufacturing process, as has been theorized.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/09/novartis-ceo-vas-narasimhan-interview-cart/?utm_campaign=rss",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "6cf201353f91",
+      "category": "Space Research",
+      "title": "STAT+: NIH director says he would step down if political pressure derailed agency’s mission",
+      "summary": "NIH Director Jay Bhattacharya said he would step down if political pressure derailed his mission to “carve out a space for scientists to do their work.”",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/09/nih-director-jay-bhattacharya-would-resign-over-political-interference/?utm_campaign=rss",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "966e583e825f",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "STAT+: Data issues thwart plans for closely watched MASH drug",
+      "summary": "Inventiva said that analyses from a study of its experimental MASH drug “cannot be reliably interpreted,” leading its shares to plunge in after-hours trading.",
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/09/biotech-news-data-issues-thwart-plans-for-closely-watched-mash-drug/?utm_campaign=rss",
       "published_at": "2026-12-09"
     },
     {
@@ -304,28 +439,127 @@
       "id": "c75683e9a058",
       "category": "Programming & Developer Tools",
       "title": "Qwen-SVG",
-      "summary": "Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 203 # Comments: 40",
+      "summary": "Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 389 # Comments: 63",
       "source_name": "Hacker News",
       "source_url": "https://github.com/QwenLM/Qwen-SVG",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "6574d83f371d",
+      "category": "Programming & Developer Tools",
+      "title": "Programming Vehicles in Games",
+      "summary": "Article URL: https://wassimulator.com/blog/programming-vehicles-in-games Comments URL: https://news.ycombinator.com/item?id=50837498 Points: 111 # Comments: 26",
+      "source_name": "Hacker News",
+      "source_url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "224e4945f456",
+      "category": "Programming & Developer Tools",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "summary": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 2227 # Comments: 529",
+      "source_name": "Hacker News",
+      "source_url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
       "published_at": "2026-12-10"
     },
     {
       "id": "b6b1b9d12580",
       "category": "Trading, Fintech & Markets",
       "title": "Apple tests locking iPhone apps over missed device payments",
-      "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 152 # Comments: 108",
+      "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 212 # Comments: 183",
       "source_name": "Hacker News",
       "source_url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
       "published_at": "2026-12-10"
     },
     {
+      "id": "c90ae25b73dd",
+      "category": "Programming & Developer Tools",
+      "title": "Run iOS 27 as an App on Android",
+      "summary": "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 442 # Comments: 146",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/tiann/iDroid",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "e48dacd50913",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 309 # Comments: 191",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/facebookresearch/universal-brain",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "88f4ae18dbdf",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "summary": "Article URL: https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html Comments URL: https://news.ycombinator.com/item?id=50821619 Points: 119 # Comments: 44",
+      "source_name": "Hacker News",
+      "source_url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+      "published_at": "2026-12-09"
+    },
+    {
       "id": "24eab362f55a",
       "category": "Semiconductors, Hardware & Quantum",
       "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-      "summary": "Article URL: https://blog.bosscher.ch/posts/linux_memory_hierarchy/ Comments URL: https://news.ycombinator.com/item?id=50807851 Points: 253 # Comments: 80",
+      "summary": "Article URL: https://blog.bosscher.ch/posts/linux_memory_hierarchy/ Comments URL: https://news.ycombinator.com/item?id=50807851 Points: 278 # Comments: 85",
       "source_name": "Hacker News",
       "source_url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
       "published_at": "2026-12-08"
+    },
+    {
+      "id": "1f21968723fc",
+      "category": "Trading, Fintech & Markets",
+      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+      "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "b3f76a343643",
+      "category": "Trading, Fintech & Markets",
+      "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
+      "summary": "The prediction market has launched a First Amendment legal challenge to Utah’s attempted ban, claiming that it’s a free speech issue for traders.",
+      "source_name": "WIRED",
+      "source_url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "id": "78578970ec81",
+      "category": "Neurotechnology & Biotechnology",
+      "title": "China is the global leader in clinical trials — and it’s changing what drugs get made",
+      "summary": "China is the global leader in clinical trials — and it’s changing what drugs get made",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-03918-y",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "bcb303e333e7",
+      "category": "Semiconductors, Hardware & Quantum",
+      "title": "Quantum-photonic circuits made at chip size by combining materials",
+      "summary": "Quantum-photonic circuits made at chip size by combining materials",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-03933-z",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "d92bfc12b756",
+      "category": "Trading, Fintech & Markets",
+      "title": "Electric and magnetic multipoles in g -wave altermagnet CrSb",
+      "summary": "Electric and magnetic multipoles in g -wave altermagnet CrSb",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11344-3",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "93ab23f2c07c",
+      "category": "Regulation, Policy & Big Tech",
+      "title": "Ordered Pyrin inflammasome assembly is licensed by regulated condensation",
+      "summary": "Ordered Pyrin inflammasome assembly is licensed by regulated condensation",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11408-4",
+      "published_at": "2026-12-10"
     }
   ]
 }
