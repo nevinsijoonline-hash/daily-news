@@ -13,6 +13,41 @@ const CATEGORIES = [
   'Global Affairs & Geopolitics',
 ];
 
+// Filter list organized into labeled sections
+const FILTER_SECTIONS = [
+  {
+    label: 'Browse',
+    items: ['All', 'Saved'],
+  },
+  {
+    label: 'Tech & Computing',
+    items: [
+      'Artificial Intelligence',
+      'Programming & Developer Tools',
+      'Semiconductors, Hardware & Quantum',
+      'Cybersecurity & Privacy',
+      'Consumer Tech & Gadgets',
+    ],
+  },
+  {
+    label: 'Science & Frontier',
+    items: [
+      'Space Research',
+      'Neurotechnology & Biotechnology',
+      'Science & Research',
+      'Climate, Energy & Sustainability',
+    ],
+  },
+  {
+    label: 'Markets & World',
+    items: [
+      'Trading, Fintech & Markets',
+      'Regulation, Policy & Big Tech',
+      'Global Affairs & Geopolitics',
+    ],
+  },
+];
+
 const getSet = (key) => {
   try { return new Set(JSON.parse(localStorage.getItem(key) || '[]')); } catch { return new Set(); }
 };
@@ -72,15 +107,28 @@ function safeUrl(u) {
 function buildFilters() {
   const nav = $('#filters');
   nav.replaceChildren();
-  for (const label of ['All', 'Saved', ...CATEGORIES]) {
-    const btn = el('button', { type: 'button', className: 'pill', textContent: label });
-    btn.setAttribute('aria-pressed', String(label === state.category));
-    btn.addEventListener('click', () => {
-      state.category = label;
-      nav.querySelectorAll('.pill').forEach((p) => p.setAttribute('aria-pressed', String(p === btn)));
-      render();
-    });
-    nav.append(btn);
+
+  const setActive = (activeBtn) => {
+    nav.querySelectorAll('.pill').forEach((p) => p.setAttribute('aria-pressed', String(p === activeBtn)));
+  };
+
+  for (const section of FILTER_SECTIONS) {
+    const group = el('div', { className: 'filter-section' });
+    group.append(el('span', { className: 'filter-section-label', textContent: section.label }));
+
+    const row = el('div', { className: 'pills' });
+    for (const label of section.items) {
+      const btn = el('button', { type: 'button', className: 'pill', textContent: label });
+      btn.setAttribute('aria-pressed', String(label === state.category));
+      btn.addEventListener('click', () => {
+        state.category = label;
+        setActive(btn);
+        render();
+      });
+      row.append(btn);
+    }
+    group.append(row);
+    nav.append(group);
   }
 }
 
