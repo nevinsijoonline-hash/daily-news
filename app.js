@@ -6,6 +6,11 @@ const CATEGORIES = [
   'Trading, Fintech & Markets',
   'Semiconductors, Hardware & Quantum',
   'Regulation, Policy & Big Tech',
+  'Climate, Energy & Sustainability',
+  'Cybersecurity & Privacy',
+  'Consumer Tech & Gadgets',
+  'Science & Research',
+  'Global Affairs & Geopolitics',
 ];
 
 const getSet = (key) => {
@@ -351,7 +356,7 @@ function setupChat() {
     addMsg(q, 'user');
 
     const pending = addMsg('Thinking…', 'bot');
-    const context = state.stories.slice(0, 30).map((s, i) => `${i + 1}. [${s.category}] ${s.title} (${s.source_name}): ${s.summary}`).join('\n');
+    const context = state.stories.slice(0, 40).map((s, i) => `${i + 1}. [${s.category}] ${s.title} (${s.source_name}): ${s.summary}`).join('\n');
     const prompt = `You are a concise tech & frontier news assistant. Use today's stories below as context when relevant, and explain clearly.\n\nStories:\n${context}\n\nUser question: ${q}`;
 
     try {
@@ -402,8 +407,8 @@ $('#tldr-btn')?.addEventListener('click', async (e) => {
 
   btn.disabled = true;
   out.textContent = 'Generating Top 3 Takeaways…';
-  const context = state.stories.slice(0, 25).map((s, i) => `${i + 1}. ${s.title}: ${s.summary}`).join('\n');
-  const prompt = `Summarize the 3 most important takeaways from today's tech & frontier news in 3 concise bullet points:\n\n${context}`;
+  const context = state.stories.slice(0, 40).map((s, i) => `${i + 1}. ${s.title}: ${s.summary}`).join('\n');
+  const prompt = `Summarize the 3 most important takeaways from today's global tech, science, and frontier news in 3 concise bullet points:\n\n${context}`;
 
   try {
     const text = await callAI(prompt);
@@ -464,7 +469,7 @@ $('#listen-btn')?.addEventListener('click', (e) => {
   const useTldr = tldr && !tldr.startsWith('Click Generate') && !tldr.startsWith('Generating');
   const text = useTldr
     ? tldr
-    : getFilteredStories().slice(0, 10).map((s, i) => `${i + 1}. ${s.title}. ${s.summary}`).join(' ');
+    : getFilteredStories().slice(0, 12).map((s, i) => `${i + 1}. ${s.title}. ${s.summary}`).join(' ');
   if (!text) return;
   const utter = new SpeechSynthesisUtterance(text);
   utter.onend = () => { btn.textContent = '🔊'; };

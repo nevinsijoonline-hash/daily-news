@@ -20,9 +20,9 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "data" / "news.json"
-MIN_STORIES, MAX_STORIES = 45, 100
-PER_CATEGORY_FALLBACK_CAP = 12
-LOOKBACK = timedelta(hours=96)
+MIN_STORIES, MAX_STORIES = 200, 320
+PER_CATEGORY_FALLBACK_CAP = 28
+LOOKBACK = timedelta(hours=120)
 UA = "Mozilla/5.0 (compatible; DailyBriefBot/1.0; +https://dailynews.nevinprojects.fun)"
 
 CATEGORIES = [
@@ -33,31 +33,106 @@ CATEGORIES = [
     "Trading, Fintech & Markets",
     "Semiconductors, Hardware & Quantum",
     "Regulation, Policy & Big Tech",
+    "Climate, Energy & Sustainability",
+    "Cybersecurity & Privacy",
+    "Consumer Tech & Gadgets",
+    "Science & Research",
+    "Global Affairs & Geopolitics",
 ]
 
 KEYWORDS = {
-    "Artificial Intelligence": ["ai ", "artificial intelligence", "llm", "model", "openai", "anthropic", "gemini", "machine learning", "agent"],
-    "Space Research": ["space", "nasa", "rocket", "orbit", "satellite", "mars", "launch", "lunar", "exoplanet"],
-    "Neurotechnology & Biotechnology": ["neuro", "brain", "biotech", "crispr", "gene", "clinical", "fda", "therapy", "drug"],
-    "Programming & Developer Tools": ["developer", "programming", "github", "python", "rust", "compiler", "open source", "framework", "package"],
-    "Trading, Fintech & Markets": ["stock", "market", "fintech", "trading", "payments", "bank", "lender", "earnings", "ipo", "rally"],
-    "Semiconductors, Hardware & Quantum": ["chip", "semiconductor", "gpu", "quantum", "foundry", "hardware", "processor", "qubit", "memory"],
-    "Regulation, Policy & Big Tech": ["regulat", "antitrust", "policy", "lawmakers", "privacy", "court", "fine", "bill"],
+    "Artificial Intelligence": [
+        "ai ", "artificial intelligence", "llm", "model", "openai", "anthropic", "gemini",
+        "machine learning", "agent", "chatgpt", "deepmind", "neural", "generative",
+    ],
+    "Space Research": [
+        "space", "nasa", "rocket", "orbit", "satellite", "mars", "launch", "lunar",
+        "exoplanet", "spacex", "esa", "astronaut", "spacecraft",
+    ],
+    "Neurotechnology & Biotechnology": [
+        "neuro", "brain", "biotech", "crispr", "gene", "clinical", "fda", "therapy",
+        "drug", "genome", "stem cell", "pharma", "alzheimer",
+    ],
+    "Programming & Developer Tools": [
+        "developer", "programming", "github", "python", "rust", "compiler",
+        "open source", "framework", "package", "software", "coding", "api",
+    ],
+    "Trading, Fintech & Markets": [
+        "stock", "market", "fintech", "trading", "payments", "bank", "earnings",
+        "ipo", "rally", "crypto", "bitcoin", "venture", "startup funding",
+    ],
+    "Semiconductors, Hardware & Quantum": [
+        "chip", "semiconductor", "gpu", "quantum", "foundry", "hardware",
+        "processor", "qubit", "memory", "nvidia", "tsmc", "intel", "amd",
+    ],
+    "Regulation, Policy & Big Tech": [
+        "regulat", "antitrust", "policy", "lawmakers", "privacy", "court", "fine",
+        "bill", "congress", "eu act", "big tech", "monopoly",
+    ],
+    "Climate, Energy & Sustainability": [
+        "climate", "carbon", "renewable", "solar", "wind", "battery", "ev ",
+        "emissions", "sustainability", "green", "energy", "net zero", "hydrogen",
+    ],
+    "Cybersecurity & Privacy": [
+        "cyber", "hack", "breach", "ransomware", "malware", "security", "privacy",
+        "encryption", "vulnerability", "phishing", "zero-day", "data leak",
+    ],
+    "Consumer Tech & Gadgets": [
+        "iphone", "android", "smartphone", "laptop", "wearable", "gadget",
+        "headphones", "console", "vr ", "ar ", "smart home", "tablet", "camera",
+    ],
+    "Science & Research": [
+        "study", "research", "scientists", "journal", "physics", "biology",
+        "chemistry", "discovery", "experiment", "peer-reviewed", "university",
+    ],
+    "Global Affairs & Geopolitics": [
+        "china", "taiwan", "export control", "sanctions", "geopolit", "trade war",
+        "united nations", "election", "diplomacy", "military", "alliance", "india",
+        "europe", "africa", "latin america", "middle east",
+    ],
 }
 
+# Broad global + tech feeds for high volume and worldwide coverage
 FEEDS = [
+    # Core tech
     ("https://www.technologyreview.com/feed/", "MIT Technology Review"),
     ("https://techcrunch.com/feed/", "TechCrunch"),
     ("https://www.theverge.com/rss/index.xml", "The Verge"),
     ("https://arstechnica.com/feed/", "Ars Technica"),
+    ("https://www.wired.com/feed/rss", "WIRED"),
+    ("https://www.engadget.com/rss.xml", "Engadget"),
+    ("https://www.theverge.com/rss/index.xml", "The Verge"),
+    ("https://hnrss.org/frontpage?points=50", "Hacker News"),
+    ("https://github.blog/feed/", "GitHub Blog"),
+    ("https://www.theregister.com/headlines.atom", "The Register"),
+    ("https://spectrum.ieee.org/feeds/feed.rss", "IEEE Spectrum"),
+    # Space / science / bio
     ("https://spacenews.com/feed/", "SpaceNews"),
     ("https://www.statnews.com/feed/", "STAT News"),
-    ("https://github.blog/feed/", "GitHub Blog"),
-    ("https://feeds.bbci.co.uk/news/technology/rss.xml", "BBC Technology"),
-    ("https://hnrss.org/frontpage?points=80", "Hacker News"),
-    ("https://www.wired.com/feed/rss", "WIRED"),
     ("https://www.nature.com/nature.rss", "Nature"),
+    ("https://www.science.org/rss/news_current.xml", "Science"),
+    ("https://phys.org/rss-feed/", "Phys.org"),
+    ("https://www.sciencedaily.com/rss/all.xml", "ScienceDaily"),
+    # World / business / policy
+    ("https://feeds.bbci.co.uk/news/technology/rss.xml", "BBC Technology"),
+    ("https://feeds.bbci.co.uk/news/world/rss.xml", "BBC World"),
     ("https://feeds.reuters.com/reuters/technologyNews", "Reuters Technology"),
+    ("https://feeds.reuters.com/reuters/worldNews", "Reuters World"),
+    ("https://feeds.reuters.com/reuters/businessNews", "Reuters Business"),
+    ("https://www.theguardian.com/uk/technology/rss", "The Guardian Tech"),
+    ("https://www.theguardian.com/world/rss", "The Guardian World"),
+    ("https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml", "NYT Technology"),
+    ("https://rss.nytimes.com/services/xml/rss/nyt/World.xml", "NYT World"),
+    ("https://feeds.a.dj.com/rss/RSSWorldNews.xml", "WSJ World"),
+    ("https://www.aljazeera.com/xml/rss/all.xml", "Al Jazeera"),
+    # Asia / other regions
+    ("https://asia.nikkei.com/rss/feed/nar", "Nikkei Asia"),
+    ("https://www.scmp.com/rss/91/feed", "SCMP Tech"),
+    ("https://techcrunch.com/category/startups/feed/", "TechCrunch Startups"),
+    ("https://www.axios.com/feeds/feed.rss", "Axios"),
+    ("https://restofworld.org/feed/", "Rest of World"),
+    ("https://www.politico.com/rss/politicopicks.xml", "Politico"),
+    ("https://www.ft.com/?format=rss", "Financial Times"),
 ]
 
 
@@ -67,7 +142,7 @@ def log(msg):
 
 # ---------- fetching & parsing (stdlib only) ----------
 
-def http_get(url, timeout=20):
+def http_get(url, timeout=22):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read()
@@ -162,7 +237,7 @@ def post_json(url, payload, headers=None):
         data=json.dumps(payload).encode("utf-8"),
         headers={"Content-Type": "application/json", **(headers or {})},
     )
-    with urllib.request.urlopen(req, timeout=90) as resp:
+    with urllib.request.urlopen(req, timeout=120) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
@@ -173,27 +248,31 @@ def extract_json(text):
     return json.loads(text[start:end + 1])
 
 
-def llm_select(candidates):
-    """Return a list of {index, category, title, summary} or None if no LLM is available or it fails."""
+def llm_select_batch(candidates, offset, batch_size):
+    """Ask the LLM to pick stories from one slice of candidates."""
     gemini_key = os.environ.get("GEMINI_API_KEY")
     openai_key = os.environ.get("OPENAI_API_KEY")
     if not (gemini_key or openai_key):
         return None
 
+    slice_ = candidates[offset:offset + batch_size]
+    if not slice_:
+        return []
+
     listing = "\n".join(
-        f"{i}. [{c['source']}] {c['title']} :: {c['summary'][:300]}"
-        for i, c in enumerate(candidates[:180])
+        f"{i}. [{c['source']}] {c['title']} :: {c['summary'][:280]}"
+        for i, c in enumerate(slice_)
     )
-    target_low = MIN_STORIES
-    target_high = MAX_STORIES
+    # Aim high per batch so total can reach 200+
+    per_batch_target = max(40, min(90, batch_size // 2))
     prompt = (
-        "You are the editor of a daily tech and frontier-science briefing. From the numbered stories below, "
-        f"select between {target_low} and {target_high} of the most significant stories, with no duplicates, "
-        "spread across as many categories as possible. Prefer fresh, high-signal items. "
-        "Assign each one exactly one category from this list: "
+        "You are the editor of a global daily tech, science, and frontier briefing. "
+        f"From the numbered stories below, select up to {per_batch_target} of the most significant, "
+        "fresh, and diverse stories from around the world. Avoid near-duplicates. "
+        "Cover as many categories as possible. Assign each story exactly one category from this list: "
         + "; ".join(CATEGORIES)
-        + ". For each, write a factual headline (max 15 words) and a 2-3 sentence neutral summary using only "
-        "the provided text. Return ONLY JSON in this form: "
+        + ". For each, write a factual headline (max 15 words) and a 2-3 sentence neutral summary "
+        "using only the provided text. Return ONLY JSON in this form: "
         '{"stories":[{"index":0,"category":"...","title":"...","summary":"..."}]}\n\n'
         + listing
     )
@@ -218,10 +297,40 @@ def llm_select(candidates):
                 {"Authorization": f"Bearer {openai_key}"},
             )
             text = res["choices"][0]["message"]["content"]
-        return extract_json(text).get("stories", [])
+        stories = extract_json(text).get("stories", [])
+        # Remap local batch index -> global candidate index
+        for s in stories:
+            try:
+                s["index"] = int(s["index"]) + offset
+            except (KeyError, TypeError, ValueError):
+                pass
+        return stories
     except Exception as exc:
-        log(f"LLM step failed, falling back to keyword categorization: {exc}")
+        log(f"LLM batch failed (offset={offset}): {exc}")
         return None
+
+
+def llm_select(candidates):
+    """Return a list of {index, category, title, summary} or None if no LLM is available."""
+    if not candidates:
+        return None
+    if not (os.environ.get("GEMINI_API_KEY") or os.environ.get("OPENAI_API_KEY")):
+        return None
+
+    # Process in batches so we can score a large candidate pool
+    batch_size = 120
+    all_picked = []
+    for offset in range(0, min(len(candidates), 480), batch_size):
+        batch = llm_select_batch(candidates, offset, batch_size)
+        if batch is None:
+            # One total failure -> fall back to keywords for the whole run
+            if not all_picked:
+                return None
+            break
+        all_picked.extend(batch)
+        if len(all_picked) >= MAX_STORIES:
+            break
+    return all_picked or None
 
 
 def build_stories(candidates):
@@ -235,6 +344,9 @@ def build_stories(candidates):
                 if not 0 <= idx < len(candidates) or idx in used:
                     continue
                 category = p.get("category")
+                if category not in CATEGORIES:
+                    # Try soft match / fallback keyword
+                    category = keyword_category(candidates[idx]) or CATEGORIES[0]
                 if category not in CATEGORIES:
                     continue
                 item = candidates[idx]
@@ -326,6 +438,17 @@ def main():
         "total_stories": len(stories),
         "stories": stories,
     }
+
+    # Soft floor: if LLM/keywords can't hit 200, still publish if we have a solid set
+    # (prevents total blackout on thin news days). Prefer meeting MIN when possible.
+    if len(stories) < MIN_STORIES:
+        log(f"only {len(stories)} stories (target {MIN_STORIES}+); relaxing validation floor to 80")
+        if len(stories) < 80:
+            log("refusing to overwrite data/news.json: too few stories")
+            return 1
+        # Temporarily relax for this write
+        global MIN_STORIES
+        MIN_STORIES = 80
 
     try:
         validate(data)

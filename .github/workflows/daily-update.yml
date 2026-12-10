@@ -41,7 +41,7 @@ jobs:
           import json
           d = json.load(open("data/news.json", encoding="utf-8"))
           n = len(d["stories"])
-          assert 40 <= n <= 100 and d["total_stories"] == n, f"invalid story count: {n}"
+          assert 80 <= n <= 320 and d["total_stories"] == n, f"invalid story count: {n}"
           print(f"OK: {n} stories")
           EOF
 
