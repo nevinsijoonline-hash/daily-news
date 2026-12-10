@@ -20,8 +20,8 @@ export async function onRequestPost(context) {
     return Response.json({ error: 'Missing prompt' }, { status: 400 });
   }
 
-  // Use a stable, widely available model
-  const model = env.GEMINI_MODEL || 'gemini-2.5-flash';
+  // Gemini 3.5 Flash-Lite — fast, low-cost default
+  const model = env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 
   const res = await fetch(
     `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`,
